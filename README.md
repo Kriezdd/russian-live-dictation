@@ -1,5 +1,7 @@
 # asr — локальное потоковое распознавание русской речи (GMM-HMM)
 
+[Цель, план разработки и результаты пилота на реальной речи](docs/project-plan.md).
+
 Прототип по документу требований: **реальное время**, **локально на CPU**, **GMM-HMM**,
 **MFCC (13 + Δ + ΔΔ = 39)**, **N-граммная ЯМ + G2P**, **русский язык**, метрики **CER и RTF**.
 Зависимости: `numpy` (обязательно), `scipy` (желательно), `sounddevice` (для микрофона).
@@ -22,6 +24,19 @@ pip install -r requirements.txt
 | 8. CER, RTF | `metrics.py`, команда `evaluate` |
 
 ## Быстрая проверка без данных (синтетический корпус)
+
+Для подключения русской триграммной модели к обученной GMM-HMM установите
+`pip install pocketsphinx` и передайте путь к файлу PocketSphinx:
+
+```bash
+python -m asr live --model model --lm-bin models/voxforge-ru/voxforge_ru.lm.bin
+```
+
+Та же опция работает в `recognize` и `evaluate`. Файл доступен в
+[voxforge_ru_sphinx](https://github.com/nsu-ai-team/voxforge_ru_sphinx).
+Внешняя модель оценивает слова из произносительного словаря выбранной акустической модели.
+
+Для проверки на синтетическом корпусе:
 
 ```bash
 python -m asr toy-data --out /tmp/toy

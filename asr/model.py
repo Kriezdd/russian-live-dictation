@@ -21,7 +21,7 @@ from .config import DecoderConfig, FeatureConfig, from_dict, load_json, save_jso
 from .decoder import Hypothesis, LexiconTree, StreamingDecoder
 from .features import FeatureExtractor
 from .g2p import Lexicon
-from .lm import NGramLM
+from .lm import NGramLM, PocketSphinxLM
 
 
 @dataclass
@@ -67,6 +67,8 @@ class ASRModel:
 
     # ------------------------------------------------------------------ диск
     def save(self, path: str) -> None:
+        if isinstance(self.lm, PocketSphinxLM):
+            raise ValueError("Внешняя языковая модель подключается для распознавания через --lm-bin")
         os.makedirs(path, exist_ok=True)
         self.acoustic.save(os.path.join(path, "acoustic.npz"))
         self.lexicon.save(os.path.join(path, "lexicon.txt"))
@@ -75,11 +77,11 @@ class ASRModel:
                   {"features": to_dict(self.feat_cfg), "decoder": to_dict(self.decoder_cfg)})
 
     @classmethod
-    def load(cls, path: str) -> "ASRModel":
+    def load(cls, path: str, lm_bin: Optional[str] = None) -> "ASRModel":
         cfg = load_json(os.path.join(path, "config.json"))
         am = AcousticModel.load(os.path.join(path, "acoustic.npz"))
         lex = Lexicon.load(os.path.join(path, "lexicon.txt"))
-        lm = NGramLM.load(os.path.join(path, "lm.json.gz"))
+        lm = PocketSphinxLM(lm_bin) if lm_bin else NGramLM.load(os.path.join(path, "lm.json.gz"))
         return cls(am, lex, lm, from_dict(DecoderConfig, cfg.get("decoder", {})))
 
     def recognizer(self, decoder_cfg: Optional[DecoderConfig] = None) -> "StreamingRecognizer":

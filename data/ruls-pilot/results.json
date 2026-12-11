@@ -1,0 +1,30 @@
+{
+  "validation": {
+    "3": {
+      "cer_percent": 74.66,
+      "wer_percent": 153.24,
+      "rtf": 0.049
+    },
+    "7": {
+      "cer_percent": 68.86,
+      "wer_percent": 115.77,
+      "rtf": 0.048
+    },
+    "10": {
+      "cer_percent": 67.46,
+      "wer_percent": 102.81,
+      "rtf": 0.05
+    }
+  },
+  "selected_weight": 10,
+  "test_external": {
+    "cer_percent": 64.71,
+    "wer_percent": 99.18,
+    "rtf": 0.049
+  },
+  "test_native_same_weight": {
+    "cer_percent": 61.02,
+    "wer_percent": 96.87,
+    "rtf": 0.048
+  }
+}

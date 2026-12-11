@@ -1,0 +1,4002 @@
+[
+  {
+    "path": "test/test-00000-of-00001-8.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0008.wav",
+    "seconds": 10.62,
+    "sha256": "9386c9839217990b694c39f4cc89173cdd971afaa5f847d85ddd73286c90cbe0",
+    "text": "там о заре прихлынут волны на брег песчаный и пустой и тридцать витязей прекрасных чредой из вод выходят ясных и с ними дядька их морской"
+  },
+  {
+    "path": "test/test-00000-of-00001-11.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0013.wav",
+    "seconds": 10.63,
+    "sha256": "eb9362ece9ed618c140f030ea3ae2da492a56bcc480f0c6b4737b01aebb45d86",
+    "text": "там царь кащей над златом чахнет там русской дух там русью пахнет и там я был и мед я пил у моря видел дуб зеленый"
+  },
+  {
+    "path": "test/test-00000-of-00001-13.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0015.wav",
+    "seconds": 4.12,
+    "sha256": "be2da1cd6158301fafc0356184ad081ab98e58815d34375812d1654a7807c4e5",
+    "text": "одну я помню сказку эту поведаю теперь я свету"
+  },
+  {
+    "path": "test/test-00000-of-00001-14.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0016.wav",
+    "seconds": 6.4,
+    "sha256": "ed1e2317d66689b4c0c90d073954686b4e85e1a2766c5240f14e147598ef631b",
+    "text": "песнь первая дела давно минувших дней преданья старины глубокой"
+  },
+  {
+    "path": "test/test-00000-of-00001-18.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0020.wav",
+    "seconds": 12.16,
+    "sha256": "023164d0727bf6f05044df13071dd72a42eb3b7abdb3da104db9d2034deecf93",
+    "text": "они веселье в сердце лили шипела пена по краям их важно чашники носили и низко кланялись гостям слилися речи в шум невнятный жужжит гостей веселый круг"
+  },
+  {
+    "path": "test/test-00000-of-00001-19.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0021.wav",
+    "seconds": 4.83,
+    "sha256": "e9c43f1235cfc0afa4cadcfca8ce5acbc1d84b7c5285418c682b1942ef1b02d3",
+    "text": "но вдруг раздался глас приятный и звонких гуслей беглый звук"
+  },
+  {
+    "path": "test/test-00000-of-00001-20.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0022.wav",
+    "seconds": 8.49,
+    "sha256": "4673733bfd2a01a3ec0996c5e750ca7575fed7cfd0252b361dae7ee3e3aefde4",
+    "text": "все смолкли слушают баяна и славит сладостный певец людмилу прелесть и руслана и лелем свитый им венец"
+  },
+  {
+    "path": "test/test-00000-of-00001-26.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0028.wav",
+    "seconds": 3.38,
+    "sha256": "c2476fd575caea91719ab2f32595201087e38f927f692636458c888a684e5adf",
+    "text": "в душе несчастные таят любви и ненависти яд"
+  },
+  {
+    "path": "test/test-00000-of-00001-27.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0029.wav",
+    "seconds": 6.94,
+    "sha256": "6fb341376582dcae3500b3c900a4c974e45277ba41ac76a48de9b0b7ccdf5277",
+    "text": "один рогдай воитель смелый мечом раздвинувший пределы богатых киевских полей"
+  },
+  {
+    "path": "test/test-00000-of-00001-31.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0033.wav",
+    "seconds": 4.37,
+    "sha256": "4c28eab3aa22882e3240ff18d8cadb1371b97db8acd3beffb4ad03f7d116a8e7",
+    "text": "но тень объемлет всю природу уж близко к полночи глухой"
+  },
+  {
+    "path": "test/test-00000-of-00001-36.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0038.wav",
+    "seconds": 2.54,
+    "sha256": "ac43cb243bb51d3a83a1ba1c60ddf7c3d1bb18d501347f418dad066e200192d6",
+    "text": "и ночную лампаду зажигает лель"
+  },
+  {
+    "path": "test/test-00000-of-00001-40.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0042.wav",
+    "seconds": 4.03,
+    "sha256": "407d38c60dbeca4c7a230b1761312ac3a85f9c152694b82a498c5a0dfbe0e38a",
+    "text": "супруг восторги чувствует заране и вот они настали"
+  },
+  {
+    "path": "test/test-00000-of-00001-42.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0044.wav",
+    "seconds": 11.18,
+    "sha256": "3b9f2a053a8fa920c4c73969a8c5912a076c658c4cd5acedc32a663e357d15ed",
+    "text": "в грозной тишине раздался дважды голос странный и кто то в дымной глубине взвился чернее мглы туманной и снова терем пуст и тих"
+  },
+  {
+    "path": "test/test-00000-of-00001-44.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0046.wav",
+    "seconds": 6.1,
+    "sha256": "efd1a394ea740a64205578688961becff4abbcd56e71bfc07ba4a64f1ac7a645",
+    "text": "трепеща хладною рукой он вопрошает мрак немой о горе нет подруги милой"
+  },
+  {
+    "path": "test/test-00000-of-00001-46.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0049.wav",
+    "seconds": 8.1,
+    "sha256": "0540f924f7a7ba47cdbcf2fcab8af716055c3024f384f060fc1497ffed36321b",
+    "text": "но после долгих долгих лет обнять влюбленную подругу желаний слез тоски предмет и вдруг минутную супругу навек утратить"
+  },
+  {
+    "path": "test/test-00000-of-00001-52.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0055.wav",
+    "seconds": 3.52,
+    "sha256": "30f13225a8398139c5fe0de9166dbced3e040f2dc882dfe40fef1d809ca1bfd4",
+    "text": "тому я дам ее в супруги с полцарством прадедов моих"
+  },
+  {
+    "path": "test/test-00000-of-00001-57.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0060.wav",
+    "seconds": 10.66,
+    "sha256": "cbae164cea7ba9b3d9469e5af509210e28af1434beabe7791aad20febc280deb",
+    "text": "и с благодарностью немой в слезах к ним простирает руки старик измученный тоской все четверо выходят вместе руслан уныньем как убит"
+  },
+  {
+    "path": "test/test-00000-of-00001-60.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0063.wav",
+    "seconds": 6.38,
+    "sha256": "64a8831496a7e9860f3500d1dd028dd309450235b20af1cbcdd9e0ab6be2e4a2",
+    "text": "но долго все еще глядит великий князь в пустое поле и думой им вослед летит"
+  },
+  {
+    "path": "test/test-00000-of-00001-62.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0065.wav",
+    "seconds": 6.56,
+    "sha256": "3f6aaac0e5678415392eeedd0fabdbcc7980bb0511b98ebc3ddc06c6bb26d5aa",
+    "text": "через плечо глядя спесиво и важно подбочась фарлаф надувшись ехал за русланом"
+  },
+  {
+    "path": "test/test-00000-of-00001-65.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0068.wav",
+    "seconds": 4.04,
+    "sha256": "3e3625b1ae058582f6dd2467f7d86f71bbffb334cc29dc60144e85f0d820e990",
+    "text": "уж то то крови будет течь уж то то жертв любви ревнивой"
+  },
+  {
+    "path": "test/test-00000-of-00001-66.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0069.wav",
+    "seconds": 10.77,
+    "sha256": "f6c3652d325f293e80736393451b1bf87018a3b872d86bb423a6be668f8b69ae",
+    "text": "повеселись мой верный меч повеселись мой конь ретивый хазарский хан в уме своем уже людмилу обнимая едва не пляшет над седлом"
+  },
+  {
+    "path": "test/test-00000-of-00001-68.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0071.wav",
+    "seconds": 3.19,
+    "sha256": "bdff18094d9fba1ac3200bd27459d1bca9bc1fec2e0aebb90ecbee5cb0ae2356",
+    "text": "рогдай угрюм молчит ни слова"
+  },
+  {
+    "path": "test/test-00000-of-00001-69.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0072.wav",
+    "seconds": 9.2,
+    "sha256": "9f70d510e19f828bd046638a3717f2941da0cd4e95c726c111229b033f7713a3",
+    "text": "страшась неведомой судьбы и мучась ревностью напрасной всех больше беспокоен он и часто взор его ужасный на князя мрачно устремлен"
+  },
+  {
+    "path": "test/test-00000-of-00001-70.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0073.wav",
+    "seconds": 3.8,
+    "sha256": "32f3fd0b2c599611dac4a9b19cc48e59d6b9b6c94f989f7c1c2775692e9c2f97",
+    "text": "соперники одной дорогой все вместе едут целый день"
+  },
+  {
+    "path": "test/test-00000-of-00001-71.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0074.wav",
+    "seconds": 9.36,
+    "sha256": "0fef6067aa5d8b00d0ff29ae25453cb3d7ca853d2e4f5fa1ea7497b5bb31c486",
+    "text": "днепра стал темен брег отлогий с востока льется ночи тень туманы над днепром глубоким пора коням их отдохнуть"
+  },
+  {
+    "path": "test/test-00000-of-00001-73.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0076.wav",
+    "seconds": 2.69,
+    "sha256": "76a54c26812353f19c35762a9685c908d6bb853b6d0f70b2c14a26a9a3925100",
+    "text": "сказали безвестной вверимся судьбе"
+  },
+  {
+    "path": "test/test-00000-of-00001-74.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0078.wav",
+    "seconds": 3.54,
+    "sha256": "75a5baac362dc2bcb434378a7d36f0ab08bbee03957f033fb5a654481352ea73",
+    "text": "что делаешь руслан несчастный один в пустынной тишине"
+  },
+  {
+    "path": "test/test-00000-of-00001-75.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0079.wav",
+    "seconds": 4.18,
+    "sha256": "ef639eb3fee693757bcc33fc2c071da556bf8f9c654e61addef5485ef76ced31",
+    "text": "людмилу свадьбы день ужасный все мнится видел ты во сне"
+  },
+  {
+    "path": "test/test-00000-of-00001-76.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0080.wav",
+    "seconds": 10.36,
+    "sha256": "4b52442617dc5de4eb33e12903b211b453b3ceae5527e6205f0f7e35d78203e8",
+    "text": "на брови медный шлем надвинув из мощных рук узду покинув ты шагом едешь меж полей и медленно в душе твоей надежда гибнет гаснет вера"
+  },
+  {
+    "path": "test/test-00000-of-00001-78.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0082.wav",
+    "seconds": 8.8,
+    "sha256": "3b811e351aa7ef7e8b6a20d8bdbd7007eeac57661577ce765430e0cdc9857f0b",
+    "text": "он прямо к ней идет под дремлющие своды ровесники самой природы вошел с уныньем что же зрит в пещере старец"
+  },
+  {
+    "path": "test/test-00000-of-00001-81.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0085.wav",
+    "seconds": 1.85,
+    "sha256": "36e9ea40618f3d2fc1cd30b0f286ff92d67da3ed1d775f5f87f55353b42e4856",
+    "text": "сказал с улыбкой он руслану"
+  },
+  {
+    "path": "test/test-00000-of-00001-84.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0088.wav",
+    "seconds": 8.72,
+    "sha256": "96eeffeb0c7c4f6c9fa06316cc505dec4325fcb441762f7f669e7708ae184164",
+    "text": "мы вместе сведены судьбою садись и выслушай меня руслан лишился ты людмилы твой твердый дух теряет силы"
+  },
+  {
+    "path": "test/test-00000-of-00001-90.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0095.wav",
+    "seconds": 5.86,
+    "sha256": "4b79e06896dfddb7770b1b74d03c8ae96891f6245183e7f3a27f01747cca086d",
+    "text": "тебе сказать не должен боле судьба твоих грядущих дней мой сын в твоей отныне воле"
+  },
+  {
+    "path": "test/test-00000-of-00001-92.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0097.wav",
+    "seconds": 3.81,
+    "sha256": "fc9013bbc400c2f210521cfddfe9020889e8257246f378acc662c0c74ec01cb2",
+    "text": "светлеет мир его очам и сердце позабыло муку"
+  },
+  {
+    "path": "test/test-00000-of-00001-100.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0105.wav",
+    "seconds": 3.62,
+    "sha256": "e6c158617bf743b3a0b4434de16e6c43a744af667da4a5f59cd733ff183956a4",
+    "text": "но добрый витязь день проходит а нужен для тебя покой"
+  },
+  {
+    "path": "test/test-00000-of-00001-101.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0106.wav",
+    "seconds": 4.03,
+    "sha256": "453ba465e9e25322230c97ec10d465ba19ec979da52b9a215f7b5fcf21a263cb",
+    "text": "руслан на мягкий мох ложится пред умирающим огнем"
+  },
+  {
+    "path": "test/test-00000-of-00001-102.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0107.wav",
+    "seconds": 5.09,
+    "sha256": "d102ef5b03e041f66ea2ea8fa2aeba0e5b5723148b900212a5696facd0610cb2",
+    "text": "он ищет позабыться сном вздыхает медленно вертится напрасно"
+  },
+  {
+    "path": "test/test-00000-of-00001-105.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0110.wav",
+    "seconds": 5.17,
+    "sha256": "944de1b57009a7a99d3051811a116fb5bb48dbdc02d36215e05045145abd2396",
+    "text": "позволь мне сердце освежить твоей беседою святою прости мне дерзостный вопрос"
+  },
+  {
+    "path": "test/test-00000-of-00001-108.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0113.wav",
+    "seconds": 13.27,
+    "sha256": "21963bce24f64e714acb29dd7568bc862ccc46b4f56b969aaf7516a6f36edaf5",
+    "text": "природный финн в долинах нам одним известных гоняя стадо сел окрестных в беспечной юности я знал одни дремучие дубравы ручьи пещеры наших скал да дикой бедности забавы"
+  },
+  {
+    "path": "test/test-00000-of-00001-117.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0123.wav",
+    "seconds": 6.92,
+    "sha256": "86ff3320b61e220db86a559c1d3f7dcc05379f3b318db8e66ba0b7a5e247c6b1",
+    "text": "морей неверные пучины с дружиной братской переплыть и бранной славой заслужить вниманье гордое наины"
+  },
+  {
+    "path": "test/test-00000-of-00001-118.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0124.wav",
+    "seconds": 3.93,
+    "sha256": "994156871f73fb552be58e7996e8c4004d665a5535703380df0e07aeea382cd2",
+    "text": "я вызвал смелых рыбаков искать опасностей и злата"
+  },
+  {
+    "path": "test/test-00000-of-00001-121.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0127.wav",
+    "seconds": 3.96,
+    "sha256": "cbcf7b8c888ace38a5536a9f4b4c7e844c1cb5cf63374f43f89875d3b3181d73",
+    "text": "мы десять лет снега и волны багрили кровию врагов"
+  },
+  {
+    "path": "test/test-00000-of-00001-122.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0128.wav",
+    "seconds": 4.24,
+    "sha256": "fd69b159d3515fac19765a46e0517df9a22bd7d3f6255fcacf7af3ad3611c84d",
+    "text": "молва неслась цари чужбины страшились дерзости моей"
+  },
+  {
+    "path": "test/test-00000-of-00001-130.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0137.wav",
+    "seconds": 8.05,
+    "sha256": "a95a135d50c7c4ba07fc47030f42a2faa9ee1dde70c0aba291bf8bd62bc35135",
+    "text": "пред нею страстью упоенный безмолвным роем окруженный ее завистливых подруг стоял я пленником послушным"
+  },
+  {
+    "path": "test/test-00000-of-00001-132.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0139.wav",
+    "seconds": 10.68,
+    "sha256": "8bc3d91cbe42258593f67ab0df5cfa59d37b6e184d5c84a96232e79e1cbd15c9",
+    "text": "ах и теперь один один душой уснув в дверях могилы я помню горесть и порой как о минувшем мысль родится по бороде моей седой слеза тяжелая катится"
+  },
+  {
+    "path": "test/test-00000-of-00001-133.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0140.wav",
+    "seconds": 5.86,
+    "sha256": "c1e747f29be1060050f1d894a991c7ef22b87902f2ef89d251a4626b21fce69f",
+    "text": "но слушай в родине моей между пустынных рыбарей наука дивная таится"
+  },
+  {
+    "path": "test/test-00000-of-00001-136.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0143.wav",
+    "seconds": 7.82,
+    "sha256": "1fffb515d9f38d61ea7da907570a2990947f3571f313f1133740412d54d34a6d",
+    "text": "все слышит голос их ужасный что было и что будет вновь и грозной воле их подвластны и гроб и самая любовь"
+  },
+  {
+    "path": "test/test-00000-of-00001-137.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0144.wav",
+    "seconds": 10.18,
+    "sha256": "64543f7bc825018a8d1e90009cd445ccbb29d123963093f54116234cdbf4613a",
+    "text": "и я любви искатель жадный решился в грусти безотрадной наину чарами привлечь и в гордом сердце девы хладной любовь волшебствами зажечь"
+  },
+  {
+    "path": "test/test-00000-of-00001-138.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0145.wav",
+    "seconds": 3.9,
+    "sha256": "32b73e382d37c8ea09a4703dbe787d6bcb31b7e2e4a7e145ff574c4d0f092378",
+    "text": "спешил в объятия свободы в уединенный мрак лесов"
+  },
+  {
+    "path": "test/test-00000-of-00001-139.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0146.wav",
+    "seconds": 3.76,
+    "sha256": "1956fd426b3dacae34c0cab05c4d4a22c03f589928dd26a4d8deb3beaf2a74a1",
+    "text": "и там в ученье колдунов провел невидимые годы"
+  },
+  {
+    "path": "test/test-00000-of-00001-140.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0147.wav",
+    "seconds": 13.06,
+    "sha256": "31f4e40009fdb9a779cdae9a5061dd24a449c15e744aff954279bf63890d1868",
+    "text": "настал давно желанный миг и тайну страшную природы я светлой мыслию постиг узнал я силу заклинаньям венец любви венец желаньям теперь наина ты моя победа наша думал я"
+  },
+  {
+    "path": "test/test-00000-of-00001-141.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0148.wav",
+    "seconds": 4.5,
+    "sha256": "b4795097eb7e1d945489343917946a2bd8cc2266eca4e8b548f980e126ddc57d",
+    "text": "но в самом деле победитель был рок упорный мой гонитель"
+  },
+  {
+    "path": "test/test-00000-of-00001-143.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0151.wav",
+    "seconds": 12.1,
+    "sha256": "b3aca58d3088f9b45452208bf09cc78fc637ceedbd1b23023291c34a9c193958",
+    "text": "я ужаснулся и молчал глазами страшный призрак мерил в сомненье все еще не верил и вдруг заплакал закричал возможно ль ах наина ты ли наина где твоя краса"
+  },
+  {
+    "path": "test/test-00000-of-00001-144.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0152.wav",
+    "seconds": 3.29,
+    "sha256": "1ce886ee9c4443a7f97dffe5e45b7c8ea7f28a3f4af9d9f9110bf02665bdf2cc",
+    "text": "скажи ужели небеса тебя так страшно изменили"
+  },
+  {
+    "path": "test/test-00000-of-00001-145.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0153.wav",
+    "seconds": 4.7,
+    "sha256": "cc4287978f558c6515a5ec2ddf0995f81c46d7e9fa33ac97ead2b0c55ce2aae6",
+    "text": "скажи давно ль оставя свет расстался я с душой и с милой давно ли"
+  },
+  {
+    "path": "test/test-00000-of-00001-151.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0159.wav",
+    "seconds": 3.42,
+    "sha256": "9c10bf55f8a719af98c282685a568447cadc6b589cbf54420e9d94df80fc7105",
+    "text": "не то что в старину была не так жива не так мила"
+  },
+  {
+    "path": "test/test-00000-of-00001-154.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0163.wav",
+    "seconds": 3.36,
+    "sha256": "3930040e5247fb42c0f8c908795e09ba0694b6c9e52eb05f483bbd5c55be908d",
+    "text": "мое седое божество ко мне пылало новой страстью"
+  },
+  {
+    "path": "test/test-00000-of-00001-155.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0164.wav",
+    "seconds": 10.32,
+    "sha256": "d81853abfdd861085ea713ec43912c25adfb9de9c60cc9c630d551b9f447704a",
+    "text": "скривив улыбкой страшный рот могильным голосом урод бормочет мне любви признанье вообрази мое страданье я трепетал потупя взор"
+  },
+  {
+    "path": "test/test-00000-of-00001-156.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0165.wav",
+    "seconds": 5.98,
+    "sha256": "dbaad69d21ccfea921a10b588029ab167c8fdfcb575afb9aaf42f38a3bcecc5e",
+    "text": "она сквозь кашель продолжала тяжелый страстный разговор так сердце я теперь узнала"
+  },
+  {
+    "path": "test/test-00000-of-00001-160.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0169.wav",
+    "seconds": 3.55,
+    "sha256": "a1e80f2a31f9207a0bca10cc9128307e7c05ceb25da4d42c71b10f18229707a1",
+    "text": "и между тем за мой кафтан держалась тощими руками"
+  },
+  {
+    "path": "test/test-00000-of-00001-162.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0171.wav",
+    "seconds": 3.88,
+    "sha256": "fea691a77a806b71b0437e7c24a615f43c50e12dd7cab05435cb8cab97fa149f",
+    "text": "ты возмутил мой век спокойный невинной девы ясны дни"
+  },
+  {
+    "path": "test/test-00000-of-00001-163.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0172.wav",
+    "seconds": 6.06,
+    "sha256": "e9cfbd821831f71d4f644f349ece385441b6a64836537aced7aace497ba91d55",
+    "text": "добился ты любви наины и презираешь вот мужчины изменой дышат все они"
+  },
+  {
+    "path": "test/test-00000-of-00001-164.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0173.wav",
+    "seconds": 8.04,
+    "sha256": "1f07d44449984efba0ee24f4c657eba8b6c06d226d01a8690b71c584b8e17969",
+    "text": "увы сама себя вини он обольстил меня несчастный я отдалась любови страстной изменник изверг о позор"
+  },
+  {
+    "path": "test/test-00000-of-00001-169.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_01_pushkin_0181.wav",
+    "seconds": 6.9,
+    "sha256": "ad90ca1d514ebb89bf8046fae105c07a18429dc37e83bb5399a73781d589a56e",
+    "text": "со вздохом витязь благодарный объемлет старца колдуна душа надеждою полна выходит вон"
+  },
+  {
+    "path": "test/test-00000-of-00001-173.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0000.wav",
+    "seconds": 3.88,
+    "sha256": "77cb293911f706dba193bf1eac8b3acd9d984779bd3a4df7d573b05033b68856",
+    "text": "соперники в искусстве брани не знайте мира меж собой"
+  },
+  {
+    "path": "test/test-00000-of-00001-174.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0001.wav",
+    "seconds": 3.75,
+    "sha256": "85b02ebcf9e876f96ef08256f4afdeef1190d2d43e41895a4f4bb542ecd5f635",
+    "text": "несите мрачной славе дани и упивайтеся враждой"
+  },
+  {
+    "path": "test/test-00000-of-00001-179.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0007.wav",
+    "seconds": 4.12,
+    "sha256": "447a74cdfc106e47866341fb7601562791ccb104a9a9d385030401c31b924264",
+    "text": "и вдруг поворотив коня во весь опор назад он скачет"
+  },
+  {
+    "path": "test/test-00000-of-00001-182.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0010.wav",
+    "seconds": 10.15,
+    "sha256": "7c5984d4c24facfb5808eb784feae04df7795d48b158d70390c0434910fd2f78",
+    "text": "и времени не тратя боле фарлаф покинув свой обед копье кольчугу шлем перчатки вскочил в седло и без оглядки летит а тот за ним вослед"
+  },
+  {
+    "path": "test/test-00000-of-00001-184.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0012.wav",
+    "seconds": 2.18,
+    "sha256": "186bfae661cf714698612d0a38aea40f38f67cde03248834afea6b55d266fbdc",
+    "text": "презренный дай себя догнать"
+  },
+  {
+    "path": "test/test-00000-of-00001-188.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0017.wav",
+    "seconds": 7.69,
+    "sha256": "c3ec2dae443227d0e31cdeea912e2223ec82d8843eae656b6d003b12a73e3971",
+    "text": "но робкий всадник вверх ногами свалился тяжко в грязный ров земли не взвидел с небесами и смерть принять уж был готов"
+  },
+  {
+    "path": "test/test-00000-of-00001-189.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0018.wav",
+    "seconds": 10.71,
+    "sha256": "4f91106590b6636b5a19e83eaccb7e64f61456fd4843d5a0d936a6c3fc48ab04",
+    "text": "рогдай к оврагу подлетает жестокий меч уж занесен погибни трус умри вещает вдруг узнает фарлафа он глядит и руки опустились"
+  },
+  {
+    "path": "test/test-00000-of-00001-191.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0020.wav",
+    "seconds": 6.07,
+    "sha256": "1c5e6e69c777206e28d9738747d80a88add94fa6ada151892fbab89d12277261",
+    "text": "скрыпя зубами онемев герой с поникшею главою скорей отъехав ото рва бесился"
+  },
+  {
+    "path": "test/test-00000-of-00001-200.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0029.wav",
+    "seconds": 6.03,
+    "sha256": "bfda822ea5a441954c7ec11fdfcaa36b011fec8090dcbd9db9c0901c089a88ba",
+    "text": "окрестность робко озирая вздохнул и молвил оживая ну слава богу я здоров поверь"
+  },
+  {
+    "path": "test/test-00000-of-00001-201.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0030.wav",
+    "seconds": 6.25,
+    "sha256": "15eb5806d2d81a286a4e3d3e014cdb2425061b2368fbb0a5aafd64713e21ff4c",
+    "text": "старуха продолжала людмилу мудрено сыскать она далеко забежала не нам с тобой ее достать"
+  },
+  {
+    "path": "test/test-00000-of-00001-203.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0032.wav",
+    "seconds": 3.43,
+    "sha256": "6b8d79c47b71f7d20d87b34881e4de695fd9057686d48f6c2b0ed59c083e2114",
+    "text": "последуй моему совету ступай тихохонько назад"
+  },
+  {
+    "path": "test/test-00000-of-00001-209.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0038.wav",
+    "seconds": 2.32,
+    "sha256": "67eef6464719f668c47da0c38f2f8f43b8a85180e7d9638b7d4cc7eda841cd6c",
+    "text": "или соперник дерзновенный придет"
+  },
+  {
+    "path": "test/test-00000-of-00001-212.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0041.wav",
+    "seconds": 7.49,
+    "sha256": "3b990a241127a3a993a8e3543a24c840d65ad549412ce34dca73cf6ccf1f4d58",
+    "text": "вдруг за ним стрелы мгновенное жужжанье кольчуги звон и крик и ржанье и топот по полю глухой"
+  },
+  {
+    "path": "test/test-00000-of-00001-216.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0046.wav",
+    "seconds": 7.61,
+    "sha256": "bebce0bb069d88d04e782ad697ccf675ed41f474c573da5d84b2a92bb3a3c64b",
+    "text": "руслан вспылал вздрогнул от гнева он узнает сей буйный глас друзья мои а наша дева"
+  },
+  {
+    "path": "test/test-00000-of-00001-217.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0047.wav",
+    "seconds": 4.5,
+    "sha256": "856b5d2e212c63bbb77f06633d0cf323737e9eee2247c7de60935d863b432a93",
+    "text": "оставим витязей на час о них опять я вспомню вскоре"
+  },
+  {
+    "path": "test/test-00000-of-00001-218.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0048.wav",
+    "seconds": 4.94,
+    "sha256": "5c846582aac6e05df447117ceb2459fc0d4bdc37291d34fe3dc123c65fd9ab76",
+    "text": "а то давно пора бы мне подумать о младой княжне и об ужасном черноморе"
+  },
+  {
+    "path": "test/test-00000-of-00001-219.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0049.wav",
+    "seconds": 12.35,
+    "sha256": "7ebaea5ac4ba040df74748ec2a249f8339923c368668e565eff1d5516916608f",
+    "text": "моей причудливой мечты наперсник иногда нескромный я рассказал как ночью темной людмилы нежной красоты от воспаленного руслана сокрылись вдруг среди тумана несчастная"
+  },
+  {
+    "path": "test/test-00000-of-00001-226.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0057.wav",
+    "seconds": 3.58,
+    "sha256": "505cb3132333df5556ba62f91d8d926fddb82f72b818b526035cc1bcfedcab91",
+    "text": "душой летит за наслажденьем кого то ищет с упоеньем"
+  },
+  {
+    "path": "test/test-00000-of-00001-228.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0059.wav",
+    "seconds": 5.35,
+    "sha256": "93d124ad7705647b65cb766a11a056d720395c7121a6e40e86519d75195145d8",
+    "text": "лежит несчастная девица среди подушек пуховых под гордой сенью балдахина"
+  },
+  {
+    "path": "test/test-00000-of-00001-233.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0064.wav",
+    "seconds": 6.88,
+    "sha256": "17df26f96d0971d67ce7a579d17b33f592105d5313c9d238721e1bd8be8a0232",
+    "text": "три девы красоты чудесной в одежде легкой и прелестной княжне явились подошли и поклонились до земли"
+  },
+  {
+    "path": "test/test-00000-of-00001-235.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0066.wav",
+    "seconds": 9.38,
+    "sha256": "afc4096ba645939de3769a324b9b941e67693042bfdfbdf4fe0ca081defbc9e6",
+    "text": "княжне воздушными перстами златую косу заплела с искусством в наши дни не новым и обвила венцом перловым окружность бледного чела"
+  },
+  {
+    "path": "test/test-00000-of-00001-240.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0071.wav",
+    "seconds": 3.56,
+    "sha256": "ec25a6f7fb49361103da997d69389b5f565eaf6d1a38b0176cfa3c64e21d534d",
+    "text": "княжне последняя девица жемчужный пояс подает"
+  },
+  {
+    "path": "test/test-00000-of-00001-241.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0072.wav",
+    "seconds": 3.5,
+    "sha256": "7e6612c30313fe540f7f143c7ed2096b3f4a6f92182a344166255f9c681266d7",
+    "text": "меж тем незримая певица веселы песни ей поет"
+  },
+  {
+    "path": "test/test-00000-of-00001-242.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0073.wav",
+    "seconds": 7.89,
+    "sha256": "939ea72d944d8323ebe98420b76f4bd694a21d3cf42a568db5a27c3f27586452",
+    "text": "увы ни камни ожерелья ни сарафан ни перлов ряд ни песни лести и веселья ее души не веселят"
+  },
+  {
+    "path": "test/test-00000-of-00001-246.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0077.wav",
+    "seconds": 2.68,
+    "sha256": "83c001cdafb6c9248459056815d77d5494bc7931293410fd48535c398c2e54d1",
+    "text": "снежные равнины коврами яркими легли"
+  },
+  {
+    "path": "test/test-00000-of-00001-249.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0080.wav",
+    "seconds": 7.74,
+    "sha256": "669060da05f5583981ff2c3b71287d160e127b6363bb40ed2b639d06cb310beb",
+    "text": "лишь изредка с унылым свистом бунтует вихорь в поле чистом и на краю седых небес качает обнаженный лес"
+  },
+  {
+    "path": "test/test-00000-of-00001-251.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0082.wav",
+    "seconds": 3.97,
+    "sha256": "8995e81db5a5f07d1c4807e0d1cc27195c77ca703acd083124c7abcd0d49ccc7",
+    "text": "она с музыкой отворилась и наша дева очутилась в саду"
+  },
+  {
+    "path": "test/test-00000-of-00001-253.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0084.wav",
+    "seconds": 3.41,
+    "sha256": "a23a8a7add6d215c311bc817f0140cd247917b03f5940d055daa18c7831ec58f",
+    "text": "пред нею зыблются шумят великолепные дубровы"
+  },
+  {
+    "path": "test/test-00000-of-00001-263.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0094.wav",
+    "seconds": 3.81,
+    "sha256": "b92312cccaf78585a1e53b0892c6cc862c9a0a1af9fb368160cf4a83767d3a79",
+    "text": "но безутешная людмила идет идет и не глядит"
+  },
+  {
+    "path": "test/test-00000-of-00001-266.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0097.wav",
+    "seconds": 3.84,
+    "sha256": "f5c95090fb7ddd2d11cb45fe5e49b13732f72f66e8f3f9031741fc1ae316ba65",
+    "text": "вдруг осветился взор прекрасный к устам она прижала перст"
+  },
+  {
+    "path": "test/test-00000-of-00001-272.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0103.wav",
+    "seconds": 2.95,
+    "sha256": "e13518e857bc31f036bdc89448c114657d1531d681cc1814736e5acba4797769",
+    "text": "и в тишине из за ветвей незрима арфа заиграла"
+  },
+  {
+    "path": "test/test-00000-of-00001-274.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0105.wav",
+    "seconds": 6.79,
+    "sha256": "7b1c40fadd6134d73679ab44f00e70abc7ff7670e319be213bc8e4fb8de9cc9d",
+    "text": "о ты чья гибельная страсть меня терзает и лелеет мне не страшна злодея власть людмила умереть умеет"
+  },
+  {
+    "path": "test/test-00000-of-00001-275.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0106.wav",
+    "seconds": 9.44,
+    "sha256": "1cde6d17a99f11598274c9f8ee7f087b3e83f8e645ad05ebab179871d505870b",
+    "text": "не нужно мне твоих шатров ни скучных песен ни пиров не стану есть не буду слушать умру среди твоих садов подумала и стала кушать"
+  },
+  {
+    "path": "test/test-00000-of-00001-277.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0108.wav",
+    "seconds": 3.71,
+    "sha256": "762e9a86b001783e2855281c6f08abc50022eea0b68dad2d1f6a8fd53e9c5873",
+    "text": "людмила вновь одна в садах скитается из рощи в рощи"
+  },
+  {
+    "path": "test/test-00000-of-00001-282.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0113.wav",
+    "seconds": 4.28,
+    "sha256": "b7e3c9c9737e5b57233e080506cb1a0ef6bd5bdec147a803a94c542353123ba0",
+    "text": "но поспешим рукой их нежной раздета сонная княжна"
+  },
+  {
+    "path": "test/test-00000-of-00001-284.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0115.wav",
+    "seconds": 7.28,
+    "sha256": "918dff2c0b6b73cd76a276343ac238c7da66268b81cefa95f48a5a534ae381b5",
+    "text": "со вздохом девы поклонились скорей как можно удалились и тихо притворили дверь что ж наша пленница теперь"
+  },
+  {
+    "path": "test/test-00000-of-00001-289.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0120.wav",
+    "seconds": 4.57,
+    "sha256": "b29efe4663e842fbc105306e05681568ad0ebca8241993ca544f0ba6a8782a3c",
+    "text": "озарена мгновенным блеском тьма ночная мгновенно дверь отворена"
+  },
+  {
+    "path": "test/test-00000-of-00001-290.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0121.wav",
+    "seconds": 11.46,
+    "sha256": "98a9bb314dc473105afe677aa88d2ef284582b792800dd339784507dbd978edd",
+    "text": "безмолвно гордо выступая нагими саблями сверкая арапов длинный ряд идет попарно чинно сколь возможно и на подушках осторожно седую бороду несет"
+  },
+  {
+    "path": "test/test-00000-of-00001-291.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0122.wav",
+    "seconds": 10.62,
+    "sha256": "0940f7ea13ec5d059eed275c7965e6a8c345fbe3753f24dc260dea765e7b0a67",
+    "text": "и входит с важностью за нею подъяв величественно шею горбатый карлик из дверей его то голове обритой высоким колпаком покрытой принадлежала борода"
+  },
+  {
+    "path": "test/test-00000-of-00001-297.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0128.wav",
+    "seconds": 2.22,
+    "sha256": "ec9e19ac7ca1c52006c04512e0d5f669c4aea2e558f4eb0cee6f4ad183cb872f",
+    "text": "вы помните ль нежданну встречу"
+  },
+  {
+    "path": "test/test-00000-of-00001-304.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0135.wav",
+    "seconds": 10.53,
+    "sha256": "06e54882a8a4d5cf89b094c4e8297753318fa7868882148943af2eccb25bbd7c",
+    "text": "вдруг витязь мой вскипев железною рукой с седла наездника срывает подъемлет держит над собой и в волны с берега бросает погибни грозно восклицает"
+  },
+  {
+    "path": "test/test-00000-of-00001-308.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_02_pushkin_0139.wav",
+    "seconds": 16.34,
+    "sha256": "fd68ab939afe262e2272058481ccbcdb76a0d362f16a89727879ca2de5a4fba6",
+    "text": "и слышно было что рогдая тех вод русалка молодая на хладны перси приняла и жадно витязя лобзая на дно со смехом увлекла и долго после ночью темной бродя близ тихих берегов богатыря призрак огромный пугал пустынных рыбаков"
+  },
+  {
+    "path": "test/test-00000-of-00001-312.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0003.wav",
+    "seconds": 3.71,
+    "sha256": "e2d3177039cae015e41aeb640f247ec49af066ce3adb438da60341fd723919bd",
+    "text": "ты видишь добрый мой читатель тут злобы черную печать"
+  },
+  {
+    "path": "test/test-00000-of-00001-314.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0005.wav",
+    "seconds": 4.54,
+    "sha256": "e06acdb2bce25e719338d5555867d09ca63c4d8f485f9486ba1bcddcd12728c9",
+    "text": "красней несчастный бог с тобою красней я спорить не хочу"
+  },
+  {
+    "path": "test/test-00000-of-00001-317.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0008.wav",
+    "seconds": 11.25,
+    "sha256": "3a7d68469596e01721c273b56129677eb879afecefafe93a2f826b9f44d3980a",
+    "text": "я вижу тайная слеза падет на стих мой сердцу внятный ты покраснела взор погас вздохнула молча вздох понятный ревнивец бойся близок час"
+  },
+  {
+    "path": "test/test-00000-of-00001-328.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0019.wav",
+    "seconds": 3.23,
+    "sha256": "ae13ae7d8bab3716cd2979535b2d2eb6f806fbbdca4631c24ffdb43c37f3c936",
+    "text": "тебе опасность угрожает нависла туча над тобой"
+  },
+  {
+    "path": "test/test-00000-of-00001-330.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0021.wav",
+    "seconds": 11.5,
+    "sha256": "612cd705e184e013ecfed4a3a9fd4223a15abcc2f72d0897f251faf85a05f78a",
+    "text": "со взором полным хитрой лести ей карла руку подает вещая дивная наина мне драгоценен твой союз мы посрамим коварство финна"
+  },
+  {
+    "path": "test/test-00000-of-00001-332.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0023.wav",
+    "seconds": 5.65,
+    "sha256": "b7b738601fa7944a083bef29e0424de9d2df3ab5808e97806b35d55dce5eeb10",
+    "text": "узнай чудесный жребий мой сей благодатной бородой недаром черномор украшен"
+  },
+  {
+    "path": "test/test-00000-of-00001-338.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0029.wav",
+    "seconds": 3.33,
+    "sha256": "2df7fe6dff8dd993cc3bac2f7a0d4b9d8afa5f9e7e0b7c2e7dbb142a90a59668",
+    "text": "проходит длинный комнат ряд княжны в них нет"
+  },
+  {
+    "path": "test/test-00000-of-00001-339.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0030.wav",
+    "seconds": 9.75,
+    "sha256": "e6a7382835112a71cb39289c8f8ffa7d5b4b2afb861f7d853734701af7cf57ab",
+    "text": "он дале в сад в лавровый лес к решетке сада вдоль озера вкруг водопада под мостики в беседки нет княжна ушла пропал и след"
+  },
+  {
+    "path": "test/test-00000-of-00001-342.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0033.wav",
+    "seconds": 7.48,
+    "sha256": "9bb3dfe7dc13dc3d197173b1e35c6102d526ff4210a821a2947c95fd6111959a",
+    "text": "не то шутите вы со мною всех удавлю вас бородою читатель расскажу ль тебе куда красавица девалась"
+  },
+  {
+    "path": "test/test-00000-of-00001-345.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0036.wav",
+    "seconds": 7.04,
+    "sha256": "6d9fa301416991252948ca679141bbf17215795eed10c4f74a20219acf5d640a",
+    "text": "навстречу утренним лучам постель оставила людмила и взор невольный обратила к высоким чистым зеркалам"
+  },
+  {
+    "path": "test/test-00000-of-00001-346.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0037.wav",
+    "seconds": 3.6,
+    "sha256": "02c7a10745b2588f3e26c3031345d3e86e1ecb24e20cb12a94b1eb96bf08e011",
+    "text": "невольно кудри золотые с лилейных плеч приподняла"
+  },
+  {
+    "path": "test/test-00000-of-00001-356.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0048.wav",
+    "seconds": 5.2,
+    "sha256": "a7d0afdc6cccafba47c1656db239684d92fb875221d26e64e13899b956d4a5c2",
+    "text": "не стыдно ль заниматься нам так долго шапкой бородою руслана поруча судьбам"
+  },
+  {
+    "path": "test/test-00000-of-00001-359.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0051.wav",
+    "seconds": 6.73,
+    "sha256": "f4e6f25973763e6374a3b8dc48cf7b42e148bf10b1e4a1eec8ea8ddfa0a27c45",
+    "text": "трепещет витязь поневоле он видит старой битвы поле вдали все пусто здесь и там желтеют кости"
+  },
+  {
+    "path": "test/test-00000-of-00001-361.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0053.wav",
+    "seconds": 4.32,
+    "sha256": "d64adf9eabedfb1696c95c1d87a0c4589798daebee6d86cef6ce65860549fe23",
+    "text": "травой оброс там шлем косматый и старый череп тлеет в нем"
+  },
+  {
+    "path": "test/test-00000-of-00001-366.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0058.wav",
+    "seconds": 3.83,
+    "sha256": "1a1e0eef390822abe142edf222f02d13728ef5d4053898599d1674fc37a7adc5",
+    "text": "о поле поле кто тебя усеял мертвыми костями"
+  },
+  {
+    "path": "test/test-00000-of-00001-368.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0060.wav",
+    "seconds": 3.66,
+    "sha256": "ea9c6d3cbcfde8734e1690f60e4071e5e0f503268902d7005666ed1cb15ccf14",
+    "text": "зачем же поле смолкло ты и поросло травой забвенья"
+  },
+  {
+    "path": "test/test-00000-of-00001-372.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0064.wav",
+    "seconds": 8.57,
+    "sha256": "02f22c6fa957b9d014f706b7f357ab622354ee81a77985370023450281c11274",
+    "text": "в кустах среди костей забвенных в громаде тлеющих кольчуг мечей и шлемов раздробленных себе доспехов ищет он"
+  },
+  {
+    "path": "test/test-00000-of-00001-373.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0065.wav",
+    "seconds": 4.68,
+    "sha256": "484adf1737bc7cca305d61df8a7df328dfd8eff10a12418c8c5ecaeed737476f",
+    "text": "проснулись гул и степь немая поднялся в поле треск и звон"
+  },
+  {
+    "path": "test/test-00000-of-00001-375.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0067.wav",
+    "seconds": 9.86,
+    "sha256": "7fb58211d1c913461d96439e878cb8e137666ff7f7251ef0d91d66e4eb01bb19",
+    "text": "долину брани объезжая он видит множество мечей но все легки да слишком малы а князь красавец был не вялый не то что витязь наших дней"
+  },
+  {
+    "path": "test/test-00000-of-00001-377.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0069.wav",
+    "seconds": 3.82,
+    "sha256": "381ca0297b54bf7628754eaa077b4b6ca7a6cf61062545c8b5a61d975a7cc857",
+    "text": "уж побледнел закат румяный над усыпленною землей"
+  },
+  {
+    "path": "test/test-00000-of-00001-380.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0072.wav",
+    "seconds": 5.1,
+    "sha256": "3517edbff55458eb2ffe15450f94e66c38c08bec95d650347e10bf9110e2f3fe",
+    "text": "он ближе к холму ближе слышит чудесный холм как будто дышит"
+  },
+  {
+    "path": "test/test-00000-of-00001-382.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0074.wav",
+    "seconds": 6.8,
+    "sha256": "6024e6146ed4256175aaf11908eb44dde99f267feeee1dfddca3d9ab9eb982d8",
+    "text": "но шевеля пугливым ухом конь упирается дрожит трясет упрямой головою и грива дыбом поднялась"
+  },
+  {
+    "path": "test/test-00000-of-00001-384.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0076.wav",
+    "seconds": 10.69,
+    "sha256": "7e539816a9c77c0327049892037e662e3e9a34934a6bf2b9f5c29d91f215bf81",
+    "text": "смотрит храбрый князь и чудо видит пред собою найду ли краски и слова пред ним живая голова огромны очи сном объяты"
+  },
+  {
+    "path": "test/test-00000-of-00001-385.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0077.wav",
+    "seconds": 6.09,
+    "sha256": "680fe931c2d0f9f9a9fef0b10d241623b265f0e53263c90028bac2304ab1a969",
+    "text": "храпит качая шлем пернатый и перья в темной высоте как тени ходят развеваясь"
+  },
+  {
+    "path": "test/test-00000-of-00001-386.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0078.wav",
+    "seconds": 12.18,
+    "sha256": "d71c1e039a6f5c93fbf6aa4677099664f6223f133dc0be0226985f864d15cba6",
+    "text": "в своей ужасной красоте над мрачной степью возвышаясь безмолвием окружена пустыни сторож безымянной руслану предстоит она громадой грозной и туманной"
+  },
+  {
+    "path": "test/test-00000-of-00001-392.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0084.wav",
+    "seconds": 14.43,
+    "sha256": "435e8bd62d452319196ce5c48de6904bb51d46406d9312a619ad61f17f111bb4",
+    "text": "проснулись рощи молчаливы чихнуло эхо конь ретивый заржал запрыгал отлетел едва сам витязь усидел и вслед раздался голос шумный куда ты витязь неразумный ступай назад я не шучу"
+  },
+  {
+    "path": "test/test-00000-of-00001-393.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0085.wav",
+    "seconds": 10.58,
+    "sha256": "1bba8865be5985618a6aa82a5928f2909795d35955d844887cd662317ff778f4",
+    "text": "как раз нахала проглочу руслан с презреньем оглянулся браздами удержал коня и с гордым видом усмехнулся чего ты хочешь от меня"
+  },
+  {
+    "path": "test/test-00000-of-00001-394.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0086.wav",
+    "seconds": 2.09,
+    "sha256": "f84e9a9973b1506911c2286f839a983fe17a1c4f943ac95b7ccf2e0f6c9de078",
+    "text": "нахмурясь голова вскричала"
+  },
+  {
+    "path": "test/test-00000-of-00001-400.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0092.wav",
+    "seconds": 7.65,
+    "sha256": "7beea158ed22667c5abb5204b4088e42ec69f51b11d28eb7bda7e12a1087c054",
+    "text": "напенясь губы задрожали из уст ушей поднялся пар и вдруг она что было мочи навстречу князю стала дуть"
+  },
+  {
+    "path": "test/test-00000-of-00001-402.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0095.wav",
+    "seconds": 3.9,
+    "sha256": "70a10dbe0fdfa4e4548592df1b0aafba9a2dbb4bbffa887c207b201a221b83a4",
+    "text": "вновь обратиться витязь хочет вновь отражен надежды нет"
+  },
+  {
+    "path": "test/test-00000-of-00001-404.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0097.wav",
+    "seconds": 5.3,
+    "sha256": "902bd6be341fcc1dda1d786ee2d8c05f90e65da50906548eb291635b1e473b48",
+    "text": "не трусь наездник и меня порадуй хоть одним ударом пока не заморил коня"
+  },
+  {
+    "path": "test/test-00000-of-00001-407.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0100.wav",
+    "seconds": 3.27,
+    "sha256": "b1eb9ebc81a04881cce39c23ccaf81a04cccb939ca70ff455aa5c850260102f0",
+    "text": "и кровь из бешеного зева рекою побежала вмиг"
+  },
+  {
+    "path": "test/test-00000-of-00001-408.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0102.wav",
+    "seconds": 13.14,
+    "sha256": "b2c7ec9b0a40762a693e0c178f93f7dfdfb8d7bbb90a8b8c74ff6a36c51b1e26",
+    "text": "счастливым пользуясь мгновеньем к объятой голове смущеньем как ястреб богатырь летит с подъятой грозною десницей и в щеку тяжкой рукавицей с размаха голову разит и степь ударом огласилась"
+  },
+  {
+    "path": "test/test-00000-of-00001-415.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0109.wav",
+    "seconds": 3.74,
+    "sha256": "d9818df197176caa04cd7509176084601578240a82ddfab5584311c0f7c39a3a",
+    "text": "в кровавых битвах супостата себе я равного не зрел"
+  },
+  {
+    "path": "test/test-00000-of-00001-429.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0123.wav",
+    "seconds": 3.3,
+    "sha256": "ec5cab0febe51de42362454be82a7ab5be9c5a8452fa5e2eb008783276708c4b",
+    "text": "за отдаленными горами нашли мы роковой подвал"
+  },
+  {
+    "path": "test/test-00000-of-00001-430.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0124.wav",
+    "seconds": 3.74,
+    "sha256": "0543b0c2c287240d5ff8b49154d55b26d699c67f80e702e1bd68267a538cf812",
+    "text": "я разметал его руками и потаенный меч достал но нет"
+  },
+  {
+    "path": "test/test-00000-of-00001-432.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0127.wav",
+    "seconds": 7.83,
+    "sha256": "adffa37d28a6c9b411befdf6569d0209f537518f68c1feff02d7ebd03045ec98",
+    "text": "оставим бесполезный спор сказал мне важно черномор мы тем союз наш обесславим рассудок в мире жить велит"
+  },
+  {
+    "path": "test/test-00000-of-00001-433.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0128.wav",
+    "seconds": 3.49,
+    "sha256": "345c38e01da25dcb51c591892feb09a73b07c99c35eb97c220b53e08c70f120a",
+    "text": "судьбе решить мы предоставим кому сей меч принадлежит"
+  },
+  {
+    "path": "test/test-00000-of-00001-434.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0129.wav",
+    "seconds": 9.78,
+    "sha256": "fcbf706273a95eb6e4474c5507ca7676bfad842118a149e01022750345988dcf",
+    "text": "к земле приникнем ухом оба чего не выдумает злоба и кто услышит первый звон тот и владей мечом до гроба сказал и лег на землю он"
+  },
+  {
+    "path": "test/test-00000-of-00001-435.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0130.wav",
+    "seconds": 7.33,
+    "sha256": "f04904dec4091cf56bd516773a7dd135726bcfb7f713aa6f0a50292e4028832e",
+    "text": "я сдуру также растянулся лежу не слышу ничего смекая обману его но сам жестоко обманулся"
+  },
+  {
+    "path": "test/test-00000-of-00001-436.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0131.wav",
+    "seconds": 6.28,
+    "sha256": "aed95e74e945f3936b334b1c6111dbfee5acf37773e6813226c1546997a933a6",
+    "text": "злодей в глубокой тишине привстав на цыпочках ко мне подкрался сзади размахнулся"
+  },
+  {
+    "path": "test/test-00000-of-00001-437.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0132.wav",
+    "seconds": 11.3,
+    "sha256": "40e5e2d74ea2afa9c650fd432fe01bd78bf25df5280f28742f55dfd383a75582",
+    "text": "как вихорь свистнул острый меч и прежде чем я оглянулся уж голова слетела с плеч и сверхъестественная сила в ней жизни дух остановила мой остов тернием оброс"
+  },
+  {
+    "path": "test/test-00000-of-00001-441.wav",
+    "speaker": "2671",
+    "source": "audio/2671/2145/poemi_03_pushkin_0136.wav",
+    "seconds": 7.03,
+    "sha256": "d5868d34dd072eca46d051e8393f5b4221cbd9ee64a179af0bd4aa1d0f491e02",
+    "text": "быть может на своем пути ты карлу чародея встретишь ах если ты его заметишь коварству злобе отомсти"
+  },
+  {
+    "path": "test/test-00000-of-00001-444.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0001.wav",
+    "seconds": 4.18,
+    "sha256": "4a0d01674511ac987ce2582d3e5417b5dbd441609a15fac93a8ccc5d8154e6d3",
+    "text": "их замыслы не так ужасны мужьям девицам молодым"
+  },
+  {
+    "path": "test/test-00000-of-00001-445.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0002.wav",
+    "seconds": 12.04,
+    "sha256": "24747b5373f05f81a43e194107056163eacf943d282e569624f4d7f6eccbb7be",
+    "text": "но есть волшебники другие которых ненавижу я улыбка очи голубые и голос милый о друзья не верьте им они лукавы"
+  },
+  {
+    "path": "test/test-00000-of-00001-450.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0007.wav",
+    "seconds": 9.3,
+    "sha256": "f08a055cb6d53480211812864bf846b29c8a506e0c4f7f53f2d1275f5b06e45c",
+    "text": "как после щедрым подаяньем молитвой верой и постом и непритворным покаяньем снискал заступника в святом"
+  },
+  {
+    "path": "test/test-00000-of-00001-453.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0010.wav",
+    "seconds": 14.36,
+    "sha256": "4676e188bfa872d874e7fe3223a9a1f84fdf196659a11d1cbfed80b8e751cb3f",
+    "text": "душой вадима призывали и пробужденье зрели их и часто инокинь святых на гроб отцовский провожали и что ж возможно ль нам солгали но правду возвещу ли я"
+  },
+  {
+    "path": "test/test-00000-of-00001-464.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0022.wav",
+    "seconds": 4.38,
+    "sha256": "820c7506e75bbbfb421152a2af10fbac04b2b02ca0adbdf6f71884452734eb64",
+    "text": "приди на тайное призванье приди о путник молодой"
+  },
+  {
+    "path": "test/test-00000-of-00001-465.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0023.wav",
+    "seconds": 4.08,
+    "sha256": "bc376b1bb2abee592e9307dc5c311c608cb92e65d95af3f01d613a357a9299d9",
+    "text": "тебе мы с утренней зарей наполним кубок на прощанье"
+  },
+  {
+    "path": "test/test-00000-of-00001-466.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0024.wav",
+    "seconds": 4.74,
+    "sha256": "7235872c3a22a83619aa086d3f79d142f5e53273584408457e675b9d308702ef",
+    "text": "приди на мирное призванье приди о путник молодой"
+  },
+  {
+    "path": "test/test-00000-of-00001-468.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0026.wav",
+    "seconds": 7.76,
+    "sha256": "dc20ae1971062bb889153cba600a28928ba682c50f2ef82099539e4a649c2b8b",
+    "text": "укройся в терем наш отрадный она манит она поет и юный хан уж под стеною"
+  },
+  {
+    "path": "test/test-00000-of-00001-469.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0027.wav",
+    "seconds": 3.78,
+    "sha256": "71284f93a24c84e11c44a855fb1e5361d22e2f4138cecf3b8456f023b3985010",
+    "text": "его встречают у ворот девицы красные толпою"
+  },
+  {
+    "path": "test/test-00000-of-00001-470.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0028.wav",
+    "seconds": 2.94,
+    "sha256": "3e9ec29f428bcf3f874f2d9630517037240e7c53e6db98907193951cb25c5704",
+    "text": "при шуме ласковых речей он окружен"
+  },
+  {
+    "path": "test/test-00000-of-00001-473.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0032.wav",
+    "seconds": 3.84,
+    "sha256": "eb78ca21c909d1f22ce718e6204a9ff30a80aeb01936b265a388b4d3240ae9bd",
+    "text": "одежда неги заменит железные доспехи брани"
+  },
+  {
+    "path": "test/test-00000-of-00001-474.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0033.wav",
+    "seconds": 4.24,
+    "sha256": "b3f1a11cbf335982287990ddcd1236f8f80f5ba5143301c6865ed2e82d42164d",
+    "text": "но прежде юношу ведут к великолепной русской бане"
+  },
+  {
+    "path": "test/test-00000-of-00001-475.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0034.wav",
+    "seconds": 11.12,
+    "sha256": "41bcf2ffb042dca479617667e8a99e3e87159989f33f67cb7134eab867b98305",
+    "text": "уж волны дымные текут в ее серебряные чаны и брызжут хладные фонтаны разостлан роскошью ковер на нем усталый хан ложится"
+  },
+  {
+    "path": "test/test-00000-of-00001-477.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0036.wav",
+    "seconds": 10.72,
+    "sha256": "e91c3efd4eea2d7097d031101aa03a1e15a0f9b02fe20bfc3cf6366150d40329",
+    "text": "потупя неги полный взор прелестные полунагие в заботе нежной и немой вкруг хана девы молодые теснятся резвою толпой"
+  },
+  {
+    "path": "test/test-00000-of-00001-482.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0041.wav",
+    "seconds": 6.82,
+    "sha256": "d432696d5594d5d03c4a374b4c206ab5c7fc23bd433432b37c33dd1d4dcaeefc",
+    "text": "одетый в бархатные ткани в кругу прелестных дев ратмир садится за богатый пир"
+  },
+  {
+    "path": "test/test-00000-of-00001-485.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0045.wav",
+    "seconds": 4.12,
+    "sha256": "b81277aebacfcfa9a32634d4bc74b12274ce4a8a5acf447b6edd05e827e1a9bf",
+    "text": "его уста полуоткрыты лобзанье тайное манят"
+  },
+  {
+    "path": "test/test-00000-of-00001-488.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0048.wav",
+    "seconds": 7.28,
+    "sha256": "de22ddc7087689201aeb5088a54b3eb2e20c4f2250f13073a3c3fa02e1922009",
+    "text": "пол ревнивый скрыпит под ножкой торопливой и при серебряной луне мелькнула дева"
+  },
+  {
+    "path": "test/test-00000-of-00001-490.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0050.wav",
+    "seconds": 5.08,
+    "sha256": "09999f5a0497bb2b4ecc0215a11caa28c089e5b00819a620f4d7dee24ab6ac81",
+    "text": "она подходит он лежит и в сладострастной неге дремлет"
+  },
+  {
+    "path": "test/test-00000-of-00001-492.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0052.wav",
+    "seconds": 9.06,
+    "sha256": "395390e8419037396afe2cf2bab72553d0b17dc4d023736f9907a841b7eec233",
+    "text": "в молчанье дева перед ним стоит недвижно бездыханна как лицемерная диана пред милым пастырем своим"
+  },
+  {
+    "path": "test/test-00000-of-00001-496.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0056.wav",
+    "seconds": 9.28,
+    "sha256": "a04c692631e3b5474051cae6aa87bd313657fc6127acd4f18ba146d5865a9c4c",
+    "text": "не смею песней продолжать руслан нас должен занимать руслан сей витязь беспримерный в душе герой любовник верный"
+  },
+  {
+    "path": "test/test-00000-of-00001-498.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0058.wav",
+    "seconds": 5.28,
+    "sha256": "7f4501c61524ed4e6f35c59da189f290e873b156fbe5c475a625af8931af5a5f",
+    "text": "но вот уж раннею зарею сияет тихий небосклон все ясно"
+  },
+  {
+    "path": "test/test-00000-of-00001-499.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0059.wav",
+    "seconds": 3.64,
+    "sha256": "c8a311e3ca54ada343e960444f029ebdcdf2f6a65d47ca3b39fc067a6c79624b",
+    "text": "утра луч игривый главы косматый лоб златит"
+  },
+  {
+    "path": "test/test-00000-of-00001-502.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0062.wav",
+    "seconds": 4.4,
+    "sha256": "5b1a81454daefa07c123456af444510a4d3cfecceeeaf8a174c1283c2958da67",
+    "text": "тяжелый пасмурный туман нагие холмы обвивает"
+  },
+  {
+    "path": "test/test-00000-of-00001-504.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0065.wav",
+    "seconds": 4.58,
+    "sha256": "7d79704d5e5e59d130f58120e6826e9283e437d8409a36a9716e3a647a38db5b",
+    "text": "но тайным промыслом храним бесстрашный витязь невредим"
+  },
+  {
+    "path": "test/test-00000-of-00001-505.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0066.wav",
+    "seconds": 6.86,
+    "sha256": "c4df12f54a0a463ccc4bf61550d899d31a8a97eb4785e927004938390d5a05bd",
+    "text": "в его душе желанье дремлет он их не видит им не внемлет одна людмила всюду с ним"
+  },
+  {
+    "path": "test/test-00000-of-00001-509.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0070.wav",
+    "seconds": 5.9,
+    "sha256": "1c5d37385feaf8e51b6e628edf804f5e4a03974522e7f12847bee4116b1d95f9",
+    "text": "но вскоре бедная княжна свое теряет заблужденье и вновь уныла и одна"
+  },
+  {
+    "path": "test/test-00000-of-00001-510.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0071.wav",
+    "seconds": 13.0,
+    "sha256": "ea57bd4e61816e2c041691ea7821da3599058dda4ec6ce170efb8ea2f9ec0849",
+    "text": "рабы влюбленного злодея и день и ночь сидеть не смея меж тем по замку по садам прелестной пленницы искали метались громко призывали однако все по пустякам"
+  },
+  {
+    "path": "test/test-00000-of-00001-511.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0072.wav",
+    "seconds": 11.04,
+    "sha256": "f834d52b486c238866e30bb63733b3352fc87ce8186d4e7f6e33b5ea834882dd",
+    "text": "людмила ими забавлялась в волшебных рощах иногда без шапки вдруг она являлась и кликала сюда сюда и все бросались к ней толпою"
+  },
+  {
+    "path": "test/test-00000-of-00001-512.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0073.wav",
+    "seconds": 6.24,
+    "sha256": "b5964945f5e7b074bf5bf711e369587e59bfa85d45c364492e64fee741c6b238",
+    "text": "но в сторону незрима вдруг она неслышною стопою от хищных убегала рук"
+  },
+  {
+    "path": "test/test-00000-of-00001-519.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0080.wav",
+    "seconds": 12.92,
+    "sha256": "3a8667de8a15c4ea47c107b7599da4f2b2992b98700f1bd53bf3031643687257",
+    "text": "так лемноса хромой кузнец прияв супружеский венец из рук прелестной цитереи раскинул сеть ее красам открыв насмешливым богам киприды нежные затеи"
+  },
+  {
+    "path": "test/test-00000-of-00001-521.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0082.wav",
+    "seconds": 9.64,
+    "sha256": "4b1a7174790b153f311493587babdf04065eeb059c417d6479122a16476090b8",
+    "text": "вдруг слышит кличут милый друг и видит верного руслана его черты походка стан"
+  },
+  {
+    "path": "test/test-00000-of-00001-524.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0085.wav",
+    "seconds": 6.8,
+    "sha256": "60b2d3cebf199542b325ac21c8a9a8e768b768ebc1c430a66635227a6c39a72a",
+    "text": "что с тобою уже достигла обняла о ужас призрак исчезает"
+  },
+  {
+    "path": "test/test-00000-of-00001-531.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_04_pushkin_0092.wav",
+    "seconds": 4.48,
+    "sha256": "de9206071a88da1c37e9670d9b26852fa0689556aefad629760f0250baa12bb3",
+    "text": "и он летит к безвестной встрече закинув бороду за плечи"
+  },
+  {
+    "path": "test/test-00000-of-00001-532.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0002.wav",
+    "seconds": 4.18,
+    "sha256": "8030c79b3b4b264484828e25b619d832f187ced5900f9349de22ce2f700c9acf",
+    "text": "скажите можно ли сравнить ее с дельфирою суровой"
+  },
+  {
+    "path": "test/test-00000-of-00001-535.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0005.wav",
+    "seconds": 4.28,
+    "sha256": "077571d95364c521264d3999ae5c8d846f02ee6cc4f2367415ec87acb3219768",
+    "text": "а та под юбкою гусар лишь дайте ей усы да шпоры"
+  },
+  {
+    "path": "test/test-00000-of-00001-536.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0007.wav",
+    "seconds": 11.74,
+    "sha256": "8eb718659c7179832e0193ae1cae0662ff3d4884da5094781a82af27a1651cdc",
+    "text": "но верьте мне блажен и тот кто от дельфиры убегает и даже с нею незнаком да впрочем дело не о том но кто трубил"
+  },
+  {
+    "path": "test/test-00000-of-00001-537.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0008.wav",
+    "seconds": 7.0,
+    "sha256": "3f918c521267b3e0746e511e5f98a1afa2559dc8affe97fbf73e1e4ff9583343",
+    "text": "кто чародея на сечу грозну вызывал кто колдуна перепугал руслан"
+  },
+  {
+    "path": "test/test-00000-of-00001-540.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0011.wav",
+    "seconds": 8.72,
+    "sha256": "dff1dc1ce258543e2058ac49f3af6488baead4d6e467337c2c94ff4c038d464c",
+    "text": "внезапно он по шлему крепкому стальному рукой незримой поражен удар упал подобно грому"
+  },
+  {
+    "path": "test/test-00000-of-00001-541.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0012.wav",
+    "seconds": 9.92,
+    "sha256": "f044a87429242a3edbbcd7d3047445c032553ee04362b7c417f8628db73d72b6",
+    "text": "руслан подъемлет смутный взор и видит прямо над главою с подъятой страшной булавою летает карла черномор"
+  },
+  {
+    "path": "test/test-00000-of-00001-545.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0016.wav",
+    "seconds": 19.58,
+    "sha256": "b2966912a6b4b23ac38c608166799967c0599d454eb900dd1d71acd6042a09d8",
+    "text": "руслан не говоря ни слова с коня долой к нему спешит поймал за бороду хватает волшебник силится кряхтит и вдруг с русланом улетает ретивый конь вослед глядит уже колдун под облаками на бороде герой висит"
+  },
+  {
+    "path": "test/test-00000-of-00001-548.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0019.wav",
+    "seconds": 11.7,
+    "sha256": "eeaaaec00d4b9de355def13f8134e4a259c33db7a5051cad2ce0e7d78ba64af5",
+    "text": "меж тем на воздухе слабея и силе русской изумясь волшебник гордому руслану коварно молвит слушай князь тебе вредить я перестану"
+  },
+  {
+    "path": "test/test-00000-of-00001-549.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0020.wav",
+    "seconds": 10.59,
+    "sha256": "b1f6ba4f9ccfc814a0b6d9c00ab7b214daf66612b022a52729c39abba9a7e54d",
+    "text": "младое мужество любя забуду все прощу тебя спущусь но только с уговором молчи коварный чародей"
+  },
+  {
+    "path": "test/test-00000-of-00001-552.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0023.wav",
+    "seconds": 11.18,
+    "sha256": "fabd63129043f8bbb322762892c3de9dfa36dfa8b5afc3ade8f7048370e7ce62",
+    "text": "в досаде в горести немой напрасно длинной бородой усталый карла потрясает руслан ее не выпускает и щиплет волосы порой"
+  },
+  {
+    "path": "test/test-00000-of-00001-554.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0025.wav",
+    "seconds": 5.82,
+    "sha256": "6e25f07fe2b923e58eae1e33b50c8ff8e6d810765a22783c414294b63ebd63e5",
+    "text": "оставь мне жизнь в твоей я воле скажи спущусь куда велишь"
+  },
+  {
+    "path": "test/test-00000-of-00001-555.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0026.wav",
+    "seconds": 3.08,
+    "sha256": "4dbfcd98928902f5d090911ba1c8000a244b5fc0f5e5babf1ac45fc160f23fa0",
+    "text": "теперь ты наш ага дрожишь"
+  },
+  {
+    "path": "test/test-00000-of-00001-557.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0028.wav",
+    "seconds": 4.84,
+    "sha256": "e740fcbf1c782c7af9296897510d7bc9d4d72a59a2c0a0566073e5b66f893778",
+    "text": "летит и мигом очутился среди своих ужасных гор"
+  },
+  {
+    "path": "test/test-00000-of-00001-564.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0035.wav",
+    "seconds": 8.26,
+    "sha256": "587b669f075d02dfa1f98249c3fefcefdf708f22d809da5fd6d28c26a289b5c9",
+    "text": "в волненье чувств нетерпеливых он отворяет двери в сад идет идет и не находит"
+  },
+  {
+    "path": "test/test-00000-of-00001-568.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0039.wav",
+    "seconds": 6.14,
+    "sha256": "3694dc092bc57a89f97c30b6dabb3a1dcd5dadbe1ee28dc8a75f5fdcf5b5de0b",
+    "text": "с немой тоскою поникнул витязь головою его томит невольный страх"
+  },
+  {
+    "path": "test/test-00000-of-00001-569.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0040.wav",
+    "seconds": 4.44,
+    "sha256": "ffe20fa9203d2b0fc9abdfe50a93c413293de2d4bcd6c59a2f1343af65896a1c",
+    "text": "недвижим он как мертвый камень мрачится разум"
+  },
+  {
+    "path": "test/test-00000-of-00001-570.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0041.wav",
+    "seconds": 5.48,
+    "sha256": "43019ada596098c9806e693b039ef12d8afd2487abff69afddd5ad5e2b793bd2",
+    "text": "дикий пламень и яд отчаянной любви уже текут в его крови"
+  },
+  {
+    "path": "test/test-00000-of-00001-571.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0042.wav",
+    "seconds": 4.94,
+    "sha256": "1c11aa600bab3439ad9f26a3d21545a00c753e710053093756e20d028a3db74c",
+    "text": "казалось тень княжны прекрасной коснулась трепетным устам"
+  },
+  {
+    "path": "test/test-00000-of-00001-575.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0046.wav",
+    "seconds": 12.4,
+    "sha256": "1bd2a84b973bbb9b949b3cc48d920a53a5f174093b9d7baf90d4aad52e513b0d",
+    "text": "повсюду меч звенит и свищет прелестный край опустошен безумный витязь жертвы ищет с размаха вправо влево он пустынный воздух рассекает"
+  },
+  {
+    "path": "test/test-00000-of-00001-577.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0048.wav",
+    "seconds": 5.76,
+    "sha256": "4cd4b13bc3f2e4eef2db0a89709b37dc40276b24b8495880bb73114254cbf7dc",
+    "text": "волшебства вмиг исчезла сила в сетях открылася людмила"
+  },
+  {
+    "path": "test/test-00000-of-00001-578.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0050.wav",
+    "seconds": 4.8,
+    "sha256": "537dc68ea58be6388b7b02251d268ca7293055e706877206dd990f36d983a5ba",
+    "text": "руслан с нее не сводит глаз его терзает вновь кручина"
+  },
+  {
+    "path": "test/test-00000-of-00001-579.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0051.wav",
+    "seconds": 7.18,
+    "sha256": "100c4d3f5a0837c16d114fbb7c72c6282101294e512532a9cc913596991b8543",
+    "text": "но вдруг знакомый слышит глас глас добродетельного финна мужайся князь"
+  },
+  {
+    "path": "test/test-00000-of-00001-580.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0052.wav",
+    "seconds": 3.38,
+    "sha256": "0bc69b7b3243c054875d4e715684ff44307218b51969795f4b5f58798709be47",
+    "text": "в обратный путь ступай со спящею людмилой"
+  },
+  {
+    "path": "test/test-00000-of-00001-582.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0054.wav",
+    "seconds": 10.52,
+    "sha256": "8e2b2c30f7a1acedf92834374b943bf733266a38eb2bda57ceae8d8e12d24b93",
+    "text": "небесный гром на злобу грянет и воцарится тишина и в светлом киеве княжна перед владимиром восстанет от очарованного сна"
+  },
+  {
+    "path": "test/test-00000-of-00001-587.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0059.wav",
+    "seconds": 4.2,
+    "sha256": "6e18fcac8b4f8fe8d5f93c5035593bdf6098d60680c95c1d8de28b393603ace1",
+    "text": "как часто тихое лицо мгновенной розою пылает"
+  },
+  {
+    "path": "test/test-00000-of-00001-591.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0064.wav",
+    "seconds": 14.74,
+    "sha256": "0ffdd22778464a5281e8ef4c78aa9166053ee57b27b67c330675ca4f75203364",
+    "text": "но юный князь бесплодным пламенем томясь ужель страдалец постоянный супругу только сторожил и в целомудренном мечтанье смирив нескромное желанье свое блаженство находил"
+  },
+  {
+    "path": "test/test-00000-of-00001-594.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0067.wav",
+    "seconds": 9.1,
+    "sha256": "67fa0378bd64f004b6841b399a51971d086128355e404466c06908549cef86bd",
+    "text": "пастушки сон княжны прелестной не походил на ваши сны порой томительной весны на мураве в тени древесной"
+  },
+  {
+    "path": "test/test-00000-of-00001-596.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0069.wav",
+    "seconds": 13.38,
+    "sha256": "964937c450a89e427a97877698ce732a15dda369dee62b9d271957191a099337",
+    "text": "ах первый поцелуй любви дрожащий легкий торопливый не разогнал друзья мои ее дремоты терпеливой но полно я болтаю вздор к чему любви воспоминанье"
+  },
+  {
+    "path": "test/test-00000-of-00001-597.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0070.wav",
+    "seconds": 3.8,
+    "sha256": "16c83f0f45bd7401ed0bc7e537d1b52f7c187ba965dd19b55d100c0b7da4fbb7",
+    "text": "ее утеха и страданье забыты мною с давних пор"
+  },
+  {
+    "path": "test/test-00000-of-00001-598.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0071.wav",
+    "seconds": 5.3,
+    "sha256": "d45753198bb52f8f62f7c57d182b08d6e1242b8e13ab4fed6e065a6fdfb4a6d7",
+    "text": "теперь влекут мое вниманье княжна руслан и черномор"
+  },
+  {
+    "path": "test/test-00000-of-00001-605.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0078.wav",
+    "seconds": 3.96,
+    "sha256": "102900a5b31e7456ca48dce32a1234d0817b7085640a98d965b3676de088197b",
+    "text": "над полумертвой головою последний день уж тяготел"
+  },
+  {
+    "path": "test/test-00000-of-00001-606.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0079.wav",
+    "seconds": 4.56,
+    "sha256": "8ee1627a3a5edf1817a03417749647e8e57ea5a1153c5e1abce6f34c427c4bf3",
+    "text": "к ней храбрый витязь прилетел с людмилой с карлой за спиною"
+  },
+  {
+    "path": "test/test-00000-of-00001-609.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0082.wav",
+    "seconds": 6.2,
+    "sha256": "b691ed3c1b72a304e9090f34acf774c798cc8e2c45eb08a5b3f40305a46664bb",
+    "text": "узнала витязя она и брата с ужасом узнала надулись ноздри"
+  },
+  {
+    "path": "test/test-00000-of-00001-611.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0084.wav",
+    "seconds": 8.4,
+    "sha256": "a2697e101fe7f79dd544d8bc595db3b8db8d02159a54b3d4f81a3bc24183dc4c",
+    "text": "в смятенье в бешенстве немом она зубами скрежетала и брату хладным языком укор невнятный лепетала"
+  },
+  {
+    "path": "test/test-00000-of-00001-613.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0087.wav",
+    "seconds": 9.02,
+    "sha256": "7eccdf51f46a99f97272af722cb9d2b3e25841ac5af897f9e364c15e7b50b5ce",
+    "text": "на склоне темных берегов какой то речки безымянной в прохладном сумраке лесов стоял поникшей хаты кров густыми соснами венчанный"
+  },
+  {
+    "path": "test/test-00000-of-00001-615.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0090.wav",
+    "seconds": 9.16,
+    "sha256": "6a451e255b7a813e4a073ce30e6d8d68a9eeb4cfd8414f538246d3964b0293c0",
+    "text": "и там казалось тишина с начала мира воцарилась руслан остановил коня все было тихо безмятежно"
+  },
+  {
+    "path": "test/test-00000-of-00001-616.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0091.wav",
+    "seconds": 5.92,
+    "sha256": "069618e49c13ef20aa092e0cc8da36dc184d7883c8da6295c7e6d38e42cc1828",
+    "text": "от рассветающего дня долина с рощею прибрежной сквозь утренний сияла дым"
+  },
+  {
+    "path": "test/test-00000-of-00001-621.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0096.wav",
+    "seconds": 2.93,
+    "sha256": "da07d532885d227f6ae7b238b2f960cb10a794e8ebf6a720e436c2a4894569e3",
+    "text": "из темной хаты выбегает младая дева"
+  },
+  {
+    "path": "test/test-00000-of-00001-625.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0100.wav",
+    "seconds": 18.28,
+    "sha256": "b4e76e263a671f69c622c6d08663ba8392c8d4132ca1505c8625cc65e3e6ae09",
+    "text": "хазарский хан избранный славой ратмир в любви в войне кровавой его соперник молодой ратмир в пустыне безмятежной людмилу славу позабыл и им навеки изменил в объятиях подруги нежной"
+  },
+  {
+    "path": "test/test-00000-of-00001-632.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0107.wav",
+    "seconds": 2.63,
+    "sha256": "dc8f283a96ff4e7f4252330e22d84a29bceeb7d78015296a9d6ac701f5d705cc",
+    "text": "она мне жизнь она мне радость"
+  },
+  {
+    "path": "test/test-00000-of-00001-635.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0110.wav",
+    "seconds": 4.92,
+    "sha256": "56a693e624f9bff10ed3599094acb7e1eecd4fde7adaa597a4f52427c8d9f0b5",
+    "text": "двенадцать дев меня любили я для нее покинул их"
+  },
+  {
+    "path": "test/test-00000-of-00001-640.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0115.wav",
+    "seconds": 7.26,
+    "sha256": "d6395f9b12421672d409a9781b2c9951453ad9d579c1e5a48288564b87e2cfa0",
+    "text": "чернеет лес темна гора встает луна все тихо стало герою в путь давно пора"
+  },
+  {
+    "path": "test/test-00000-of-00001-641.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0116.wav",
+    "seconds": 6.2,
+    "sha256": "5d221d35ea33856cad28d3f8aae2a2c22af4acede9318dca52134169bda603a5",
+    "text": "накинув тихо покрывало на деву спящую руслан идет и на коня садится"
+  },
+  {
+    "path": "test/test-00000-of-00001-642.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0117.wav",
+    "seconds": 8.86,
+    "sha256": "e41e809875f1c3000d1935c1a90e7e2d38ee5505bd19f548bed59a22f3c59e77",
+    "text": "задумчиво безмолвный хан душой вослед ему стремится руслану счастия побед и славы и любви желает"
+  },
+  {
+    "path": "test/test-00000-of-00001-649.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0124.wav",
+    "seconds": 4.26,
+    "sha256": "fa4ea70f6884defa2bc531f3045dcaf01f14bca7dc296c730897e4917627a577",
+    "text": "тропами мрачными дубрав за нею следует фарлаф"
+  },
+  {
+    "path": "test/test-00000-of-00001-656.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0131.wav",
+    "seconds": 4.52,
+    "sha256": "39a82067f21ee1d4e6266d8911f01ef82b0fd4b8609a76d154b1c0f31c07e311",
+    "text": "знакомый глас призывный стон из тихой бездны вылетает"
+  },
+  {
+    "path": "test/test-00000-of-00001-657.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0132.wav",
+    "seconds": 5.22,
+    "sha256": "9c422439ff95c6862226330db6c86462e3af3f8b69946c24bcc81faedc549758",
+    "text": "руслан стремится за женой стремглав летит во тьме глубокой"
+  },
+  {
+    "path": "test/test-00000-of-00001-659.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0134.wav",
+    "seconds": 8.78,
+    "sha256": "ad30523f7e8aba57cf97b9fbe684b4a68169596412e91034f6368a9fd42b8702",
+    "text": "и так же гневен старый князь как в день ужасный расставанья и все сидят не шевелясь не смея перервать молчанья"
+  },
+  {
+    "path": "test/test-00000-of-00001-664.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0139.wav",
+    "seconds": 7.2,
+    "sha256": "0b29205252ff51abdd972da67bebb24e92478af98386820d39c2aabf2eafe4ef",
+    "text": "и вдруг раздался гуслей беглый звук и голос вещего баяна певца героев и забав"
+  },
+  {
+    "path": "test/test-00000-of-00001-668.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0143.wav",
+    "seconds": 7.44,
+    "sha256": "40d5e23765c5a89415ece2241905668cbdc0f7233549be60d399bcb4d1ed3c2c",
+    "text": "в дремоту тяжко погружен он льет мучительные слезы в волненьи мыслит это сон"
+  },
+  {
+    "path": "test/test-00000-of-00001-673.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0148.wav",
+    "seconds": 6.3,
+    "sha256": "5f06ac7ee54c8472f225876327a9abe0c4c0f19a93a82cc42fc0b1055f02477f",
+    "text": "конь героя врага почуя закипел заржал и топнул знак напрасный"
+  },
+  {
+    "path": "test/test-00000-of-00001-674.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0150.wav",
+    "seconds": 8.12,
+    "sha256": "772e5a1590304f10bcb17bd566a15689a5af0660eb7540b88a0b4878a2ef05af",
+    "text": "изменник ведьмой ободренный герою в грудь рукой презренной вонзает трижды хладну сталь"
+  },
+  {
+    "path": "test/test-00000-of-00001-675.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0151.wav",
+    "seconds": 4.7,
+    "sha256": "cf7e4462c97a559894fa76cf3158159bcc0db3e5be37effa55d2b980ce4d2b5b",
+    "text": "и мчится боязливо вдаль с своей добычей драгоценной"
+  },
+  {
+    "path": "test/test-00000-of-00001-676.wav",
+    "speaker": "3056",
+    "source": "audio/3056/2145/poemi_05_pushkin_0152.wav",
+    "seconds": 6.98,
+    "sha256": "6641a5fae2d6338b84b4f511f0bd92f24809299ee0924ed1c325f1264ccb6006",
+    "text": "всю ночь бесчувственный руслан лежал во мраке под горою часы летели"
+  },
+  {
+    "path": "test/test-00000-of-00001-680.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0003.wav",
+    "seconds": 6.02,
+    "sha256": "3debff668a49887f42a2f492134827cd883335a0e6a6e5f8c9573ddb524c4fae",
+    "text": "дышу тобой и гордой славы невнятен мне призывный клик"
+  },
+  {
+    "path": "test/test-00000-of-00001-681.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0004.wav",
+    "seconds": 5.62,
+    "sha256": "4bb10778361739015569bb9b0ef6a2314cac1e43a790c3b1ba0a564de2a7f423",
+    "text": "меня покинул тайный гений и вымыслов и сладких дум"
+  },
+  {
+    "path": "test/test-00000-of-00001-684.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0007.wav",
+    "seconds": 11.14,
+    "sha256": "38a890d217a3b23a6210e9084b74a7a7865cfeed158bc08ccb9eb039c8f37661",
+    "text": "мой богатырь моя людмила владимир ведьма черномор и финна верные печали твое мечтанье занимали"
+  },
+  {
+    "path": "test/test-00000-of-00001-685.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0008.wav",
+    "seconds": 4.92,
+    "sha256": "8f2d1b6b06be573b69ed216852e094db5a2e1cfe371fa92c1d42768a62a3f482",
+    "text": "ты слушая мой легкий вздор с улыбкой иногда дремала"
+  },
+  {
+    "path": "test/test-00000-of-00001-689.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0012.wav",
+    "seconds": 15.6,
+    "sha256": "d6f00920ca92e50d4acc24711113e484a297987f780d87c52a2ae9d7261bb5c0",
+    "text": "лежит он мертвый в чистом поле уж кровь его не льется боле над ним летает жадный вран безгласен рог недвижны латы не шевелится шлем косматый"
+  },
+  {
+    "path": "test/test-00000-of-00001-692.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0015.wav",
+    "seconds": 6.26,
+    "sha256": "26ea262819520b4c30f5e63754058e9a435b51f87bf72e3a820a62e8c2b1e9d1",
+    "text": "но князя крепок хладный сон и долго щит его не грянет а черномор"
+  },
+  {
+    "path": "test/test-00000-of-00001-694.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0017.wav",
+    "seconds": 7.34,
+    "sha256": "6b53b96663e4ce0ddb2de0dedbc075e34eb9362edbbba372cb152ca572b04ab1",
+    "text": "усталый сонный и сердитый княжну героя моего бранил от скуки молчаливо"
+  },
+  {
+    "path": "test/test-00000-of-00001-696.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0019.wav",
+    "seconds": 9.2,
+    "sha256": "7b76130c082ee5f09e7033f872aaa10aaab67685a671a0dfa2fabd2a849928c6",
+    "text": "злодей от радости дрожит и мнит свершилось я на воле но старый карла был неправ"
+  },
+  {
+    "path": "test/test-00000-of-00001-700.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0023.wav",
+    "seconds": 5.1,
+    "sha256": "b24a1e7927c2b5c2400c9ba484549f44812247d92b1ccc142c861946516f1597",
+    "text": "в волненье радостном народ валит за всадником теснится"
+  },
+  {
+    "path": "test/test-00000-of-00001-701.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0024.wav",
+    "seconds": 5.16,
+    "sha256": "4596f1f498f5c3a0c613de329fbfd10b1cb685562ee1aad55be7dd1ce2cd4e79",
+    "text": "бегут обрадовать отца и вот изменник у крыльца"
+  },
+  {
+    "path": "test/test-00000-of-00001-702.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0025.wav",
+    "seconds": 10.18,
+    "sha256": "4d74f27a5c3a881105a4dcf8f50c43e0a0ca1b38e172d8e107e061d01b4ef5fe",
+    "text": "влача в душе печали бремя владимир солнышко в то время в высоком тереме своем сидел томясь привычной думой"
+  },
+  {
+    "path": "test/test-00000-of-00001-703.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0027.wav",
+    "seconds": 8.61,
+    "sha256": "801a92c14fd2742afa144b87f3ca4d7a0498bb7b43c883a8841d36fc0c827d17",
+    "text": "вдруг внемлет он перед крыльцом волненье крики шум чудесный дверь отворилась"
+  },
+  {
+    "path": "test/test-00000-of-00001-704.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0028.wav",
+    "seconds": 3.5,
+    "sha256": "8aa560088eb00f82b3521a3632837316e5ec55915d358335609e3d0cf3a8d784",
+    "text": "перед ним явился воин неизвестный"
+  },
+  {
+    "path": "test/test-00000-of-00001-709.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0033.wav",
+    "seconds": 4.02,
+    "sha256": "53d7082f48de614b98d23be8fe8b9a25e3d6abfafb76dab69440ab5342fb1df9",
+    "text": "и старец беспокойный взгляд вперил на витязя в молчанье"
+  },
+  {
+    "path": "test/test-00000-of-00001-710.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0034.wav",
+    "seconds": 16.76,
+    "sha256": "2497042d3350297f6927e523fe0e734b2bac8d2f7a34e5fab33847531d9d61c9",
+    "text": "но хитро перст к устам прижав людмила спит сказал фарлаф я так нашел ее недавно в пустынных муромских лесах у злого лешего в руках там совершилось дело славно три дня мы билися"
+  },
+  {
+    "path": "test/test-00000-of-00001-713.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0037.wav",
+    "seconds": 4.66,
+    "sha256": "b21541f7306233145b0d82aa166875c86b3f3f6f60b37eb9d90fb8d6d6315176",
+    "text": "а нам надежда и терпенье одни остались в утешенье"
+  },
+  {
+    "path": "test/test-00000-of-00001-717.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0041.wav",
+    "seconds": 2.92,
+    "sha256": "dbe06cdcfde744be7198151128da3087a4bfda438c25f7b9054e889275b5ae13",
+    "text": "князья и витязи кругом стоят унылы"
+  },
+  {
+    "path": "test/test-00000-of-00001-719.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0043.wav",
+    "seconds": 7.63,
+    "sha256": "34832e406f0dd65ee266b8f0fd07ed131675d3357c2cdb75d5f74e81a9793663",
+    "text": "старый князь тоской тяжелой изнурясь к ногам людмилы сединами приник с безмолвными слезами"
+  },
+  {
+    "path": "test/test-00000-of-00001-726.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0050.wav",
+    "seconds": 3.96,
+    "sha256": "4686769b27b6a36dacc52b63c2cbbc07e744372ebce9d5e7e9fdbee1c50331d4",
+    "text": "и видят в утреннем тумане шатры белеют за рекой"
+  },
+  {
+    "path": "test/test-00000-of-00001-728.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0052.wav",
+    "seconds": 7.44,
+    "sha256": "226f3499e0bd5d05e16eca0b5e3907baa10e694e0d2a3ef49fa22cda353ccfe2",
+    "text": "идут походные телеги костры пылают на холмах беда восстали печенеги"
+  },
+  {
+    "path": "test/test-00000-of-00001-730.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0055.wav",
+    "seconds": 16.0,
+    "sha256": "3da83d81e15dfa9dd4915fcbda6a8651ec1a581637138906bf886c0b633bd8a8",
+    "text": "кругом все тихо ветры спят прохлада вешняя не веет столетни сосны не шумят не вьются птицы лань не смеет в жар летний пить из тайных вод"
+  },
+  {
+    "path": "test/test-00000-of-00001-732.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0057.wav",
+    "seconds": 4.62,
+    "sha256": "470f742fb21d3aec5171234b1b9e729f217cf569a6629d11d72702a705024f8b",
+    "text": "с двумя кувшинами пустыми предстал отшельник перед ними"
+  },
+  {
+    "path": "test/test-00000-of-00001-735.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0060.wav",
+    "seconds": 10.08,
+    "sha256": "8bae18cc1785b4c19dee90c36dcb563f0435fead482da7c4cf10d5a9b1f3492f",
+    "text": "наполнил в воздухе пропал и очутился в два мгновенья в долине где руслан лежал в крови безгласный без движенья"
+  },
+  {
+    "path": "test/test-00000-of-00001-737.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0064.wav",
+    "seconds": 14.86,
+    "sha256": "1eb1c36d4251a11636d3efe69661cac735f064c69bfd4643db5335b0d1cb4398",
+    "text": "вещий финн его зовет и обнимает судьба свершилась о мой сын тебя блаженство ожидает тебя зовет кровавый пир твой грозный меч бедою грянет"
+  },
+  {
+    "path": "test/test-00000-of-00001-740.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0068.wav",
+    "seconds": 15.53,
+    "sha256": "deabeff946e72a74b82a4a888a0bc62c553821c139656e6c7c15a2fce41bf1f1",
+    "text": "упоенный восторгом пылким и немым руслан для жизни пробужденный подъемлет руки вслед за ним но ничего не слышно боле руслан один в пустынном поле"
+  },
+  {
+    "path": "test/test-00000-of-00001-754.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0085.wav",
+    "seconds": 7.5,
+    "sha256": "4efcb9edfd105d9fe1f73ce8a4ec1943109a837d0ff2982438ca70a2c7fc2bf7",
+    "text": "за грудами кровавых тел бойцы сомкнули томны очи и крепок был их бранный сон"
+  },
+  {
+    "path": "test/test-00000-of-00001-755.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0086.wav",
+    "seconds": 7.92,
+    "sha256": "60b301dec20994177e9f76703adeae3c0f3733248deff3c5dbb7a56930bb72ef",
+    "text": "лишь изредка на поле битвы был слышен падших скорбный стон и русских витязей молитвы"
+  },
+  {
+    "path": "test/test-00000-of-00001-759.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0090.wav",
+    "seconds": 11.52,
+    "sha256": "beb3486008ab3fdee5ba6f53817c9b685fbedd241791d4ec61bad4623bdc0a46",
+    "text": "вдруг сон прервался вражий стан с тревогой шумною воспрянул внезапный крик сражений грянул смутилось сердце киевлян"
+  },
+  {
+    "path": "test/test-00000-of-00001-763.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0095.wav",
+    "seconds": 11.72,
+    "sha256": "212e0d00b5864eec7e27f22cb3bdeda03f47a0e33cd0a096cb4019a13ac8843b",
+    "text": "в одно мгновенье бранный луг покрыт холмами тел кровавых живых раздавленных безглавых громадой копий стрел кольчуг"
+  },
+  {
+    "path": "test/test-00000-of-00001-764.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0096.wav",
+    "seconds": 13.14,
+    "sha256": "901c4e6d01ac0a5a7117c850c307e071933d76d27ce6178b49cf89c644705e7a",
+    "text": "на трубный звук на голос боя дружины конные славян помчались по следам героя сразились гибни басурман объемлет ужас печенегов"
+  },
+  {
+    "path": "test/test-00000-of-00001-766.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0099.wav",
+    "seconds": 4.6,
+    "sha256": "0d030723dcb065bfd2e6e3aa4aca95ae2ad42457d19938f6d43230c633972a83",
+    "text": "струится кровь с кольчуги медной на шлеме вьется борода"
+  },
+  {
+    "path": "test/test-00000-of-00001-768.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0101.wav",
+    "seconds": 7.09,
+    "sha256": "26d2b42dae1e661cc4b10ad7ad6374aa76fdef8ffd2ef64b3275d2e683b19b27",
+    "text": "народ восторгом упоенный толпится с кликами кругом и князя радость оживила"
+  },
+  {
+    "path": "test/test-00000-of-00001-776.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0110.wav",
+    "seconds": 7.28,
+    "sha256": "df050cc390c9bcea1d8c9d62c7de41bdbfae58d2b523fb80f4f0ea60f7d779bc",
+    "text": "казалось что какой то сон ее томил мечтой неясной и вдруг узнала это он"
+  },
+  {
+    "path": "test/test-00000-of-00001-778.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0112.wav",
+    "seconds": 8.86,
+    "sha256": "f8a32a3ae9f36e2f0c4c59314bc964ff34372fc0edf44de34e96ce672fe22431",
+    "text": "воскреснув пламенной душой руслан не видит не внимает и старец в радости немой рыдая милых обнимает"
+  },
+  {
+    "path": "test/test-00000-of-00001-779.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0113.wav",
+    "seconds": 7.56,
+    "sha256": "77415c84f8fd3d542004eb67fceb964fe60553479d024ac610f19ec26bf2f98c",
+    "text": "чем кончу длинный мой рассказ ты угадаешь друг мой милый неправый старца гнев погас"
+  },
+  {
+    "path": "test/test-00000-of-00001-780.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_06_pushkin_0114.wav",
+    "seconds": 9.02,
+    "sha256": "21db1b428fee42366084abbe664723da8c613f6acd786c45a17e968c18add595",
+    "text": "фарлаф пред ним и пред людмилой у ног руслана объявил свой стыд и мрачное злодейство счастливый князь ему простил"
+  },
+  {
+    "path": "test/test-00000-of-00001-786.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_07_pushkin_0002.wav",
+    "seconds": 4.46,
+    "sha256": "07e04d714a17df5674bda7e8358b7142356efa4097baa53667255530a73a1b8a",
+    "text": "на крыльях вымысла носимый ум улетал за край земной"
+  },
+  {
+    "path": "test/test-00000-of-00001-787.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_07_pushkin_0003.wav",
+    "seconds": 5.51,
+    "sha256": "a17f3f712aadd3d8d758eb6091e1fda83c4619e2b0a6e9717897fc8cf2f46325",
+    "text": "и между тем грозы незримой сбиралась туча надо мной я погибал"
+  },
+  {
+    "path": "test/test-00000-of-00001-789.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_07_pushkin_0005.wav",
+    "seconds": 4.25,
+    "sha256": "1a4fa425e840a3ccea1bea75418ec11cdd8a7ec7e81090682657619c18f3f147",
+    "text": "ты сохранила мне свободу кипящей младости кумир"
+  },
+  {
+    "path": "test/test-00000-of-00001-791.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_07_pushkin_0007.wav",
+    "seconds": 11.68,
+    "sha256": "4dfc618e4d217251527395794ab611ffd8b672749632d1f4aad9f5fd8fdcb129",
+    "text": "над их вершинами крутыми на скате каменных стремнин питаюсь чувствами немыми и чудной прелестью картин природы дикой и угрюмой"
+  },
+  {
+    "path": "test/test-00000-of-00001-793.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_07_pushkin_0009.wav",
+    "seconds": 10.52,
+    "sha256": "51c8d4b7afcb4953ff1958496692eb5ffffc312a9b5e27bc381e3df7263b308a",
+    "text": "ищу напрасно впечатлений она прошла пора стихов пора любви веселых снов пора сердечных вдохновений"
+  },
+  {
+    "path": "test/test-00000-of-00001-794.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_07_pushkin_0010.wav",
+    "seconds": 7.06,
+    "sha256": "d044b38ed1abc4c0711db6724581800a22eab78ebe6ad3d0dd7458cb6d59f4ee",
+    "text": "восторгов краткий день протек и скрылась от меня навек богиня тихих песнопений"
+  },
+  {
+    "path": "test/test-00000-of-00001-797.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0002.wav",
+    "seconds": 9.76,
+    "sha256": "12dbc5343df306f648e463fa31f333075189b7c0a68f0f5563cd85f5ca4ca7a6",
+    "text": "я сердцем отдыхал друг друга мы любили и бури надо мной свирепость утомили я в мирной пристани богов благословил"
+  },
+  {
+    "path": "test/test-00000-of-00001-801.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0006.wav",
+    "seconds": 13.6,
+    "sha256": "e9c76555c2ea916580b74c6c7730ba2ceea14d2bf85c21fae38e0163705374c7",
+    "text": "ты здесь найдешь воспоминанья быть может милых сердцу дней противуречия страстей мечты знакомые знакомые страданья и тайный глас души моей"
+  },
+  {
+    "path": "test/test-00000-of-00001-802.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0007.wav",
+    "seconds": 14.86,
+    "sha256": "2dc83eda12e171338dbdf181a310ce24974c34f78208fc2cb3ccdb03f95c5309",
+    "text": "мы в жизни розно шли в объятиях покоя едва едва расцвел и вслед отца героя в поля кровавые под тучи вражьих стрел младенец избранный ты гордо полетел"
+  },
+  {
+    "path": "test/test-00000-of-00001-803.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0008.wav",
+    "seconds": 6.92,
+    "sha256": "d4cd73cdec1508af32ef356b099eb285e904f800b0c4f7a25d35ca3b3eaece72",
+    "text": "отечество тебя ласкало с умиленьем как жертву милую как верный свет надежд"
+  },
+  {
+    "path": "test/test-00000-of-00001-812.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0018.wav",
+    "seconds": 3.02,
+    "sha256": "25420a157bd8b157ef54f4fa67864a4bef671125dc53ee07b45e4a63d552522d",
+    "text": "вот русский хищник возопил"
+  },
+  {
+    "path": "test/test-00000-of-00001-816.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0022.wav",
+    "seconds": 4.74,
+    "sha256": "5de7d8910b5c17bf5ace4e12fe063f320508a96bdfbff19cc4785297cad6503d",
+    "text": "над ним летает смертный сон и холодом тлетворным дышит"
+  },
+  {
+    "path": "test/test-00000-of-00001-819.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0025.wav",
+    "seconds": 4.68,
+    "sha256": "b49facec1fd19ff20b8be92508630deb396ebbbfd09f5736895a6eed0c5b31d8",
+    "text": "и жизни дух проснулся в нем невнятный стон в устах раздался"
+  },
+  {
+    "path": "test/test-00000-of-00001-821.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0027.wav",
+    "seconds": 4.54,
+    "sha256": "879ea98d0b998c3bcc33256f79cb8d6b436fc4c1d2b0a4243f83c76a1bfb38cd",
+    "text": "и видит неприступных гор над ним воздвигнулась громада"
+  },
+  {
+    "path": "test/test-00000-of-00001-825.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0031.wav",
+    "seconds": 3.16,
+    "sha256": "a0a623b47a007e2bcf11605c4d516471a0727c64c1022a398ab6e7a62e10de52",
+    "text": "за саклями лежит он у колючего забора"
+  },
+  {
+    "path": "test/test-00000-of-00001-826.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0032.wav",
+    "seconds": 5.16,
+    "sha256": "061675ae57f3cc38d5d783ab83c88318f075014b3048cc529fa267e799325a05",
+    "text": "черкесы в поле нет надзора в пустом ауле все молчит"
+  },
+  {
+    "path": "test/test-00000-of-00001-827.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0033.wav",
+    "seconds": 3.9,
+    "sha256": "678a14c201c63726521298dc287a4766f776e06f512d2bcb449d511b9906a52c",
+    "text": "пред ним пустынные равнины лежат зеленой пеленой"
+  },
+  {
+    "path": "test/test-00000-of-00001-828.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0034.wav",
+    "seconds": 3.82,
+    "sha256": "e0e41dcd396ef09424caab42c64eaf925a7d76dc40eef8406f039095edc612ce",
+    "text": "там холмов тянутся грядой однообразные вершины"
+  },
+  {
+    "path": "test/test-00000-of-00001-829.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0035.wav",
+    "seconds": 8.8,
+    "sha256": "7f3c455d9e41c32841e92f1f7f242568ee4fe39a59a4260f17a7039aa630abbd",
+    "text": "меж них уединенный путь в дали теряется угрюмой и пленника младого грудь тяжелой взволновалась думой"
+  },
+  {
+    "path": "test/test-00000-of-00001-830.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0036.wav",
+    "seconds": 6.84,
+    "sha256": "50cca2194f82fa9249afaaa4a942e655fd623c56b001dfc789fd6e3b929d39eb",
+    "text": "в россию дальний путь ведет в страну где пламенную младость он гордо начал без забот"
+  },
+  {
+    "path": "test/test-00000-of-00001-833.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0040.wav",
+    "seconds": 3.62,
+    "sha256": "47cb272a54acfb7b24b17a55371c9a30bcae37f21e9ed01c9020647fb5b2e4fb",
+    "text": "он одной тебя еще искал в пустынном мире"
+  },
+  {
+    "path": "test/test-00000-of-00001-838.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0045.wav",
+    "seconds": 5.48,
+    "sha256": "9367477dcc759709f78ce4866199fdccbd2611f2fe108657ddaf3c9c54b8d236",
+    "text": "с полей народ идет в аул сверкая светлыми косами пришли"
+  },
+  {
+    "path": "test/test-00000-of-00001-840.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0047.wav",
+    "seconds": 3.52,
+    "sha256": "0c5c69a324387c872d197721b946aa03914fd773a3c58ff4aa5b442f3bce8133",
+    "text": "все в ночной тени объято негою спокойной"
+  },
+  {
+    "path": "test/test-00000-of-00001-842.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0049.wav",
+    "seconds": 3.94,
+    "sha256": "4cb779bdad7238c86f81fb12a279d9cace64425e66c51b016305727a325c4cbe",
+    "text": "оделись пеленою туч кавказа спящие вершины"
+  },
+  {
+    "path": "test/test-00000-of-00001-844.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0051.wav",
+    "seconds": 5.38,
+    "sha256": "7211547d537471187f86cecb6c1d21ab7b27229ca19ecabaf87d28c3a42609d6",
+    "text": "перед ним с приветом нежным и немым стоит черкешенка младая"
+  },
+  {
+    "path": "test/test-00000-of-00001-846.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0053.wav",
+    "seconds": 13.84,
+    "sha256": "13289dfe03de844e6a7edfccd6a241453d0d5655dde3245b19f016f10498ab26",
+    "text": "луною чуть озарена с улыбкой жалости отрадной колена преклонив она к его устам кумыс прохладный подносит тихою рукой но он забыл сосуд целебный"
+  },
+  {
+    "path": "test/test-00000-of-00001-847.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0054.wav",
+    "seconds": 9.06,
+    "sha256": "e87d959691291d4285c856de49378ab3c432285ba95e6968caf10674f8702933",
+    "text": "он ловит жадною душой приятной речи звук волшебный и взоры девы молодой он чуждых слов не понимает"
+  },
+  {
+    "path": "test/test-00000-of-00001-848.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0055.wav",
+    "seconds": 8.02,
+    "sha256": "d54316d7b572d63c70758b4ecfc6349e366e0235c065e8d7e54aee0c73413f7a",
+    "text": "но взор умильный жар ланит но голос нежный говорит живи и пленник оживает"
+  },
+  {
+    "path": "test/test-00000-of-00001-850.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0057.wav",
+    "seconds": 9.16,
+    "sha256": "832e62a479662797b32836063c838993bf49de2f49cd94e3c0a1bcc4444eea3d",
+    "text": "потом на камень вновь склонился отягощенною главой но все к черкешенке младой угасший взор его стремился"
+  },
+  {
+    "path": "test/test-00000-of-00001-852.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0059.wav",
+    "seconds": 3.76,
+    "sha256": "be27db2c9b91ae605cb6cfed28b2c45c69501cab41d349a6aceff6d44a3cfe73",
+    "text": "как бы участием немым утешить пленника хотела"
+  },
+  {
+    "path": "test/test-00000-of-00001-854.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0061.wav",
+    "seconds": 7.24,
+    "sha256": "8fed9fa8b245569e5fb954296dc6726dec240fdfbd328997d22233d12dc80fc2",
+    "text": "она вздыхала и не раз слезами очи наполнялись за днями дни прошли как тень"
+  },
+  {
+    "path": "test/test-00000-of-00001-855.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0062.wav",
+    "seconds": 4.42,
+    "sha256": "338d4730825c3d9b33c4a3083a05723843b844acbcc684619a74331c6fa498f2",
+    "text": "в горах окованный у стада проводит пленник каждый день"
+  },
+  {
+    "path": "test/test-00000-of-00001-856.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0063.wav",
+    "seconds": 4.02,
+    "sha256": "198512532aeb3f00ebe9df8ff3a42564c3c7d259f3ca4dceaa98f550847b0fbf",
+    "text": "пещеры влажная прохлада его скрывает в летний зной"
+  },
+  {
+    "path": "test/test-00000-of-00001-857.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0064.wav",
+    "seconds": 18.86,
+    "sha256": "9063f23637a2702ac975f87724f4b8816810b2ce87c28fbfcbc43b79668a6e02",
+    "text": "когда же рог луны сребристой блеснет за мрачною горой черкешенка тропой тенистой приносит пленнику вино кумыс и ульев сот душистый и белоснежное пшено с ним тайный ужин разделяет на нем покоит нежный взор"
+  },
+  {
+    "path": "test/test-00000-of-00001-858.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0065.wav",
+    "seconds": 4.46,
+    "sha256": "a3efb84b666e8665d71d95216bb6f438d26b3d79c5c13cddee067a4398b6f8d2",
+    "text": "с неясной речию сливает очей и знаков разговор"
+  },
+  {
+    "path": "test/test-00000-of-00001-860.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0068.wav",
+    "seconds": 9.7,
+    "sha256": "6b79a7ed9601c977b6e60fb0b0bf3bbb67388a567a64429ea5a8e92db28d0f09",
+    "text": "не мог он сердцем отвечать любви младенческой открытой быть может сон любви забытой боялся он воспоминать"
+  },
+  {
+    "path": "test/test-00000-of-00001-861.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0069.wav",
+    "seconds": 18.5,
+    "sha256": "9f458db1a2dc620c8ee422c710cc793c01330e2cea974ecdc24d3d8aa163fd17",
+    "text": "не вдруг увянет наша младость не вдруг восторги бросят нас и неожиданную радость еще обнимем мы не раз но вы живые впечатленья первоначальная любовь небесный пламень упоенья не прилетаете вы вновь"
+  },
+  {
+    "path": "test/test-00000-of-00001-862.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0070.wav",
+    "seconds": 4.28,
+    "sha256": "b36ca9944850d8cc70783e911b1b69182e229837141389a01150748a5e650a6e",
+    "text": "казалось пленник безнадежный к унылой жизни привыкал"
+  },
+  {
+    "path": "test/test-00000-of-00001-864.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0072.wav",
+    "seconds": 13.27,
+    "sha256": "9270246165afb1ec8a70d6f9e76821ac6452aac9c3d562a5c029c95fa2560820",
+    "text": "влачася меж угрюмых скал в час ранней утренней прохлады вперял он любопытный взор на отдаленные громады седых румяных синих гор великолепные картины"
+  },
+  {
+    "path": "test/test-00000-of-00001-867.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0075.wav",
+    "seconds": 4.56,
+    "sha256": "bafc3ed346b18a1433b968b04463da283b687af98946454fe752f280ae36ea99",
+    "text": "у ног его дымились тучи в степи взвивался прах летучий"
+  },
+  {
+    "path": "test/test-00000-of-00001-868.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0076.wav",
+    "seconds": 4.02,
+    "sha256": "42664e941a311fb2326b51d2c54a519be5b30e5362ca390842a7268420676820",
+    "text": "уже приюта между скал елень испуганный искал"
+  },
+  {
+    "path": "test/test-00000-of-00001-872.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0081.wav",
+    "seconds": 4.04,
+    "sha256": "dc6791b9cf281afed25391ec4803c9947c327027fca1a2c1d47b581b874f6b8a",
+    "text": "но европейца все вниманье народ сей чудный привлекал"
+  },
+  {
+    "path": "test/test-00000-of-00001-875.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0084.wav",
+    "seconds": 8.78,
+    "sha256": "919529a0ead71311dce470c5b3f2b1d2320b5dcd43c27ab8e445d331c2b6e584",
+    "text": "он любовался красотой одежды бранной и простой черкес оружием обвешен он им гордится им утешен"
+  },
+  {
+    "path": "test/test-00000-of-00001-876.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0085.wav",
+    "seconds": 10.32,
+    "sha256": "0310ab30ada6973d1180df7d38a38465e22f8fb9471bef7108d5d6bb8cfc3bbd",
+    "text": "на нем броня пищаль колчан кубанский лук кинжал аркан и шашка вечная подруга его трудов его досуга"
+  },
+  {
+    "path": "test/test-00000-of-00001-878.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_08_pushkin_0087.wav",
+    "seconds": 3.62,
+    "sha256": "472b434ac7d882ef769aebca553a267d9e34f63299b6ac3159e207f815c914ed",
+    "text": "все тот же вид непобедимый непреклонный"
+  },
+  {
+    "path": "test/test-00000-of-00001-886.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0005.wav",
+    "seconds": 7.22,
+    "sha256": "88f4a59d278156f581474926511ab25f576c17114534ea23cfed102ee35c1981",
+    "text": "к моей постеле одинокой черкес младой и черноокой не крался в тишине ночной"
+  },
+  {
+    "path": "test/test-00000-of-00001-888.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0008.wav",
+    "seconds": 4.96,
+    "sha256": "21f036fc841253cab6873aeb538e31cea8404ee23b34c588998de9b03158c3b0",
+    "text": "но умолю отца и брата не то найду кинжал иль яд"
+  },
+  {
+    "path": "test/test-00000-of-00001-893.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0013.wav",
+    "seconds": 4.62,
+    "sha256": "17dec89cc9f99ea17938b74fe8f2417672d0402827caacc7b374f91e517c2cea",
+    "text": "лежала в сердце как свинец тоска любви без упованья"
+  },
+  {
+    "path": "test/test-00000-of-00001-895.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0015.wav",
+    "seconds": 4.6,
+    "sha256": "ccf01ff17f9641fcf7161171efc7398f547cd3d91bb619c1e7088e9ff1cad10f",
+    "text": "бесценных дней не трать со мною другого юношу зови"
+  },
+  {
+    "path": "test/test-00000-of-00001-897.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0017.wav",
+    "seconds": 10.44,
+    "sha256": "04a9262b42c3503b597199e82be43eecb6ba2173d779ec2989c29427696ddd13",
+    "text": "он будет верен он оценит твою красу твой милый взгляд и жар младенческих лобзаний и нежность пламенных речей"
+  },
+  {
+    "path": "test/test-00000-of-00001-900.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0020.wav",
+    "seconds": 3.28,
+    "sha256": "c318e02b4cc99453b2b0341357e0c0eb8ed851b2d7cf65771cbf38aa0485892d",
+    "text": "но пожалей о скорбной участи моей"
+  },
+  {
+    "path": "test/test-00000-of-00001-901.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0021.wav",
+    "seconds": 9.54,
+    "sha256": "c01e4d8ff14048633b229b545dba6457cf21ba109e4bd71e348801a3eb110316",
+    "text": "несчастный друг зачем не прежде явилась ты моим очам в те дни как верил я надежде и упоительным мечтам"
+  },
+  {
+    "path": "test/test-00000-of-00001-910.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0030.wav",
+    "seconds": 6.32,
+    "sha256": "31978c671ad28db529847595b30745dd18feb713dc50a7af78679e8abb9095dd",
+    "text": "повсюду он со мною бродит и мрачную тоску наводит на душу сирую мою"
+  },
+  {
+    "path": "test/test-00000-of-00001-911.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0031.wav",
+    "seconds": 8.62,
+    "sha256": "da6c55eff86c45afae02543b0c057811b48be3c5f326c4b99a543159a134bcc4",
+    "text": "оставь же мне мои железы уединенные мечты воспоминанья грусть и слезы их разделить не можешь ты"
+  },
+  {
+    "path": "test/test-00000-of-00001-914.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0034.wav",
+    "seconds": 4.82,
+    "sha256": "011689b3070b577cf5ecc6784c12c514bca45d93e284553ec6712cc0b7082b21",
+    "text": "раскрыв уста без слез рыдая сидела дева молодая"
+  },
+  {
+    "path": "test/test-00000-of-00001-919.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0039.wav",
+    "seconds": 9.32,
+    "sha256": "8f84ee23ab3c76f19c3311bb9360fae7cb5001dfa02c8d4d4f67dba4ce5e849b",
+    "text": "не много радостных ночей судьба на долю ей послала придут ли вновь когда нибудь ужель навек погибла радость"
+  },
+  {
+    "path": "test/test-00000-of-00001-920.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0040.wav",
+    "seconds": 9.3,
+    "sha256": "b731da6d1aecf56f779427d3c7e0d7241a7c6ca211f5d3d8b3bebba7ee3966ab",
+    "text": "ты мог бы пленник обмануть мою неопытную младость хотя б из жалости одной молчаньем ласкою притворной"
+  },
+  {
+    "path": "test/test-00000-of-00001-922.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0042.wav",
+    "seconds": 5.48,
+    "sha256": "fbb21a01c82458f319f802695006928dadb40adc9d957ed5b7f23ad083d87cd7",
+    "text": "я стерегла б минуты сна покой тоскующего друга ты не хотел"
+  },
+  {
+    "path": "test/test-00000-of-00001-923.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0043.wav",
+    "seconds": 8.32,
+    "sha256": "a185cf23c7f89b3a6e07d40acace006e76434c526c689adc49db2356a6825d3c",
+    "text": "но кто ж она твоя прекрасная подруга ты любишь русский ты любим понятны мне твои страданья"
+  },
+  {
+    "path": "test/test-00000-of-00001-925.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0045.wav",
+    "seconds": 6.06,
+    "sha256": "e9b5605c2f9d6b63fd23f68cef5a08b20e0ff338a116eb2a12654217fb77fc63",
+    "text": "слезы и стенанья стеснили бедной девы грудь уста без слов роптали пени"
+  },
+  {
+    "path": "test/test-00000-of-00001-930.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0050.wav",
+    "seconds": 7.73,
+    "sha256": "d3288ce57e3ddce5499bd1071252a20e9cbebca6c2f1ea1566d77cc13e181a32",
+    "text": "здесь на костях моих изгнанных заржавит тягостная цепь светила ночи затмевались"
+  },
+  {
+    "path": "test/test-00000-of-00001-932.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0052.wav",
+    "seconds": 4.98,
+    "sha256": "114d5a7dab867783d8552c8cad0d18e3b92db146e0d592b1c8bc8433bff5106b",
+    "text": "главу склонив потупя взор они в безмолвии расстались"
+  },
+  {
+    "path": "test/test-00000-of-00001-933.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0053.wav",
+    "seconds": 4.36,
+    "sha256": "47b8cfd1fbdfdeb4f456544d8d12c6cbb989304a3a1cb6fa85217d068c59b236",
+    "text": "унылый пленник с этих пор один окрест аула бродит"
+  },
+  {
+    "path": "test/test-00000-of-00001-937.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0058.wav",
+    "seconds": 18.14,
+    "sha256": "e77c534669d24d6e8687cd06b8ca36ef5941bfbc75ad34e569464441130e5d14",
+    "text": "уздечки медные гремят чернеют бурки блещут брони кипят оседланные кони к набегу весь аул готов и дикие питомцы брани рекою хлынули с холмов и скачут по брегам кубани сбирать насильственные дани"
+  },
+  {
+    "path": "test/test-00000-of-00001-939.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0060.wav",
+    "seconds": 4.74,
+    "sha256": "268199d798ffcc7c327aae58bc6cc692f91b6cefb22b1dca517a9a5ce95952b2",
+    "text": "младенцы смуглые нагие в свободной резвости шумят"
+  },
+  {
+    "path": "test/test-00000-of-00001-940.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0061.wav",
+    "seconds": 4.44,
+    "sha256": "028ac59eac72d2b258884a8bfe33941ab5f199da74206db824f4a6ccaf4109a3",
+    "text": "их прадеды в кругу сидят из трубок дым виясь синеет"
+  },
+  {
+    "path": "test/test-00000-of-00001-941.wav",
+    "speaker": "2826",
+    "source": "audio/2826/2145/poemi_09_pushkin_0062.wav",
+    "seconds": 7.08,
+    "sha256": "b48ae032a05a49487d8ddf81eed7b9b8a805510fd945793e73451a3916aaed48",
+    "text": "они безмолвно юных дев знакомый слушают припев и старцев сердце молодеет"
+  },
+  {
+    "path": "test/test-00000-of-00001-943.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0001.wav",
+    "seconds": 4.72,
+    "sha256": "d414a9bef5d742ac1ca2bfdcc3ad326630dc6695852ff8e30606f12cbdc24aa6",
+    "text": "казак усталый задремал склонясь на копие стальное"
+  },
+  {
+    "path": "test/test-00000-of-00001-947.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0005.wav",
+    "seconds": 6.34,
+    "sha256": "370f6631e5632fdf052da9458f3efaa511f7f1e56330efd610aaf74347f3f86a",
+    "text": "на берегу заветных вод цветут богатые станицы веселый пляшет хоровод"
+  },
+  {
+    "path": "test/test-00000-of-00001-949.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0008.wav",
+    "seconds": 4.14,
+    "sha256": "77d68efc72d00f6c3d9894b11b35497eb4c6fd771c55ec56c003f13787cb768f",
+    "text": "но цепь невольника тяжка быстра глубокая река"
+  },
+  {
+    "path": "test/test-00000-of-00001-952.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0013.wav",
+    "seconds": 7.38,
+    "sha256": "dff298ed29696fc164525eaa5648095fb116a8c13274918dc3b693edfa5a9566",
+    "text": "глаза исполнены тоской и черной падают волной ее власы на грудь и плечи"
+  },
+  {
+    "path": "test/test-00000-of-00001-953.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0014.wav",
+    "seconds": 4.34,
+    "sha256": "91ab4611df60019cb8b2a605bc22b96ae8db491df836504aa1b086dec0b5e90f",
+    "text": "в одной руке блестит пила в другой кинжал ее булатный"
+  },
+  {
+    "path": "test/test-00000-of-00001-957.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0018.wav",
+    "seconds": 12.62,
+    "sha256": "e955486afc3dbca6b63045a1d2cb3a05da2ae3bc84a506468ce261547a8da9e1",
+    "text": "пилу дрожащей взяв рукой к его ногам она склонилась визжит железо под пилой слеза невольная скатилась и цепь распалась и гремит"
+  },
+  {
+    "path": "test/test-00000-of-00001-959.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0020.wav",
+    "seconds": 5.29,
+    "sha256": "65ff56116163efbbe67678e4e37ab78099af5d81e7f293112f2b7fc0491acd7a",
+    "text": "ветер шумный свистя покров ее клубил о друг мой"
+  },
+  {
+    "path": "test/test-00000-of-00001-965.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0026.wav",
+    "seconds": 7.26,
+    "sha256": "a6f0bb738ece33e5e8f51ed1b00a0dd2a1dab5ae5701dd2738e2d859329ddf3a",
+    "text": "прости забудь мои мученья дай руку мне в последний раз"
+  },
+  {
+    "path": "test/test-00000-of-00001-969.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0030.wav",
+    "seconds": 7.67,
+    "sha256": "0db6b353885d0dee948e1510accb75e8122fba19c0fcbbe31354a0e658f4f24a",
+    "text": "на дикой брег выходит он глядит назад брега яснели и опененные белели"
+  },
+  {
+    "path": "test/test-00000-of-00001-971.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0032.wav",
+    "seconds": 9.52,
+    "sha256": "cc3225318b1d18a22019ce30e46571daac0cc46d60f984769f07e7ba8325c529",
+    "text": "на брегах уснувших лишь ветра слышен легкой звук и при луне в водах плеснувших струистый исчезает круг все понял он"
+  },
+  {
+    "path": "test/test-00000-of-00001-974.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_10_pushkin_0035.wav",
+    "seconds": 3.23,
+    "sha256": "8193325dd4555a5e06e7fb0b3464f6f72492243803e30458866299928f0e172a",
+    "text": "тропой далекой освобожденный пленник шел"
+  },
+  {
+    "path": "test/test-00000-of-00001-978.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_11_pushkin_0003.wav",
+    "seconds": 9.32,
+    "sha256": "9332c08a145c620136c6fb647c71746980ceefbe9c69b04e7b8029720041784e",
+    "text": "любила бранные станицы тревоги смелых казаков курганы тихие гробницы и шум и ржанье табунов"
+  },
+  {
+    "path": "test/test-00000-of-00001-983.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_11_pushkin_0008.wav",
+    "seconds": 4.44,
+    "sha256": "2bf6a28e6baa53f19db4636c13c6f8bd937c4bf5993d7044371c831ff66e873d",
+    "text": "тебя я воспою герой о котляревский бич кавказа"
+  },
+  {
+    "path": "test/test-00000-of-00001-986.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_11_pushkin_0011.wav",
+    "seconds": 6.86,
+    "sha256": "efb7ee3bcc32ce3498173807e591f5baead75f35399bef4edca309dd2fba9a85",
+    "text": "скучая миром в язвах чести вкушаешь праздный ты покой и тишину домашних долов"
+  },
+  {
+    "path": "test/test-00000-of-00001-987.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_11_pushkin_0012.wav",
+    "seconds": 2.98,
+    "sha256": "54a012e49a52275eaef4355712ab0d1292d2e1f7e83d3091ef9f4587f3281409",
+    "text": "но се восток подъемлет вой"
+  },
+  {
+    "path": "test/test-00000-of-00001-994.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_11_pushkin_0020.wav",
+    "seconds": 4.88,
+    "sha256": "6bac2476237cbc54fd31e68591e2be2c41e84e9438110435102c1cef5550f3e2",
+    "text": "как с чел их с грохотом снега падут лежавши целы веки"
+  },
+  {
+    "path": "test/test-00000-of-00001-998.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_11_pushkin_0024.wav",
+    "seconds": 5.12,
+    "sha256": "c7dfc1c40099e69669fd674e0dce782defc3b2eb0238e59a44fb70917fe299a5",
+    "text": "как глыба там сизо янтарна навесясь смотрит в темный бор"
+  },
+  {
+    "path": "test/test-00000-of-00001-1001.wav",
+    "speaker": "4471",
+    "source": "audio/4471/2145/poemi_11_pushkin_0031.wav",
+    "seconds": 7.6,
+    "sha256": "a5ac9b043edef68762616bf95ad6dd0c5a226ecbf86d3f3685eced1af88f6be7",
+    "text": "пищаль кольчуга сабля лук и конь соратник быстроногий их и сокровища и боги"
+  },
+  {
+    "path": "test/test-00000-of-00001-1007.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0001.wav",
+    "seconds": 12.0,
+    "sha256": "03739fd41e447e6057adf9ba90244513f7cddbaf05623b37fea5caed0d0acdb7",
+    "text": "но иных уже нет другие странствуют далече сади гирей сидел потупя взор янтарь в устах его дымился"
+  },
+  {
+    "path": "test/test-00000-of-00001-1009.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0003.wav",
+    "seconds": 4.9,
+    "sha256": "713e8ec6f01e7feb1d94190fd42dd04581c0f5394d0a95f5904fcc4f05fa9cb8",
+    "text": "благоговея все читали приметы гнева и печали на сумрачном его лице"
+  },
+  {
+    "path": "test/test-00000-of-00001-1010.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0004.wav",
+    "seconds": 7.74,
+    "sha256": "df22f898f114f23aff3a3e04c32af7c14ce3f5fe2b6082345a9e05626d583f12",
+    "text": "но повелитель горделивый махнул рукой нетерпеливой и все склонившись идут вон один в своих чертогах он"
+  },
+  {
+    "path": "test/test-00000-of-00001-1012.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0006.wav",
+    "seconds": 7.78,
+    "sha256": "7890415f497fea9a20693ba1c11e901f5aee5c6de07b231c7213d29f8f094b99",
+    "text": "так бурны тучи отражает залива зыбкое стекло что движет гордою душою какою мыслью занят он"
+  },
+  {
+    "path": "test/test-00000-of-00001-1018.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0012.wav",
+    "seconds": 6.42,
+    "sha256": "8ed04ac399868f2a87cd93adb6f68502d50d784620ee8311ae4b0322c471b6cb",
+    "text": "в тени хранительной темницы утаены их красоты так аравийские цветы живут за стеклами теплицы"
+  },
+  {
+    "path": "test/test-00000-of-00001-1020.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0014.wav",
+    "seconds": 3.54,
+    "sha256": "7a373d070d3499142f44a989f9fabef8f1e4929fc735263ac41d13c4c1410a4c",
+    "text": "однообразен каждый день и медленно часов теченье"
+  },
+  {
+    "path": "test/test-00000-of-00001-1022.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0016.wav",
+    "seconds": 13.7,
+    "sha256": "8d66b96334bdcf1656c08d8a045f33fb81e07a7785e5a603cb154f647f93b2ec",
+    "text": "младые жены как нибудь желая сердце обмануть меняют пышные уборы заводят игры разговоры или при шуме вод живых над их прозрачными струями в прохладе яворов густых гуляют легкими роями"
+  },
+  {
+    "path": "test/test-00000-of-00001-1023.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0017.wav",
+    "seconds": 7.74,
+    "sha256": "7b203840f4dfa686cc4b64c66bcb32d0b06d7d5dbd6b0693b6285a2466f6a85d",
+    "text": "меж ними ходит злой эвнух и убегать его напрасно его ревнивый взор и слух за всеми следует всечасно"
+  },
+  {
+    "path": "test/test-00000-of-00001-1027.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0021.wav",
+    "seconds": 12.89,
+    "sha256": "f1f7039f8c833457ee703493ceb269ed08d0427752c078a4793ff9995d312360",
+    "text": "как истукан он переносит насмешки ненависть укор обиды шалости нескромной презренье просьбы робкий взор и тихий вздох и ропот томный ему известен женский нрав"
+  },
+  {
+    "path": "test/test-00000-of-00001-1030.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0024.wav",
+    "seconds": 3.31,
+    "sha256": "77558a1a470999cf68c9c9bae6ad8355d03ca9a6916d5995bbf3be750921fef3",
+    "text": "он видит равнодушный прелестниц обнаженный рой"
+  },
+  {
+    "path": "test/test-00000-of-00001-1035.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0029.wav",
+    "seconds": 10.76,
+    "sha256": "e73d2545440d6677451e5432085c11a467da3485a8289e3475d3323eaf031236",
+    "text": "и горе той чей шепот сонный чужое имя призывал или подруге благосклонной порочны мысли доверял что ж полон грусти ум гирея"
+  },
+  {
+    "path": "test/test-00000-of-00001-1036.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0030.wav",
+    "seconds": 5.38,
+    "sha256": "69a8d02383ebf3ff0f3846e50733bc62a4248f11c1371f34d00e9e08f7d23f2a",
+    "text": "чубук в руках его потух недвижим и дохнуть не смея у двери знака ждет эвнух"
+  },
+  {
+    "path": "test/test-00000-of-00001-1040.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_14_pushkin_0034.wav",
+    "seconds": 3.54,
+    "sha256": "00c4079b516463ac8c1d88648fd101dde40484f5f1c85ddf9f4f1c0db0ade426",
+    "text": "нарочно к ней на дно иные роняли серьги золотые"
+  },
+  {
+    "path": "test/test-00000-of-00001-1042.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0000.wav",
+    "seconds": 3.3,
+    "sha256": "9d981462dfc55391e22871f12f6bdcbe0da485c57dd408de04d4008fe79986e7",
+    "text": "цыганы шумною толпой по бессарабии кочуют"
+  },
+  {
+    "path": "test/test-00000-of-00001-1043.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0001.wav",
+    "seconds": 3.43,
+    "sha256": "7fd5e6524093cce753f6c666897fecae82497f2871d3407df4606bfeee35031a",
+    "text": "они сегодня над рекой в шатрах изодранных ночуют"
+  },
+  {
+    "path": "test/test-00000-of-00001-1045.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0003.wav",
+    "seconds": 8.97,
+    "sha256": "dddde6ed2d81a68acdb05a6b3d8be4067b5804f4ab70b1ac6f5c96f40eba8cb6",
+    "text": "между колесами телег полузавешанных коврами горит огонь семья кругом готовит ужин в чистом поле пасутся кони"
+  },
+  {
+    "path": "test/test-00000-of-00001-1046.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0004.wav",
+    "seconds": 3.01,
+    "sha256": "9612349b53ca6e4da5411447dd7d867abcd0eeffbaa3e597a50e6f56bbbd1655",
+    "text": "за шатром ручной медведь лежит на воле"
+  },
+  {
+    "path": "test/test-00000-of-00001-1047.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0005.wav",
+    "seconds": 11.34,
+    "sha256": "8f463be5d991e72606efbdca960a8fb0ddcf509a38f0647282e8eb88211527ae",
+    "text": "все живо посреди степей заботы мирные семей готовых с утром в путь недальний и песни жен и крик детей и звон походной наковальни"
+  },
+  {
+    "path": "test/test-00000-of-00001-1048.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0006.wav",
+    "seconds": 9.04,
+    "sha256": "8685c15c8dfaf57a3bdae04f5d6af1826fbfae0fcb6f2b8876b624871b79dd81",
+    "text": "но вот на табор кочевой нисходит сонное молчанье и слышно в тишине степной лишь лай собак да коней ржанье"
+  },
+  {
+    "path": "test/test-00000-of-00001-1049.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0007.wav",
+    "seconds": 10.74,
+    "sha256": "487bd6850e3ec361a0cfcc30f923ce7c5784aac16d9a3c187c085e33b85b9952",
+    "text": "огни везде погашены спокойно все луна сияет одна с небесной вышины и тихий табор озаряет в шатре одном старик не спит"
+  },
+  {
+    "path": "test/test-00000-of-00001-1050.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0008.wav",
+    "seconds": 8.66,
+    "sha256": "aeb2d0d3bebcdda7ab16dc27c4e8de318e4cc4618e89ab42bf6578241262f01d",
+    "text": "он перед углями сидит согретый их последним жаром и в поле дальнее глядит ночным подернутое паром"
+  },
+  {
+    "path": "test/test-00000-of-00001-1052.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0010.wav",
+    "seconds": 3.21,
+    "sha256": "a93849bd38866f9ee6155bf50fd688c0b6ba251874161d322a8ffc1663233d66",
+    "text": "она привыкла к резвой воле она придет"
+  },
+  {
+    "path": "test/test-00000-of-00001-1053.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0011.wav",
+    "seconds": 11.03,
+    "sha256": "13cd30050ccbe2a252c84053ef00d9b1ac044d63d5295dfe44bd479af400cfaf",
+    "text": "но вот уж ночь и скоро месяц уж покинет небес далеких облака земфиры нет как нет и стынет убогий ужин старика"
+  },
+  {
+    "path": "test/test-00000-of-00001-1056.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0014.wav",
+    "seconds": 7.21,
+    "sha256": "738b4ec6ecf4d7f76af395dc57ea7788f14790ae3f06e1789f3204479de1f8c6",
+    "text": "за курганом его в пустыне я нашла и в табор на ночь зазвала он хочет быть как мы цыганом"
+  },
+  {
+    "path": "test/test-00000-of-00001-1057.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0015.wav",
+    "seconds": 11.24,
+    "sha256": "662df3b979faed35676ee06e95789f165ddec3b54ca8b1abc71afb8b0c40ee78",
+    "text": "его преследует закон но я ему подругой буд его зовут алеко он готов идти за мною всюду старик я рад"
+  },
+  {
+    "path": "test/test-00000-of-00001-1058.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0016.wav",
+    "seconds": 7.78,
+    "sha256": "1321408f68f9d3e44c3080bfe682138b786d414c5b73baf55262f34b20ce232d",
+    "text": "останься до утра под сенью нашего шатра или пробудь у нас и доле как ты захочешь"
+  },
+  {
+    "path": "test/test-00000-of-00001-1060.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0018.wav",
+    "seconds": 8.9,
+    "sha256": "b47f708f0436af3dd8c0873e9de7fe3b2f56bee5db7b86d6496355142436904e",
+    "text": "будь наш привыкни к нашей доле бродящей бедности и воле а завтра с утренней зарей в одной телеге мы поедем"
+  },
+  {
+    "path": "test/test-00000-of-00001-1061.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0019.wav",
+    "seconds": 11.24,
+    "sha256": "5eef32e9442c3b69b7b0d542992994ee62c959a3f6b3eeb5ca4c43d429c93904",
+    "text": "примись за промысел любой железо куй иль песни пой и селы обходи с медведем алеко я остаюсь"
+  },
+  {
+    "path": "test/test-00000-of-00001-1063.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0021.wav",
+    "seconds": 8.5,
+    "sha256": "84d9f4d893a2a1f21eb978e36f3a6c8f896e2ebdcf97946d41fd54ca23041ea8",
+    "text": "месяц молодой зашел поля покрыты мглой и сон меня невольно клонит светло"
+  },
+  {
+    "path": "test/test-00000-of-00001-1065.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0023.wav",
+    "seconds": 8.12,
+    "sha256": "e8e9f8c743cc3eeba96aa22509251fef0ce917490b8bd726f7c3694716a7d9de",
+    "text": "вставай земфира солнце всходит проснись мой гость пора пора оставьте дети ложе неги"
+  },
+  {
+    "path": "test/test-00000-of-00001-1066.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0024.wav",
+    "seconds": 6.5,
+    "sha256": "c074ce5fdfca89789cc744ec49ef0512b4bffcd8c6db3a8dd806e0b77df0e9ea",
+    "text": "и с шумом высыпал народ шатры разобраны телеги готовы двинуться в поход"
+  },
+  {
+    "path": "test/test-00000-of-00001-1067.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0025.wav",
+    "seconds": 4.9,
+    "sha256": "bec01bbbc91ea5014c74d0e63d25490dea3090cc493e951abb558a77c2445e6a",
+    "text": "все вместе тронулось и вот толпа валит в пустых равнинах"
+  },
+  {
+    "path": "test/test-00000-of-00001-1070.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0029.wav",
+    "seconds": 6.93,
+    "sha256": "fdfd16698d1ccf4ea3b742e40babf2adece2c3ad0ad94073eeffdab4b2b652e5",
+    "text": "уныло юноша глядел на опустелую равнину и грусти тайную причину истолковать себе не смел"
+  },
+  {
+    "path": "test/test-00000-of-00001-1073.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0032.wav",
+    "seconds": 5.5,
+    "sha256": "4ffb188d7d6016d72aa0d0dfa0db73054cf22d9403cc9438cdccc910c8c5fa2f",
+    "text": "хлопотливо не свивает долговечного гнезда в долгу ночь на ветке дремлет"
+  },
+  {
+    "path": "test/test-00000-of-00001-1076.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0035.wav",
+    "seconds": 5.8,
+    "sha256": "4101a293af2e81edb1810bad6897474f4a6ca8339d0ce1cbf15c97c79b5dd2cf",
+    "text": "птичка в дальные страны в теплый край за сине море улетает до весны"
+  },
+  {
+    "path": "test/test-00000-of-00001-1080.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0039.wav",
+    "seconds": 3.76,
+    "sha256": "02fa1859a95c20b5743253b1f7d47a2b07c34c28fd568cd7e8ab6fe2b4897e9e",
+    "text": "его порой волшебной славы манила дальная звезда"
+  },
+  {
+    "path": "test/test-00000-of-00001-1083.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0042.wav",
+    "seconds": 4.28,
+    "sha256": "eba169c8c7220e792a8da046511d2f05dcfd6c260c53d4075e238235eba81bab",
+    "text": "но он беспечно под грозою и в ведро ясное дремал"
+  },
+  {
+    "path": "test/test-00000-of-00001-1087.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0046.wav",
+    "seconds": 3.92,
+    "sha256": "8242b34dd0ebc92ebfade74d964997e32cf5473ba74a10042062b6355b2e8a46",
+    "text": "давно ль на долго ль усмирели они проснутся погоди"
+  },
+  {
+    "path": "test/test-00000-of-00001-1089.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0048.wav",
+    "seconds": 8.04,
+    "sha256": "ba3a6c8221de96a1ce85285aa5a60cdc28cb90fea0446d8988153d108073da4b",
+    "text": "земфира ты разумеешь людей отчизны города алеко о чем жалеть"
+  },
+  {
+    "path": "test/test-00000-of-00001-1099.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0058.wav",
+    "seconds": 4.29,
+    "sha256": "526cd221c81995e4a1f3c119c414b4b5f98b5671339b16e9cb1b5381a4b749e9",
+    "text": "старик ты любишь нас хоть и рожден среди богатого народа"
+  },
+  {
+    "path": "test/test-00000-of-00001-1101.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0060.wav",
+    "seconds": 6.28,
+    "sha256": "8ad18c283ca18dc11bab11521f909e61e4cc8f37101b3e99a0ba4ba54ba26200",
+    "text": "меж нами есть одно преданье царем когда то сослан был полудня житель к нам в изгнанье"
+  },
+  {
+    "path": "test/test-00000-of-00001-1102.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0061.wav",
+    "seconds": 3.39,
+    "sha256": "0baf51a1b19faca59b5a37d79812a5b96bf61e02a63860abde12500d40525b5a",
+    "text": "я прежде знал но позабыл его мудреное прозванье"
+  },
+  {
+    "path": "test/test-00000-of-00001-1106.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0065.wav",
+    "seconds": 7.15,
+    "sha256": "e5284274604e5b8bf8bb86da34ff8a87a49cc6a2cf8e5e98492be5833636956c",
+    "text": "как мерзла быстрая река и зимни вихри бушевали пушистой кожей покрывали они святаго старика"
+  },
+  {
+    "path": "test/test-00000-of-00001-1107.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0066.wav",
+    "seconds": 3.43,
+    "sha256": "a70121f7452841b5561364364a1fe3ed995ad8c9bf6a2e461d5497ceeaa96d71",
+    "text": "но он к заботам жизни бедной привыкнуть никогда не мог"
+  },
+  {
+    "path": "test/test-00000-of-00001-1116.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0076.wav",
+    "seconds": 3.8,
+    "sha256": "20d3605af9ce3ee818c7570331dc91e20b4ee50bb4de055ca7ab9623139c2ce1",
+    "text": "презрев оковы просвещенья алеко волен как они"
+  },
+  {
+    "path": "test/test-00000-of-00001-1117.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0077.wav",
+    "seconds": 6.18,
+    "sha256": "aefc2efcd156382b5004c5d07934727cbcf31c61352aeccaa9f2d7987db35f90",
+    "text": "он без забот в сожаленья ведет кочующие дни все тот же он семья все та же"
+  },
+  {
+    "path": "test/test-00000-of-00001-1118.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0078.wav",
+    "seconds": 3.64,
+    "sha256": "974df83e9ff9fad1a155d1aae66a2f07251573874831aaef26abdbb607d16e33",
+    "text": "он прежних лет не помня даже к бытью цыганскому привык"
+  },
+  {
+    "path": "test/test-00000-of-00001-1119.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0079.wav",
+    "seconds": 5.62,
+    "sha256": "09b07be4b6a145900308b5db15be077ad40bbd3acd15ed5f46516689f90893ee",
+    "text": "он любит их ночлегов сени и упоенье вечной лени и бедный звучный их язык"
+  },
+  {
+    "path": "test/test-00000-of-00001-1120.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0080.wav",
+    "seconds": 14.43,
+    "sha256": "aa730e53a1ea3dfd954679b9ae0ce8dfbe4c22fada09bf449909da69f49ce02a",
+    "text": "медведь беглец родной берлоги косматый гость его шатра в селеньях вдоль степной дороги близ молдаванского двора перед толпою осторожной и тяжко пляшет и ревет и цепь докучную грызет"
+  },
+  {
+    "path": "test/test-00000-of-00001-1121.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0081.wav",
+    "seconds": 9.08,
+    "sha256": "13546904e3482a89ad11dc93db117c45c308faeb40963f449068d5f02c181b8c",
+    "text": "на посох опершись дорожный старик лениво в бубны бьет алеко с пеньем зверя водит земфира поселян обходит и дань их вольную берет"
+  },
+  {
+    "path": "test/test-00000-of-00001-1122.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0082.wav",
+    "seconds": 7.56,
+    "sha256": "ae8513ee30eaa343c963f98851b592ab82221a62f5e37332cb1ca3f3a29811ca",
+    "text": "настанет ночь они все трое варят нежатое пшено старик уснул и все в покое в шатре и тихо и темно"
+  },
+  {
+    "path": "test/test-00000-of-00001-1123.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0083.wav",
+    "seconds": 7.74,
+    "sha256": "2ff97effd7d6674b42d30b7d8775a5a96b2c9b4640350c9edc393660f40ef3d9",
+    "text": "старик на вешнем солнце греет уж остывающую кровь у люльки дочь поет любовь алеко внемлет и бледнеет"
+  },
+  {
+    "path": "test/test-00000-of-00001-1124.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0084.wav",
+    "seconds": 8.09,
+    "sha256": "a7ea85a55adac50c23431513d9b0e8b1fd9b1376dd2f830a4bf74eec08395d57",
+    "text": "земфира старый муж грозный муж режь меня жги меня я тверда не боюсь ни ножа ни огня"
+  },
+  {
+    "path": "test/test-00000-of-00001-1126.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0086.wav",
+    "seconds": 8.3,
+    "sha256": "2fbb43a84468e239d9f031d4880903771c1689031fd1d1a21ff171d26468eb07",
+    "text": "мне пенье надоело я диких песен не люблю земфира не любишь мне какое дело я песню для себя пою"
+  },
+  {
+    "path": "test/test-00000-of-00001-1129.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0089.wav",
+    "seconds": 2.67,
+    "sha256": "aefb4360c40612e79a25af5297bf35b22a9b561cbe5abb9d3966bdaf5037f02a",
+    "text": "как ласкала его я в ночной тишине"
+  },
+  {
+    "path": "test/test-00000-of-00001-1131.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0091.wav",
+    "seconds": 5.8,
+    "sha256": "1b35fbcfbc47dd5aed67320ecdd6b1341d0c9904f674f683b5fab0514cb394e9",
+    "text": "земфира так понял песню ты мою алеко земфира"
+  },
+  {
+    "path": "test/test-00000-of-00001-1136.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0097.wav",
+    "seconds": 5.92,
+    "sha256": "323d7e2bd5bcfc5a8c922bb107935c363a5eb739e7656785bbc4e649d14cfd21",
+    "text": "но заронилась песня эта глубоко в памяти моей все тихо ночь"
+  },
+  {
+    "path": "test/test-00000-of-00001-1138.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0099.wav",
+    "seconds": 8.26,
+    "sha256": "4c3fdf5b858f459ff3a87590f8642e41fabfa0a3578e345eb18cd5638882ce13",
+    "text": "послушай сквозь тяжелый сон и стонет и рыдает он старик не тронь его храни молчанье"
+  },
+  {
+    "path": "test/test-00000-of-00001-1140.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0102.wav",
+    "seconds": 3.02,
+    "sha256": "d9fea67f62b060158346efd20f79d9614745b3f0850bebdb716815ba9fabb3d5",
+    "text": "земфира его любовь постыла мне"
+  },
+  {
+    "path": "test/test-00000-of-00001-1145.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0107.wav",
+    "seconds": 3.08,
+    "sha256": "0588d6e4a289bfd05fa54e87058668eda94a9691cc225e710792c7e2d4036714",
+    "text": "во сне душа твоя терпела мученья"
+  },
+  {
+    "path": "test/test-00000-of-00001-1146.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0108.wav",
+    "seconds": 12.24,
+    "sha256": "aa4afbf95d064462dcbbc71f640a4c02f91158a9ed019c2476bdf72eddd665ca",
+    "text": "ты меня страшил ты сонный скрежетал зубами и звал меня алеко мне снилась ты я видел будто между нами я видел страшные мечты"
+  },
+  {
+    "path": "test/test-00000-of-00001-1148.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0110.wav",
+    "seconds": 8.14,
+    "sha256": "d92574c65b04f910fe792624fc38e660cb2afa6b19cca47315af53e26e34ea58",
+    "text": "алеко ах я не верю ничему ни снам ни сладким увереньям ни даже сердцу твоему"
+  },
+  {
+    "path": "test/test-00000-of-00001-1153.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0115.wav",
+    "seconds": 6.61,
+    "sha256": "d8aae9705b43c5454affad57eda2669b2fa88083cc818b26d33ed8fef0c09ebf",
+    "text": "твое унынье безрассудно ты любишь горестно и трудно а сердце женское шутя"
+  },
+  {
+    "path": "test/test-00000-of-00001-1154.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0116.wav",
+    "seconds": 4.06,
+    "sha256": "3a310a587498d8d16e4e54e5b66ea0c8b281cf190b396877d71bbfb489c2e3a5",
+    "text": "взгляни под отдаленным сводом гуляет вольная луна"
+  },
+  {
+    "path": "test/test-00000-of-00001-1155.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0117.wav",
+    "seconds": 4.01,
+    "sha256": "1c99745d721e22add92817ebada327cc5b268461b908f6760ca0d48c2ca469c3",
+    "text": "на всю природу мимоходом равно сиянье льет она"
+  },
+  {
+    "path": "test/test-00000-of-00001-1156.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0118.wav",
+    "seconds": 7.25,
+    "sha256": "73be1c804d9e2d433de1c0db7ad3751fb3fc62e0d26ddaa8801adf67ea8e80b4",
+    "text": "заглянет в облако любое его так пышно озарит и вот уж перешла в другое и то недолго посетит"
+  },
+  {
+    "path": "test/test-00000-of-00001-1160.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0123.wav",
+    "seconds": 4.39,
+    "sha256": "e43de90a00130b2636606e15cc3b85c78f7d2da7a7576a5f309edf352f8ca941",
+    "text": "старик послушай расскажу тебе я повесть о самом себе"
+  },
+  {
+    "path": "test/test-00000-of-00001-1166.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0129.wav",
+    "seconds": 4.6,
+    "sha256": "3d3c248ad907c1a82ccf2e247d8bfe4a62fd77217778e90b0b00d0c5880ac1f2",
+    "text": "ах быстро молодость моя звездой падучею мелькнула"
+  },
+  {
+    "path": "test/test-00000-of-00001-1167.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0130.wav",
+    "seconds": 6.92,
+    "sha256": "9ed0376cf8179e95ac66af85681b889eb7d392b0cbf7521cb63eca9f6cf67519",
+    "text": "но ты пора любви минула еще быстрее только год меня любила мариула"
+  },
+  {
+    "path": "test/test-00000-of-00001-1169.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0132.wav",
+    "seconds": 6.32,
+    "sha256": "c828602029cb20b01bdd03856acdb89c445ad11c91f8897019b05bcee0c5a8cf",
+    "text": "цыганы те свои шатры разбив близ наших у горы две ночи вместе ночевали"
+  },
+  {
+    "path": "test/test-00000-of-00001-1171.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0134.wav",
+    "seconds": 7.84,
+    "sha256": "983e1f3d5ec31aed795677c148dcbaa873b39b7d0a6c1a5c70ddfb237809c36c",
+    "text": "я мирно спал заря блеснула проснулся я подруги нет ищу зову пропал и след"
+  },
+  {
+    "path": "test/test-00000-of-00001-1175.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0138.wav",
+    "seconds": 4.06,
+    "sha256": "01958ada59a8473f14c6970d92d717ec2b32962d8af70c134133638b26afd44e",
+    "text": "вольнее птицы младость кто в силах удержать любовь"
+  },
+  {
+    "path": "test/test-00000-of-00001-1176.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0139.wav",
+    "seconds": 7.4,
+    "sha256": "df8b554ec8c35a5e641f538f2f210f8a5982a7f0acf691614815c22e124e281c",
+    "text": "чредою всем дается радость что было то не будет вновь алеко я не таков"
+  },
+  {
+    "path": "test/test-00000-of-00001-1181.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0145.wav",
+    "seconds": 3.4,
+    "sha256": "40540ad7bef1c1222996e3be60cae0f68fcbb331531c6b69bc0107bb47e40416",
+    "text": "земфира прощай покамест не пришел"
+  },
+  {
+    "path": "test/test-00000-of-00001-1182.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0146.wav",
+    "seconds": 3.38,
+    "sha256": "f5d843c8423cd70a95058d960c22399d0b37a0a41f823045841104fde03afd35",
+    "text": "цыган скажи когда ж опять свиданье"
+  },
+  {
+    "path": "test/test-00000-of-00001-1185.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0149.wav",
+    "seconds": 4.26,
+    "sha256": "b0ccf95829eb40f2f6dba24a179cc0bece8f1a5d96f596404fd79b00aaf4bd32",
+    "text": "он с криком пробудясь во тьме ревниво руку простирает"
+  },
+  {
+    "path": "test/test-00000-of-00001-1190.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0154.wav",
+    "seconds": 12.48,
+    "sha256": "4473d7b6cf5d81bd72b1bc86e68bbeb207b1ba56997e29b81f3d90309af2f413",
+    "text": "луна зашла в туманы чуть брезжит звезд неверный свет чуть по росе приметный след ведет за дальные курганы нетерпеливо он идет куда зловещий след ведет"
+  },
+  {
+    "path": "test/test-00000-of-00001-1194.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0163.wav",
+    "seconds": 2.88,
+    "sha256": "4aa58acd22b0f24dc8c5915837b98e01377b1820fd538a2957069f00754911e1",
+    "text": "земфира нет полно не боюсь тебя"
+  },
+  {
+    "path": "test/test-00000-of-00001-1197.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0166.wav",
+    "seconds": 6.14,
+    "sha256": "74be072482a33f7d767ca3eb7b3cee380a57671f2c2df042cc0b3602755566bc",
+    "text": "алеко за холмом с ножом в руках окровавленный сидел на камне гробовом"
+  },
+  {
+    "path": "test/test-00000-of-00001-1198.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0167.wav",
+    "seconds": 4.12,
+    "sha256": "0f16161c2279a42ee68bf9e46e11b972b90911e93e2c596941f55b226671290a",
+    "text": "два трупа перед ним лежали убийца страшен был лицом"
+  },
+  {
+    "path": "test/test-00000-of-00001-1203.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0172.wav",
+    "seconds": 8.82,
+    "sha256": "084e0d3b78fa211ce4abaa5a7edc33682496b169fb7d25da0143125dc1394039",
+    "text": "когда же их закрыли последней горстию земной он молча медленно склонился и с камня на траву свалился"
+  },
+  {
+    "path": "test/test-00000-of-00001-1205.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0174.wav",
+    "seconds": 7.15,
+    "sha256": "e9208831382ca34448899b890b34b5906d03af25121eee1da0baec168e116701",
+    "text": "нет у нас законов мы не терзаем не казним не нужно крови нам и стонов но жить с убийцей не хотим"
+  },
+  {
+    "path": "test/test-00000-of-00001-1206.wav",
+    "speaker": "4372",
+    "source": "audio/4372/2145/poemi_15_pushkin_0175.wav",
+    "seconds": 3.85,
+    "sha256": "edd36d2e1ca8d5c6ee75e6875ffb867d0246567d3d1e3f703ae27b29089f7526",
+    "text": "ты не рожден для дикой доли ты для себя лишь хочешь воли"
+  },
+  {
+    "path": "test/test-00000-of-00001-1213.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_25_pushkin_0003.wav",
+    "seconds": 4.92,
+    "sha256": "6742cdaf768ab6679bd9a84e5c9319adf377344b1a5de1490c236632ae2f140f",
+    "text": "и лес неведомый лучам в тумане спрятанного солнца кругом шумел"
+  },
+  {
+    "path": "test/test-00000-of-00001-1215.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_25_pushkin_0005.wav",
+    "seconds": 6.56,
+    "sha256": "b9caf4c77237f3de2ec2d886034c71e26c066000232dbdea1d8b2676cfdf846f",
+    "text": "природой здесь нам суждено в европу прорубить окно ногою твердой стать при море"
+  },
+  {
+    "path": "test/test-00000-of-00001-1216.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_25_pushkin_0006.wav",
+    "seconds": 6.5,
+    "sha256": "09dd26aee6e12a96a37e0313fac86892bef7ecd85cbd206dbd844cd9570aa4bf",
+    "text": "сюда по новым им волнам все флаги в гости будут к нам и запируем на просторе"
+  },
+  {
+    "path": "test/test-00000-of-00001-1217.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_25_pushkin_0007.wav",
+    "seconds": 12.02,
+    "sha256": "db443485ebc1b8882c46016fc1aaab883a453115fff60c641dfa2a9e2d16475a",
+    "text": "прошло сто лет и юный град полнощных стран краса и диво из тьмы лесов из топи блат вознесся пышно горделиво"
+  },
+  {
+    "path": "test/test-00000-of-00001-1218.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_25_pushkin_0008.wav",
+    "seconds": 15.78,
+    "sha256": "4481ae0e101e8c532829e8b5d4aa413d7fdff1293b167f4137d630b1386f3189",
+    "text": "где прежде финский рыболов печальный пасынок природы один у низких берегов бросал в неведомые воды свой ветхой невод ныне там по оживленным берегам громады стройные теснятся дворцов и башен"
+  },
+  {
+    "path": "test/test-00000-of-00001-1221.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_25_pushkin_0013.wav",
+    "seconds": 19.06,
+    "sha256": "5493ef0bfeccde7b316398efbbead0bde10df31ae8e4cacaa832ff195955a387",
+    "text": "люблю воинственную живость потешных марсовых полей пехотных ратей и коней однообразную красивость в их стройно зыблемом строю лоскутья сих знамен победных сиянье шапок этих медных на сквозь простреленных в бою"
+  },
+  {
+    "path": "test/test-00000-of-00001-1222.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_25_pushkin_0015.wav",
+    "seconds": 10.04,
+    "sha256": "9be7a5dffdf02ea74bd57c917bdc8979275d03e4923eb0ad14f2ce74b89ddf99",
+    "text": "красуйся град петров и стой неколебимо как россия да умирится же с тобой и побежденная стихия"
+  },
+  {
+    "path": "test/test-00000-of-00001-1226.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0001.wav",
+    "seconds": 8.72,
+    "sha256": "301c4c329afaf5d563951c8bb3d76571063a934080fa93e7fc77dfafcbedf96d",
+    "text": "плеская шумною волной в края своей ограды стройной нева металась как больной в своей постеле беспокойной"
+  },
+  {
+    "path": "test/test-00000-of-00001-1227.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0002.wav",
+    "seconds": 6.94,
+    "sha256": "6e845b66f12f14c5de75714e7de99f92338886e3ef8d433b8a99f8e757c6aca6",
+    "text": "уж было поздно и темно сердито бился дождь в окно и ветер дул печально воя"
+  },
+  {
+    "path": "test/test-00000-of-00001-1229.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0004.wav",
+    "seconds": 3.04,
+    "sha256": "ea85eb1c818745d775aae3d2c16ded97e37129199b8580e75ce2c65c35ce1c57",
+    "text": "мы будем нашего героя звать этим именем"
+  },
+  {
+    "path": "test/test-00000-of-00001-1239.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0014.wav",
+    "seconds": 5.22,
+    "sha256": "a5521ebb11fabe13390f0a912e71dca16e6f50823b3f2ab369fc266feb59d235",
+    "text": "он также думал что погода не унималась что река все прибывала"
+  },
+  {
+    "path": "test/test-00000-of-00001-1242.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0017.wav",
+    "seconds": 4.34,
+    "sha256": "3b18f2e7cf2e410eff169080d58c3a494420282cabf7e785740d6d28aa041807",
+    "text": "но что ж я молод и здоров трудиться день и ночь готов"
+  },
+  {
+    "path": "test/test-00000-of-00001-1243.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0018.wav",
+    "seconds": 6.12,
+    "sha256": "da44df083b304d9089eec3a4c2f0b757a4683b97ef916cc440bb27cd9834bd2d",
+    "text": "уж кое как себе устрою приют смиренный и простой и в нем парашу успокою"
+  },
+  {
+    "path": "test/test-00000-of-00001-1244.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0020.wav",
+    "seconds": 10.98,
+    "sha256": "cc19b787d6daff4453898dc30d5c4c82c0b9b3332cddbf279bd720483a900890",
+    "text": "и станем жить и так до гроба рука с рукой дойдем мы оба и внуки нас похоронят так он мечтал"
+  },
+  {
+    "path": "test/test-00000-of-00001-1246.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0023.wav",
+    "seconds": 7.96,
+    "sha256": "be9ce9ec414e10e1c89e8ab1e17310da2bb8833e4b1f64281a944fa4472a1729",
+    "text": "нева всю ночь рвалася к морю против бури не одолев их буйной дури и спорить стало ей невмочь"
+  },
+  {
+    "path": "test/test-00000-of-00001-1252.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0030.wav",
+    "seconds": 8.98,
+    "sha256": "5b0b7ee99b6c7c10d098cd73d959fddc7bc548b460fda4976bde76c1da5a0ec1",
+    "text": "народ зрит божий гнев и казни ждет увы все гибнет кров и пища где будет взять"
+  },
+  {
+    "path": "test/test-00000-of-00001-1254.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0032.wav",
+    "seconds": 8.52,
+    "sha256": "0242acdc289886e3412fdcd16edc4a08a900aa4a2ffca2e640429abf074bc2d9",
+    "text": "на балкон печален смутен вышел он и молвил с божией стихией царям не совладеть"
+  },
+  {
+    "path": "test/test-00000-of-00001-1259.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_26_pushkin_0038.wav",
+    "seconds": 2.54,
+    "sha256": "6c5f10c4b65f79ad48d8336c4dc3904504eadbefbf21fc10659da1e883ec8dc9",
+    "text": "он страшился бедный не за себя"
+  },
+  {
+    "path": "test/test-00000-of-00001-1260.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0000.wav",
+    "seconds": 12.32,
+    "sha256": "8534eae79531d3efe09349cfdce6cc60f553a81b7312db9cf1deab11be396cbb",
+    "text": "но вот насытясь разрушеньем и наглым буйством утомясь нева обратно повлеклась своим любуясь возмущеньем и покидая с небреженьем свою добычу"
+  },
+  {
+    "path": "test/test-00000-of-00001-1261.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0001.wav",
+    "seconds": 8.88,
+    "sha256": "c971d50d15882c7e7fea104d631c6904d4e306eedcf01d80b45d57619abc298a",
+    "text": "так злодей с свирепой шайкою своей в село ворвавшись ломит режет крушит и грабит"
+  },
+  {
+    "path": "test/test-00000-of-00001-1264.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0004.wav",
+    "seconds": 12.74,
+    "sha256": "d2b11f423de5b92421b28289eb8ac729487c0f784831d5c2a2c354f5d8682a6b",
+    "text": "вода сбыла и мостовая открылась и евгений мой спешит душою замирая в надежде страхе и тоске к едва смирившейся реке"
+  },
+  {
+    "path": "test/test-00000-of-00001-1266.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0007.wav",
+    "seconds": 14.08,
+    "sha256": "a9a78ee6c7cfdb1a257e1c31d56c8a2e605fda995edf75d4a719fdf8d90e3a94",
+    "text": "и долго с бурными волнами боролся опытный гребец и скрыться вглубь меж их рядами всечасно с дерзкими пловцами готов был челн и наконец достиг он берега"
+  },
+  {
+    "path": "test/test-00000-of-00001-1267.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0008.wav",
+    "seconds": 14.42,
+    "sha256": "f9b52f2b88c9cdbe781b75a7a6c231efa1c7be10265d614ee5fc79be35069e7b",
+    "text": "несчастный знакомой улицей бежит в места знакомые глядит узнать не может вид ужасный все перед ним завалено что сброшено что снесено"
+  },
+  {
+    "path": "test/test-00000-of-00001-1268.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0009.wav",
+    "seconds": 6.7,
+    "sha256": "8051471e7bf86cc1f4ac278b455ebe4631121b8cba4aecb289c3f381c8aea7f1",
+    "text": "скривились домики другие совсем обрушились иные волнами сдвинуты"
+  },
+  {
+    "path": "test/test-00000-of-00001-1269.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0010.wav",
+    "seconds": 4.72,
+    "sha256": "650977a743aeaca4e3bbb1547bc7007716ace21c6ca6607eb020c97b9a1c7431",
+    "text": "кругом как будто в поле боевом тела валяются"
+  },
+  {
+    "path": "test/test-00000-of-00001-1270.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0011.wav",
+    "seconds": 13.06,
+    "sha256": "014a9b04ac8072fd9eabc8c36b6383d1630c0cabfeae07c2de986488558c9d10",
+    "text": "евгений стремглав не помня ничего изнемогая от мучений бежит туда где ждет его судьба с неведомым известьем как с запечатанным письмом"
+  },
+  {
+    "path": "test/test-00000-of-00001-1273.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0014.wav",
+    "seconds": 5.84,
+    "sha256": "4bef69e37a30894f07d0723bac0213f012f1d053b0bf60b821832bdcb5830156",
+    "text": "были здесь вороты снесло их видно где же дом"
+  },
+  {
+    "path": "test/test-00000-of-00001-1274.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0015.wav",
+    "seconds": 11.78,
+    "sha256": "cc16d4596835ecc356fe04d51f325748555de0e83cebda4e512b709ab238ac00",
+    "text": "и полон сумрачной заботы все ходит ходит он кругом толкует громко сам с собою и вдруг ударя в лоб рукою захохотал"
+  },
+  {
+    "path": "test/test-00000-of-00001-1279.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0020.wav",
+    "seconds": 5.76,
+    "sha256": "a752011faa0c53d2e261d9b11eb2dd28ef15cc81db01c7256263acf5e3e75e2b",
+    "text": "уже по улицам свободным с своим бесчувствием холодным ходил народ"
+  },
+  {
+    "path": "test/test-00000-of-00001-1280.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0021.wav",
+    "seconds": 4.78,
+    "sha256": "40ef60eadda6d834ba411db0ce16ec9e92989dc1c71084247a9acd69618b7c90",
+    "text": "чиновный люд покинув свой ночной приют на службу шел"
+  },
+  {
+    "path": "test/test-00000-of-00001-1282.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0023.wav",
+    "seconds": 9.04,
+    "sha256": "4828a709fdf2900f4cfbbe26671bb8d16b62cdba805dadad3a40feaf035f5870",
+    "text": "граф хвостов поэт любимый небесами уж пел бессмертными стихами несчастье невских берегов"
+  },
+  {
+    "path": "test/test-00000-of-00001-1284.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0025.wav",
+    "seconds": 5.48,
+    "sha256": "e8b2e32f12cb0def244e97f931ed13c0d7413121f251ee276c7323ba5db2d172",
+    "text": "его смятенный ум против ужасных потрясений не устоял"
+  },
+  {
+    "path": "test/test-00000-of-00001-1287.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0028.wav",
+    "seconds": 5.54,
+    "sha256": "0d123d6fe0ecfc8b6ddee73277de0a6dc0f871b13040327bc941fe03da126e6c",
+    "text": "прошла неделя месяц он к себе домой не возвращался"
+  },
+  {
+    "path": "test/test-00000-of-00001-1289.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0030.wav",
+    "seconds": 6.68,
+    "sha256": "134df9477bbe8bb9033884b33c9faf765714110d130fd77f25756a7b4565cf2a",
+    "text": "евгений за своим добром не приходил он скоро свету стал чужд"
+  },
+  {
+    "path": "test/test-00000-of-00001-1290.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0031.wav",
+    "seconds": 6.74,
+    "sha256": "c7daedbbab0f35759d6bd90606cd65895ec568ee15eb270fd2415ac1ab05e7d9",
+    "text": "весь день бродил пешком а спал на пристани питался в окошко поданным куском"
+  },
+  {
+    "path": "test/test-00000-of-00001-1291.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0032.wav",
+    "seconds": 3.48,
+    "sha256": "36cd1ef3c7a5e7741999345fd7546748b439e85a0222815a4856964c8c1871a3",
+    "text": "одежда ветхая на нем рвалась и тлела"
+  },
+  {
+    "path": "test/test-00000-of-00001-1292.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0033.wav",
+    "seconds": 3.12,
+    "sha256": "fdc32762a3f61314d142a3bf4cf1e75f3a006a625187d4a5b45f9aa4eaa6b984",
+    "text": "злые дети бросали камни вслед ему"
+  },
+  {
+    "path": "test/test-00000-of-00001-1295.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0036.wav",
+    "seconds": 11.34,
+    "sha256": "049ac0956e6523d9c10befb386731139bdb7f5d2321850bf37b0740a93eb397e",
+    "text": "и так он свой несчастный век влачил ни зверь ни человек ни то ни се ни житель света ни призрак мертвый"
+  },
+  {
+    "path": "test/test-00000-of-00001-1296.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0037.wav",
+    "seconds": 8.16,
+    "sha256": "be47488029ef9885599d187e9fb4dcb94b2b199227278be4937ed154fe11315c",
+    "text": "раз он спал у невской пристани дни лета клонились к осени дышал ненастный ветер"
+  },
+  {
+    "path": "test/test-00000-of-00001-1298.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0039.wav",
+    "seconds": 18.24,
+    "sha256": "5775544a9884c0ba3d176c15e5d2af57bd19482bf2f3968b20582f93693a6c83",
+    "text": "мрачно было дождь капал ветер выл уныло и с ним вдали во тьме ночной перекликался часовой вскочил евгений вспомнил живо он прошлый ужас торопливо он встал"
+  },
+  {
+    "path": "test/test-00000-of-00001-1299.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0040.wav",
+    "seconds": 9.58,
+    "sha256": "6e8565f5d455a02e4ba98d5502009eb2487b2233f0e0925011c10f427f511e32",
+    "text": "пошел бродить и вдруг остановился и вокруг тихонько стал водить очами с боязнью дикой на лице"
+  },
+  {
+    "path": "test/test-00000-of-00001-1300.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0041.wav",
+    "seconds": 3.32,
+    "sha256": "7dc7c58c7233a939160342043cf9c6ec96d452e852f13d912b7b54aec5ee9006",
+    "text": "он очутился под столбами большого дома"
+  },
+  {
+    "path": "test/test-00000-of-00001-1304.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0047.wav",
+    "seconds": 10.72,
+    "sha256": "9c057f2f44da9e1bceb213076bb213f638a1b96098f126acc8db7309712329a6",
+    "text": "кругом подножия кумира безумец бедный обошел и взоры дикие навел на лик державца полумира стеснилась грудь его"
+  },
+  {
+    "path": "test/test-00000-of-00001-1308.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0051.wav",
+    "seconds": 3.18,
+    "sha256": "c3a80e857c462d441c9d618a09d809397ce7d9d3486344dbd9ca9fe633b36de5",
+    "text": "и вдруг стремглав бежать пустился"
+  },
+  {
+    "path": "test/test-00000-of-00001-1311.wav",
+    "speaker": "4091",
+    "source": "audio/4091/2145/poemi_27_pushkin_0054.wav",
+    "seconds": 9.04,
+    "sha256": "7ab42d34ef24e3e5dc1c0e44ad35c0702f69ad97e718a729da74757bf335f0ff",
+    "text": "и озарен луною бледной простерши руку в вышине за ним несется всадник медный на звонко скачущем коне"
+  },
+  {
+    "path": "test/test-00000-of-00001-1316.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0003.wav",
+    "seconds": 5.0,
+    "sha256": "c75811e0a57bf63cd94e7bd1f1efffe23296a8f4c15557564cecdc0ed90068ff",
+    "text": "однако ж род его и племя и чин и службу и года вам знать не худо господа"
+  },
+  {
+    "path": "test/test-00000-of-00001-1322.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0010.wav",
+    "seconds": 2.12,
+    "sha256": "6e89c7812b1f4f602cfb4c0faa7a356aba63e8f286ab21f2dcd1e20a193f9865",
+    "text": "он в лавре схимился печерской"
+  },
+  {
+    "path": "test/test-00000-of-00001-1325.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0014.wav",
+    "seconds": 6.92,
+    "sha256": "98dde04ae9ad64056a90a6a0350948715e3725c1c8e61364ecf6ebca7ddc5005",
+    "text": "в века старинной нашей славы как и в худые времена крамол и смуты в дни кровавы блестят езерских имена"
+  },
+  {
+    "path": "test/test-00000-of-00001-1326.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0016.wav",
+    "seconds": 12.96,
+    "sha256": "ab0b9031a74e1135ec626c889c378ae9595232a041fec93d09f5f1d9392e5fd4",
+    "text": "из них езерский варлаам гордыней славился боярской за спор то с тем он то с другим с большим бесчестьем выводим бывал из за трапезы царской но снова шел под страшный гнев и умер сицких пересев"
+  },
+  {
+    "path": "test/test-00000-of-00001-1327.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0017.wav",
+    "seconds": 13.22,
+    "sha256": "57c435d88ec5b367e100d70315b238516e86ab4665bbea050a132294367bdc10",
+    "text": "когда ж от думы величавой приял романов свой венец когда под мирною державой русь отдохнула наконец а наши вороги смирились тогда езерские явились в великой силе при дворе при императоре петре"
+  },
+  {
+    "path": "test/test-00000-of-00001-1328.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0018.wav",
+    "seconds": 9.82,
+    "sha256": "dc8695b507690f09ecfd71dfbbc91a33485149f55874ceeefa02d93afb811478",
+    "text": "но извините статься может читатель я вам досадил наш век вас верно просветил вас спесь дворянская не гложет и нужды нет вам никакой до вашей книги родовой"
+  },
+  {
+    "path": "test/test-00000-of-00001-1329.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0020.wav",
+    "seconds": 7.14,
+    "sha256": "6f070d34dabdd0a781aa9ec283621ac4c95e52e026e53e7a2120e34f77ee69e1",
+    "text": "я сам хоть в книжках и словесно собратья надо мной трунят я мещанин как вам известно и в этом смысле демократ"
+  },
+  {
+    "path": "test/test-00000-of-00001-1332.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0023.wav",
+    "seconds": 5.22,
+    "sha256": "c05dabb5807537fd6740f3fb534556988d0d7cf60abe839684b9b66de40e795c",
+    "text": "могучих предков правнук бедный люблю встречать их имена в двух трех строках карамзина"
+  },
+  {
+    "path": "test/test-00000-of-00001-1333.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0024.wav",
+    "seconds": 5.02,
+    "sha256": "50f3ab600ecc3f85a2801b3d0388f906694b4cd0886c571d3f154f3055062b48",
+    "text": "от этой слабости безвредной как ни старался видит бог отвыкнуть я никак не мог"
+  },
+  {
+    "path": "test/test-00000-of-00001-1335.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0027.wav",
+    "seconds": 17.62,
+    "sha256": "daea683266597e5ab2f1dc40db25a4bc40d81f065aae5268fd45270c5e7d0201",
+    "text": "мне жаль что мы руке наемной дозволя грабить свой доход с трудом ярем заботы темной влачим в столице круглый год что не живем семьею дружной в довольстве в тишине досужной старея близ могил родных в своих поместьях родовых где в нашем тереме забытом растет пустынная трава"
+  },
+  {
+    "path": "test/test-00000-of-00001-1338.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0031.wav",
+    "seconds": 6.59,
+    "sha256": "b0dcb3966272b248db8456e27165cffa71e178713b7067737d52a359b0ef148d",
+    "text": "из них отцу его досталась осьмая часть и та сполна была сперва заложена потом в ломбарде продавалась"
+  },
+  {
+    "path": "test/test-00000-of-00001-1344.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0037.wav",
+    "seconds": 3.65,
+    "sha256": "de0c3b9a126e1848905a167983dbeb6452a5ab792499cc8735fb88fc345acff3",
+    "text": "что они совсем не чудо в наши дни иль я не этого прихода"
+  },
+  {
+    "path": "test/test-00000-of-00001-1345.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0038.wav",
+    "seconds": 3.06,
+    "sha256": "74e34b7625ca6fed3befc0a84002669255c5955038ecee5b3320982b405bbb99",
+    "text": "иль разве меж моих друзей двух трех великих нет людей"
+  },
+  {
+    "path": "test/test-00000-of-00001-1348.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0041.wav",
+    "seconds": 4.86,
+    "sha256": "aad99bf4d18a2d5cd30cfc059665f51cc1d9dc408161825eaa6d68a63ada8320",
+    "text": "зачем арапа своего младая любит дездемона как месяц любит ночи мглу"
+  },
+  {
+    "path": "test/test-00000-of-00001-1350.wav",
+    "speaker": "5548",
+    "source": "audio/5548/2145/poemi_36_pushkin_0043.wav",
+    "seconds": 3.56,
+    "sha256": "d724eed48d18ff24e652138531da6d3d52d112a449bafa46387ce0e9bdc40503",
+    "text": "гордись таков и ты поэт и для тебя условий нет"
+  }
+]

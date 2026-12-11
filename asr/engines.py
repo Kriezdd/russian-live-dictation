@@ -84,16 +84,18 @@ class VoskEngine:
 
 
 def create_engine(name: str, model_path: Optional[str] = None, decoder_overrides: Optional[dict] = None,
-                  vosk_lang: str = "ru"):
+                  vosk_lang: str = "ru", lm_bin: Optional[str] = None):
     """Фабрика движков. decoder_overrides — только для asr (beam, lm_scale, ...)."""
     if name == "vosk":
+        if lm_bin:
+            raise ValueError("--lm-bin поддерживается только движком asr")
         return VoskEngine(model_path, vosk_lang)
     if name == "asr":
         if not model_path:
             raise RuntimeError("Для движка asr укажите --model <папка обученной модели>")
         from .config import DecoderConfig, from_dict, to_dict
         from .model import ASRModel
-        model = ASRModel.load(model_path)
+        model = ASRModel.load(model_path, lm_bin=lm_bin)
         cfg = from_dict(DecoderConfig, to_dict(model.decoder_cfg))
         for k, v in (decoder_overrides or {}).items():
             if v is not None:

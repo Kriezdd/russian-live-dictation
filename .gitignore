@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+/vosk-model-small-ru-0.22/
+/models/voxforge-ru/
+/models/toy-gmm/
+/models/ru-gmm/work/
+/data/ruls-pilot/cache/
+/data/ruls-pilot/train/
+/data/ruls-pilot/validation/
+/data/ruls-pilot/test/

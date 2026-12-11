@@ -15,6 +15,26 @@ from typing import Dict, Iterable, List, Sequence, Tuple
 BOS, EOS = "<s>", "</s>"
 
 
+class PocketSphinxLM:
+    """Оценка слов по внешней модели PocketSphinx в натуральных логарифмах."""
+
+    def __init__(self, path: str):
+        try:
+            from pocketsphinx import Config, LogMath, NGramModel
+        except ImportError as exc:
+            raise RuntimeError("Для --lm-bin установите pocketsphinx: pip install pocketsphinx") from exc
+        self.logmath = LogMath()
+        self.model = NGramModel(Config(), self.logmath, path)
+
+    def logprob(self, word: str, history: Sequence[str] = ()) -> float:
+        # Декодер дополняет начало двумя BOS, а внешняя модель использует один.
+        context = list(history[-2:])
+        if context == [BOS, BOS]:
+            context = [BOS]
+        score = self.model.prob([word, *reversed(context)])
+        return max(self.logmath.log_to_ln(score), math.log(1e-12))
+
+
 class NGramLM:
     def __init__(self, order: int = 3, discount: float = 0.75):
         if order < 1:
