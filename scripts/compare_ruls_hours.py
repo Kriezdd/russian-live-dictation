@@ -1,4 +1,4 @@
-"""Train nested RuLS subsets and compare two checkpoints with fixed decoder settings."""
+"""Train nested RuLS subsets and compare checkpoints with fixed decoder settings."""
 import argparse
 import json
 import os
@@ -54,11 +54,12 @@ def main(hours):
     folder = ROOT / f"{hours}h"
     prepare(float("inf") if hours == 93 else hours * 3600, folder)
     training = folder / "training"
-    stages = [1, 2, 4, 8] if hours == 20 else [1, 2, 4, 8, 16]
+    stages = [1, 2, 4, 8, 16]
+    evaluated = stages[-3:] if hours == 20 else stages[-2:]
     run(["train", "--manifest", folder / "train.tsv", "--out", training, "--jobs", 6,
          "--mixtures", ",".join(map(str, stages)), "--iters", "4" + ",3"*(len(stages)-1)],
         folder / "training.log")
-    for mix in stages[-2:]:
+    for mix in evaluated:
         model = Path(f"models/ru-gmm-{hours}h-{mix}")
         model.mkdir(exist_ok=True)
         for name in ("config.json", "lexicon.txt"):
@@ -70,7 +71,7 @@ def main(hours):
         run(["evaluate", "--model", model, "--lm-bin", "models/voxforge-ru/voxforge_ru.lm.bin",
              "--histories", 3, "--manifest", ROOT / "validation.tsv", "--show", 0,
              "--out", folder / f"validation-{mix}.tsv"], folder / f"validation-{mix}.log")
-    summarize(hours, stages[-2:])
+    summarize(hours, evaluated)
 
 
 if __name__ == "__main__":
