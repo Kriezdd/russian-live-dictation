@@ -11,7 +11,10 @@
 """
 from __future__ import annotations
 
+import hashlib
+import json
 import os
+from pathlib import Path
 import random
 import time
 from concurrent.futures import ProcessPoolExecutor
@@ -52,7 +55,7 @@ class Stats:
 def _process_utt(X: np.ndarray, words: List[List[int]], m: dict, cfg: TrainConfig, st: Stats, uniform: bool) -> None:
     T = len(X)
     g = build_graph(words, m["sil_id"], m["trans_self"], cfg.sil_prob)
-    if T < g.n_min_frames + 2:
+    if T < g.n_min_frames:
         st.failed += 1
         return
     uniq, inv = np.unique(g.pid, return_inverse=True)
@@ -152,7 +155,18 @@ def train_acoustic(items: List[Tuple[str, List[List[str]]]], phones: List[str], 
     # ---- 1. признаки
     t0 = time.time()
     prior_file = os.path.join(work_dir, "cmn_prior.npy")
-    if reuse_feats and os.path.exists(prior_file):
+    signature = hashlib.sha256(json.dumps([to_dict(feat_cfg), cfg.seed, cfg.prior_utts],
+                                          sort_keys=True).encode())
+    for audio, _ in items:
+        path = Path(audio).resolve()
+        stat = path.stat()
+        signature.update(json.dumps([str(path), stat.st_size, stat.st_mtime_ns]).encode())
+    marker = Path(work_dir) / "features.sha256"
+    reuse_feats = (reuse_feats and marker.exists() and marker.read_text() == signature.hexdigest()
+                   and os.path.exists(prior_file))
+    if not reuse_feats:
+        marker.unlink(missing_ok=True)
+    if reuse_feats:
         prior = np.load(prior_file)
     else:
         log(f"[признаки] оценка среднего (CMN prior) по ≤{cfg.prior_utts} репликам ...")
@@ -160,12 +174,14 @@ def train_acoustic(items: List[Tuple[str, List[List[str]]]], phones: List[str], 
         np.save(prior_file, prior)
     tasks = [(a, os.path.join(feat_dir, f"{i:07d}.npy"), to_dict(feat_cfg), prior) for i, (a, _) in enumerate(items)]
     if not (reuse_feats and all(os.path.exists(t[1]) for t in tasks)):
+        marker.unlink(missing_ok=True)
         log(f"[признаки] извлечение 39-мерных MFCC для {len(tasks)} реплик ...")
         if cfg.n_jobs > 1:
             with ProcessPoolExecutor(cfg.n_jobs) as ex:
                 lens = list(ex.map(_extract_one, tasks, chunksize=8))
         else:
             lens = [_extract_one(t) for t in tasks]
+        marker.write_text(signature.hexdigest())
     else:
         lens = [len(np.load(t[1], mmap_mode="r")) for t in tasks]
 

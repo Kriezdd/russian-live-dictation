@@ -80,7 +80,7 @@ def build_graph(words: List[List[int]], sil_id: int, trans_self: np.ndarray, sil
     final = np.zeros(N, bool)
     final[N - 1] = True
     final[N - 4] = True                                                   # последняя фонема последнего слова
-    mand = np.array([i * 3 + k for i, (_, kind, _) in enumerate(insts) if kind != 2 for k in range(3)])
+    mand = np.array([i * 3 + k for i, (_, kind, _) in enumerate(insts) if kind == 0 for k in range(3)])
     n_ph = sum(len(w) for w in words)
     return UttGraph(pid, src, dst, lp, starts, init, final, mand, 3 * n_ph)
 
@@ -113,4 +113,6 @@ def viterbi(g: UttGraph, emit: np.ndarray) -> Tuple[Optional[np.ndarray], float]
 def uniform_path(g: UttGraph, T: int) -> np.ndarray:
     """Равномерная сегментация по обязательной цепочке (инициализация «плоского старта»)."""
     states = g.mandatory
+    if T >= g.n_min_frames + 6:
+        states = np.concatenate((np.arange(3), states, np.arange(len(g.pid) - 3, len(g.pid))))
     return states[(np.arange(T) * len(states)) // T]
