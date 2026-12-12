@@ -6,9 +6,8 @@
     (без Python-циклов по состояниям). Между словами — необязательная пауза `sil`.
   * ЯМ применяется на границе слова. Каждое состояние хранит указатель на запись последнего
     слова (backpointer); из записей восстанавливается история (2 слова для триграмм).
-  * Приближение v0: на границе слова в корень дерева возвращается ОДНА лучшая гипотеза
-    (single-history). Это упрощает код и работает хорошо до словарей порядка 10–20 тыс. слов;
-    следующий шаг — WFST-декодер или lookahead ЯМ (см. README, «Дорожная карта»).
+  * На границе слова можно сохранить несколько контекстов с разницей оценок.
+    Они разделяют акустический путь следующего слова до его завершения.
   * Потоковость: `advance()` принимает любое число кадров; `partial()` в любой момент
     возвращает текущую лучшую гипотезу; `finalize()` завершает высказывание.
 """
@@ -105,6 +104,7 @@ class StreamingDecoder:
         self.rec_word: List[str] = []
         self.rec_prev: List[int] = []
         self.rec_frame: List[int] = []
+        self.alternatives = {}
         if len(self._lm_cache) > 2_000_000:
             self._lm_cache.clear()
 
@@ -147,6 +147,23 @@ class StreamingDecoder:
             return None
         if ok.size > cfg.max_word_ends:
             ok = ok[np.argpartition(-sc[ok], cfg.max_word_ends)[:cfg.max_word_ends]]
+        if cfg.histories > 1:
+            candidates = {}
+            for i in ok:
+                leader = int(exbp[tr.we_nodes[i]])
+                for b, delta in self.alternatives.get(leader, ((leader, 0.0),)):
+                    w2, w1 = self._hist(b)
+                    for w in tr.we_words[i]:
+                        score = float(sc[i]) + delta + cfg.lm_scale * self._lp(w2, w1, w) + cfg.word_penalty
+                        if final:
+                            score += cfg.lm_scale * self._lp(w1, w, EOS)
+                        key = (w1, w)
+                        if key not in candidates or score > candidates[key][0]:
+                            candidates[key] = (score, w, b)
+            ranked = sorted(candidates.values(), key=lambda c: -c[0])
+            if not final:
+                self._runners = ranked[1:cfg.histories]
+            return ranked[0]
         best = None
         for i in ok:
             b = int(exbp[tr.we_nodes[i]])
@@ -179,6 +196,12 @@ class StreamingDecoder:
             else:
                 tot, w, b = best
                 we_score, we_bp = tot, self._new_record(w, b, self.t - 1)
+                if cfg.histories > 1:
+                    histories = [(we_bp, 0.0)]
+                    for score, word, prev in self._runners:
+                        if score >= tot - cfg.beam:
+                            histories.append((self._new_record(word, prev, self.t - 1), score - tot))
+                    self.alternatives[we_bp] = histories
 
         root_entry, root_bp = float(NEG), -1
         sil_entry = float(NEG)
@@ -245,9 +268,10 @@ class StreamingDecoder:
         v = float(self.d[s0 + k])
         if v > _HALF_NEG:
             b = int(self.bp[s0 + k])
-            w2, w1 = self._hist(b)
-            words, frames = self._chain(b)
-            cands.append((v + cfg.lm_scale * self._lp(w2, w1, EOS), words, frames))
+            for prev, delta in self.alternatives.get(b, ((b, 0.0),)):
+                w2, w1 = self._hist(prev)
+                words, frames = self._chain(prev)
+                cands.append((v + delta + cfg.lm_scale * self._lp(w2, w1, EOS), words, frames))
         if not cands:                      # запасной вариант: лучшая текущая гипотеза
             return self.partial()
         tot, words, frames = max(cands, key=lambda c: c[0])

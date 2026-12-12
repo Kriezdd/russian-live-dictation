@@ -52,7 +52,11 @@ def check_search():
     scores = np.full((6, 9), -1000.0)
     scores[np.arange(6), np.arange(3, 9)] = 0
     decoder.advance(scores)
-    print("Single-history search:", decoder.finalize().text, "optimal: два три")
+    assert decoder.finalize().text == "один три"
+    decoder.cfg.histories = 2
+    decoder.reset()
+    decoder.advance(scores)
+    assert decoder.finalize().text == "два три"
 
 
 def main():

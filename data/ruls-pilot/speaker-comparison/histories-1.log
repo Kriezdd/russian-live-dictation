@@ -1,0 +1,3 @@
+WARN: "hash_table.c", line 151: Very large hash table requested (1252927 entries)
+Реплик: 500   аудио: 3611.7 с
+CER = 58.11%    WER = 91.71%    RTF = 0.096  (быстрее реального времени)

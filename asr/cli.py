@@ -176,7 +176,7 @@ def _decoder_cfg(model, a) -> DecoderConfig:
 
 def _engine(a):
     from .engines import create_engine
-    over = {k: getattr(a, k, None) for k in ("beam", "lm_scale", "word_penalty", "sil_prob")}
+    over = {k: getattr(a, k, None) for k in ("beam", "lm_scale", "word_penalty", "sil_prob", "histories")}
     return create_engine(a.engine, a.model, over, a.vosk_lang, a.lm_bin)
 
 
@@ -356,6 +356,7 @@ def cmd_tune(a):
 
 # ============================================================================ разбор аргументов
 def _add_decoder_args(p):
+    p.add_argument("--histories", type=int, choices=range(1, 9), help="число историй на границе слова")
     p.add_argument("--beam", type=float)
     p.add_argument("--lm-scale", dest="lm_scale", type=float)
     p.add_argument("--word-penalty", dest="word_penalty", type=float)

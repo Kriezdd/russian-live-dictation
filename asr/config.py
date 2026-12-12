@@ -59,6 +59,7 @@ class DecoderConfig:
     word_penalty: float = 0.0     # штраф (<0) / бонус (>0) за каждое слово
     sil_prob: float = 0.3         # вероятность паузы после слова
     max_word_ends: int = 40       # сколько гипотез конца слова рассматривать за кадр
+    histories: int = 1           # число контекстов на границе слова
 
 
 def to_dict(cfg) -> dict:
