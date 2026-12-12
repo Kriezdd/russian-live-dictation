@@ -7,9 +7,36 @@
 from __future__ import annotations
 
 from collections import deque
+from math import ceil
 from typing import Deque, List, Optional, Tuple
 
 import numpy as np
+
+
+class SileroDetector:
+    """Streaming Silero inference on 512-sample frames at 16 kHz."""
+
+    def __init__(self, gain_db=0.0):
+        from importlib.metadata import distribution, PackageNotFoundError
+        try:
+            import onnxruntime as ort
+            model = distribution("silero-vad").locate_file("silero_vad/data/silero_vad.onnx")
+        except (ImportError, PackageNotFoundError) as exc:
+            raise RuntimeError("Для --silero-vad нужны onnxruntime и silero-vad") from exc
+        opts = ort.SessionOptions()
+        opts.intra_op_num_threads = opts.inter_op_num_threads = 1
+        self.session = ort.InferenceSession(str(model), opts, providers=["CPUExecutionProvider"])
+        self.context = np.zeros(64, dtype=np.float32)
+        self.state = np.zeros((2, 1, 128), dtype=np.float32)
+        self.rate = np.array(16000, dtype=np.int64)
+        self.gain = 10 ** (gain_db / 20)
+
+    def is_speech(self, frame):
+        frame = np.clip(frame * self.gain, -1, 1)
+        samples = np.concatenate((self.context, frame))[None, :]
+        probability, self.state = self.session.run(None, {"input": samples, "state": self.state, "sr": self.rate})
+        self.context = frame[-64:].copy()
+        return probability.item() >= 0.5
 
 
 class Segmenter:
@@ -21,23 +48,35 @@ class Segmenter:
 
     def __init__(self, sample_rate: int = 16000, frame_ms: float = 20.0, margin_db: float = 12.0,
                  abs_min_db: float = -58.0, start_frames: int = 3, end_silence_s: float = 0.8,
-                 min_speech_s: float = 0.15, preroll_s: float = 0.3, max_utt_s: float = 30.0):
+                 min_speech_s: float = 0.15, preroll_s: float = 0.3, max_utt_s: float = 30.0,
+                 vad_mode: Optional[int] = None, silero_vad: bool = False, vad_gain_db: float = 0.0):
+        self.silero = None
+        if silero_vad:
+            if sample_rate != 16000 or vad_mode is not None:
+                raise ValueError("Silero требует 16 кГц и используется отдельно от WebRTC")
+            self.silero = SileroDetector(vad_gain_db)
+            frame_ms = 32
+        self.vad = None
+        if vad_mode is not None:
+            try:
+                import webrtcvad
+            except ImportError as exc:
+                raise RuntimeError("Для --vad-mode установите webrtcvad-wheels") from exc
+            self.vad = webrtcvad.Vad(vad_mode)
         self.sr = sample_rate
         self.fl = int(sample_rate * frame_ms / 1000.0)
         self.frame_s = frame_ms / 1000.0
         self.margin_db, self.abs_min_db = margin_db, abs_min_db
-        self.start_frames = start_frames
+        self.start_frames = max(start_frames, ceil(min_speech_s / self.frame_s))
         self.end_frames = max(1, int(round(end_silence_s / self.frame_s)))
-        self.min_speech_frames = max(1, int(round(min_speech_s / self.frame_s)))
         self.max_frames = int(max_utt_s / self.frame_s)
-        self._preroll: Deque[np.ndarray] = deque(maxlen=max(1, int(round(preroll_s / self.frame_s))))
+        self._preroll: Deque[np.ndarray] = deque(maxlen=max(self.start_frames, 1, int(round(preroll_s / self.frame_s))))
         self._rest = np.zeros(0, np.float32)
         self._floor: Optional[float] = None
         self._in_speech = False
         self._run = 0           # подряд идущие «речевые» кадры (в состоянии тишины)
         self._quiet = 0         # подряд идущие тихие кадры (в состоянии речи)
         self._n_frames = 0      # длина текущего высказывания
-        self._speech_frames = 0
 
     @property
     def in_speech(self) -> bool:
@@ -59,9 +98,15 @@ class Segmenter:
                 self._floor = level
             thr = max(self._floor + self.margin_db, self.abs_min_db)
             is_speech = level > thr
+            above_floor = is_speech
+            if self.silero is not None:
+                is_speech = self.silero.is_speech(fr)
+            if self.vad is not None:
+                pcm = (np.clip(fr, -1, 1) * 32767).astype("<i2").tobytes()
+                is_speech = self.vad.is_speech(pcm, self.sr) and above_floor
             if not self._in_speech:
                 # шумовой порог подстраиваем только по тихим участкам
-                if not is_speech:
+                if not above_floor:
                     self._floor += (level - self._floor) * (0.2 if level < self._floor else 0.02)
                 self._preroll.append(fr)
                 self._run = self._run + 1 if is_speech else 0
@@ -69,7 +114,6 @@ class Segmenter:
                     self._in_speech = True
                     self._quiet = 0
                     self._n_frames = len(self._preroll)
-                    self._speech_frames = self._run
                     events.append(("start", np.concatenate(list(self._preroll))))
                     self._preroll.clear()
             else:
@@ -77,7 +121,6 @@ class Segmenter:
                 self._n_frames += 1
                 if is_speech:
                     self._quiet = 0
-                    self._speech_frames += 1
                 else:
                     self._quiet += 1
                 if self._quiet >= self.end_frames or self._n_frames >= self.max_frames:

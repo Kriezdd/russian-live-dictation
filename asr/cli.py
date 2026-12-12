@@ -227,7 +227,8 @@ def cmd_live(a):
     else:
         src = StdinSource(sr, a.block_ms)
 
-    seg = Segmenter(sr, end_silence_s=a.end_silence, max_utt_s=a.max_utt)
+    seg = Segmenter(sr, end_silence_s=a.end_silence, max_utt_s=a.max_utt,
+                    vad_mode=a.vad_mode, silero_vad=a.silero_vad, vad_gain_db=a.vad_gain_db)
     out_f = open(a.output, "a", encoding="utf-8") if a.output else None
     tty = sys.stdout.isatty()
     tot_audio = tot_proc = 0.0
@@ -433,6 +434,10 @@ def main(argv=None):
     p.add_argument("--realtime", action="store_true", help="для файла: подавать с темпом реального времени")
     p.add_argument("--block-ms", type=float, default=100.0)
     p.add_argument("--end-silence", type=float, default=0.8, help="пауза (с), завершающая фразу")
+    detector = p.add_mutually_exclusive_group()
+    detector.add_argument("--vad-mode", type=int, choices=range(4), help="WebRTC VAD: 0–3, 3 — самый строгий")
+    detector.add_argument("--silero-vad", action="store_true", help="локальный детектор речи Silero (CPU)")
+    p.add_argument("--vad-gain-db", type=float, default=0, help="усиление только входа Silero VAD, дБ")
     p.add_argument("--max-utt", type=float, default=30.0, help="макс. длина фразы (с)")
     p.add_argument("--no-partials", dest="partials", action="store_false", help="не показывать промежуточный текст")
     p.add_argument("--rtf", action="store_true")

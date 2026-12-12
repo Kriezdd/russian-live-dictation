@@ -17,7 +17,15 @@
 python -m asr live --engine asr --model models/ru-gmm-tuned --lm-bin models/voxforge-ru/voxforge_ru.lm.bin
 ```
 
-Потоковая обработка проверена на записи. При текущем WER расшифровки требуют существенной правки. Ближайшие проверки — прослушать начало записи №1228 и сверить границы первого «постой», затем измерить качество и задержку при диктовке в микрофон. [Поэкспериментные результаты и гипотезы](data/ruls-pilot/speaker-comparison/decoder-tuning).
+По умолчанию начало речи определяется по громкости с подтверждением в течение 160 мс. Для шумной комнаты можно попробовать локальный Silero VAD. Усиление на 6 дБ применяется только к детектору. Слова распознаёт GMM-HMM.
+
+```powershell
+python -m pip install onnxruntime
+python -m pip install --no-deps silero-vad==6.3
+python -m asr live --engine asr --model models/ru-gmm-tuned --lm-bin models/voxforge-ru/voxforge_ru.lm.bin --silero-vad --vad-gain-db 6
+```
+
+Для сравнения с WebRTC установите `webrtcvad-wheels` и замените оба параметра Silero на `--vad-mode 3`. На одной микрофонной записи Silero сократил число ложных строк с трёх до одной. При текущем WER расшифровки требуют существенной правки. [Следующие этапы](docs/project-plan.md#следующие-этапы) · [Результаты настройки декодера](data/ruls-pilot/speaker-comparison/decoder-tuning).
 
 Прототип по документу требований: **реальное время**, **локально на CPU**, **GMM-HMM**,
 **MFCC (13 + Δ + ΔΔ = 39)**, **N-граммная ЯМ + G2P**, **русский язык**, метрики **CER и RTF**.
