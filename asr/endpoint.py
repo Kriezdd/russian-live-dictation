@@ -49,7 +49,8 @@ class Segmenter:
     def __init__(self, sample_rate: int = 16000, frame_ms: float = 20.0, margin_db: float = 12.0,
                  abs_min_db: float = -58.0, start_frames: int = 3, end_silence_s: float = 0.8,
                  min_speech_s: float = 0.15, preroll_s: float = 0.3, max_utt_s: float = 30.0,
-                 vad_mode: Optional[int] = None, silero_vad: bool = False, vad_gain_db: float = 0.0):
+                 vad_mode: Optional[int] = None, silero_vad: bool = False, vad_gain_db: float = 0.0,
+                 rumble_guard: bool = False):
         self.silero = None
         if silero_vad:
             if sample_rate != 16000 or vad_mode is not None:
@@ -65,12 +66,18 @@ class Segmenter:
             self.vad = webrtcvad.Vad(vad_mode)
         self.sr = sample_rate
         self.fl = int(sample_rate * frame_ms / 1000.0)
+        self._window = np.hanning(self.fl) if rumble_guard else None
+        self._low_bins = ceil(300 * self.fl / sample_rate)
+        self._rumble_bins = ceil(80 * self.fl / sample_rate)
         self.frame_s = frame_ms / 1000.0
         self.margin_db, self.abs_min_db = margin_db, abs_min_db
         self.start_frames = max(start_frames, ceil(min_speech_s / self.frame_s))
         self.end_frames = max(1, int(round(end_silence_s / self.frame_s)))
         self.max_frames = int(max_utt_s / self.frame_s)
-        self._preroll: Deque[np.ndarray] = deque(maxlen=max(self.start_frames, 1, int(round(preroll_s / self.frame_s))))
+        self._pre_frames = max(self.start_frames, 1, int(round(preroll_s / self.frame_s)))
+        self._reserve = self.start_frames if rumble_guard else 0
+        self._preroll: Deque[np.ndarray] = deque(maxlen=self._pre_frames + self._reserve)
+        self._raw_run = 0
         self._rest = np.zeros(0, np.float32)
         self._floor: Optional[float] = None
         self._in_speech = False
@@ -105,6 +112,13 @@ class Segmenter:
                 pcm = (np.clip(fr, -1, 1) * 32767).astype("<i2").tobytes()
                 is_speech = self.vad.is_speech(pcm, self.sr) and above_floor
             if not self._in_speech:
+                self._raw_run = self._raw_run + 1 if is_speech else 0
+                if is_speech and self._window is not None:
+                    # Reject bass-dominated frames only during onset confirmation.
+                    power = np.abs(np.fft.rfft(fr * self._window)) ** 2
+                    total = power.sum()
+                    is_speech = (power[:self._low_bins].sum() < 0.95 * total or
+                                 power[:self._rumble_bins].sum() < 0.01 * total)
                 # шумовой порог подстраиваем только по тихим участкам
                 if not above_floor:
                     self._floor += (level - self._floor) * (0.2 if level < self._floor else 0.02)
@@ -113,8 +127,12 @@ class Segmenter:
                 if self._run >= self.start_frames:
                     self._in_speech = True
                     self._quiet = 0
-                    self._n_frames = len(self._preroll)
-                    events.append(("start", np.concatenate(list(self._preroll))))
+                    # Keep the original onset when the guard delays confirmation.
+                    extra = min(self._reserve, self._raw_run - self.start_frames)
+                    frames = list(self._preroll)[-(self._pre_frames + extra):]
+                    self._raw_run = 0
+                    self._n_frames = len(frames)
+                    events.append(("start", np.concatenate(frames)))
                     self._preroll.clear()
             else:
                 events.append(("audio", fr))

@@ -13,6 +13,7 @@ python -m asr live --engine asr --model models/ru-gmm-20h-16 --histories 3 --lm-
 ```
 
 Для шумной комнаты после установки Silero можно добавить `--silero-vad --vad-gain-db 6`.
+При шуме от касаний микрофона попробуйте также `--rumble-guard`. На одной записи он убрал последнюю ложную строку в шумовом интервале. Для проверки на своём файле добавьте `--source file --file example.wav --segment-times`.
 
 ## Базовая версия для диктовки
 

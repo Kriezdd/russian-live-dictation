@@ -228,7 +228,8 @@ def cmd_live(a):
         src = StdinSource(sr, a.block_ms)
 
     seg = Segmenter(sr, end_silence_s=a.end_silence, max_utt_s=a.max_utt,
-                    vad_mode=a.vad_mode, silero_vad=a.silero_vad, vad_gain_db=a.vad_gain_db)
+                    vad_mode=a.vad_mode, silero_vad=a.silero_vad, vad_gain_db=a.vad_gain_db,
+                    rumble_guard=a.rumble_guard)
     out_f = open(a.output, "a", encoding="utf-8") if a.output else None
     tty = sys.stdout.isatty()
     tot_audio = tot_proc = 0.0
@@ -457,6 +458,8 @@ def main(argv=None):
     detector.add_argument("--vad-mode", type=int, choices=range(4), help="WebRTC VAD: 0–3, 3 — самый строгий")
     detector.add_argument("--silero-vad", action="store_true", help="локальный детектор речи Silero (CPU)")
     p.add_argument("--vad-gain-db", type=float, default=0, help="усиление только входа Silero VAD, дБ")
+    p.add_argument("--rumble-guard", action="store_true",
+                   help="экспериментальная защита от низкочастотного шума при старте речи")
     p.add_argument("--max-utt", type=float, default=30.0, help="макс. длина фразы (с)")
     p.add_argument("--no-partials", dest="partials", action="store_false", help="не показывать промежуточный текст")
     p.add_argument("--rtf", action="store_true")
