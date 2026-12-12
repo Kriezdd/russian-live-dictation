@@ -233,6 +233,8 @@ def cmd_live(a):
     tty = sys.stdout.isatty()
     tot_audio = tot_proc = 0.0
     state = {"in": False, "last": ""}
+    samples = 0
+    segment_samples = 0
 
     def finish():
         nonlocal tot_audio, tot_proc
@@ -242,7 +244,11 @@ def cmd_live(a):
         if tty:
             sys.stdout.write("\r" + " " * 100 + "\r")
         if res.text:
-            line = f"[{time.strftime('%H:%M:%S')}] {res.text}"
+            stamp = time.strftime('%H:%M:%S')
+            if a.segment_times:
+                end = samples // seg.fl * seg.fl
+                stamp = f"{(end - segment_samples) / sr:.3f}-{end / sr:.3f}"
+            line = f"[{stamp}] {res.text}"
             print(line + (f"   (RTF {res.rtf:.2f})" if a.rtf else ""), flush=True)
             if out_f:
                 out_f.write(res.text + "\n")
@@ -251,19 +257,29 @@ def cmd_live(a):
         state.update({"in": False, "last": ""})
 
     def handle(events):
+        nonlocal segment_samples
         for ev, audio in events:
             if ev == "start":
+                segment_samples = len(audio)
                 rec.reset()
                 state["in"] = True
                 rec.accept_waveform(audio)
             elif ev == "audio" and state["in"]:
+                segment_samples += len(audio)
                 rec.accept_waveform(audio)
             elif ev == "end" and state["in"]:
                 finish()
 
     try:
         for chunk in src:
-            handle(seg.push(chunk))
+            # At most one completed frame per push when tracking exact segment boundaries.
+            if a.segment_times:
+                for i in range(0, len(chunk), seg.fl):
+                    part = chunk[i:i + seg.fl]
+                    samples += len(part)
+                    handle(seg.push(part))
+            else:
+                handle(seg.push(chunk))
             if state["in"] and tty and a.partials:
                 p = rec.partial()
                 if p != state["last"]:
@@ -432,6 +448,8 @@ def main(argv=None):
     p.add_argument("--source", choices=["mic", "file", "stdin"], default="mic")
     p.add_argument("--device", help="индекс или часть названия устройства (см. команду devices)")
     p.add_argument("--file", help="для --source file")
+    p.add_argument("--segment-times", action="store_true",
+                   help="показать границы обработанных сегментов в секундах от начала потока")
     p.add_argument("--realtime", action="store_true", help="для файла: подавать с темпом реального времени")
     p.add_argument("--block-ms", type=float, default=100.0)
     p.add_argument("--end-silence", type=float, default=0.8, help="пауза (с), завершающая фразу")
