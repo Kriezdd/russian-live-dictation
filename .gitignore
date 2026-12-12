@@ -9,3 +9,6 @@ __pycache__/
 /data/ruls-pilot/train/
 /data/ruls-pilot/validation/
 /data/ruls-pilot/test/
+/data/ruls-pilot/speaker-comparison/audio/
+/data/ruls-pilot/speaker-comparison/inventory.json
+/models/ru-gmm-multireader/training/
