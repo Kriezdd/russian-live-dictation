@@ -247,4 +247,6 @@ def train_acoustic(items: List[Tuple[str, List[List[str]]]], phones: List[str], 
                 f"ср. логправдоподобие/кадр = {avg:8.3f}  реплик={st.utts} (сбоев выравнивания: {st.failed})  "
                 f"{time.time() - t1:.0f} с")
         model.save(out_path)
+        if stage < len(cfg.mixtures) - 1:
+            model.save(os.path.join(work_dir, f"acoustic-{model.n_mix}.npz"))
     return model

@@ -16,9 +16,9 @@ def read_rows(split):
     return json.loads((ROOT / f"{split}.json").read_text(encoding="utf8"))
 
 
-def main():
+def main(target_seconds=None, output=OUT):
     old_train = read_rows("train")
-    target = sum(row["seconds"] for row in old_train)
+    target = target_seconds or sum(row["seconds"] for row in old_train)
     held = read_rows("validation") + read_rows("test")
     held_speakers = {row["speaker"] for row in held}
     hashes = {row["sha256"] for row in held}
@@ -55,7 +55,7 @@ def main():
         total += seconds
         allocated[reader] += seconds
 
-    (OUT / "audio").mkdir(parents=True, exist_ok=True)
+    (output / "audio").mkdir(parents=True, exist_ok=True)
     records = []
     for shard, indices in sorted(chosen.items()):
         start = 0
@@ -74,7 +74,7 @@ def main():
                 hashes.add(digest)
                 reader, source, text = indices[i]
                 path = f"audio/{shard}-{i}.wav"
-                (OUT / path).write_bytes(blob)
+                (output / path).write_bytes(blob)
                 records.append(dict(path=path, speaker=reader, source=source, text=text,
                                     seconds=len(pcm)/32000, sha256=digest))
             start += batch.num_rows
@@ -84,8 +84,8 @@ def main():
     assert {row["speaker"] for row in records} == set(counts)
     for name, values in [("train", records), ("readers", {r: dict(clips=counts[r], seconds=durations[r])
                                                           for r in sorted(counts)})]:
-        (OUT / f"{name}.json").write_text(json.dumps(values, indent=2, ensure_ascii=False), encoding="utf8")
-    with (OUT / "train.tsv").open("w", encoding="utf8") as out:
+        (output / f"{name}.json").write_text(json.dumps(values, indent=2, ensure_ascii=False), encoding="utf8")
+    with (output / "train.tsv").open("w", encoding="utf8") as out:
         for r in records:
             print(r["path"], r["text"], sep="\t", file=out)
     print(sum(counts.values()), len(counts), "readers;", len(records), "selected;", seconds, "seconds")

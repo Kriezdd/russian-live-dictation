@@ -12,3 +12,7 @@ __pycache__/
 /data/ruls-pilot/speaker-comparison/audio/
 /data/ruls-pilot/speaker-comparison/inventory.json
 /models/ru-gmm-multireader/training/
+/data/ruls-pilot/20h/audio/
+/data/ruls-pilot/20h/training/
+/data/ruls-pilot/50h/audio/
+/data/ruls-pilot/50h/training/
