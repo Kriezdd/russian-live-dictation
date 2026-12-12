@@ -14,5 +14,13 @@
     "substitutions": 5055,
     "deletions": 1093,
     "insertions": 90
+  },
+  {
+    "mixtures": 16,
+    "cer": 0.49521993202767794,
+    "wer": 0.8590766600170989,
+    "substitutions": 4865,
+    "deletions": 1045,
+    "insertions": 119
   }
 ]
