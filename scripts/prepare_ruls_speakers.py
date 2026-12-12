@@ -45,6 +45,10 @@ def main(target_seconds=None, output=OUT):
     chosen = defaultdict(dict)
     total = 0
     while total < target:
+        if not any(by_reader.values()):
+            if target_seconds == float("inf"):
+                break
+            raise ValueError("Insufficient unique speech for requested duration")
         reader = min((r for r, candidates in by_reader.items() if candidates),
                      key=lambda r: (allocated[r], r))
         shard, index, source, text, seconds = by_reader[reader].pop()
@@ -74,13 +78,17 @@ def main(target_seconds=None, output=OUT):
                 hashes.add(digest)
                 reader, source, text = indices[i]
                 path = f"audio/{shard}-{i}.wav"
-                (output / path).write_bytes(blob)
+                previous = ROOT / "50h" / path
+                if target == float("inf") and previous.exists() and previous.read_bytes() == blob:
+                    path = "../50h/" + path
+                else:
+                    (output / path).write_bytes(blob)
                 records.append(dict(path=path, speaker=reader, source=source, text=text,
                                     seconds=len(pcm)/32000, sha256=digest))
             start += batch.num_rows
     rng.shuffle(records)
     seconds = sum(row["seconds"] for row in records)
-    assert abs(seconds-target) < 30
+    assert target == float("inf") or abs(seconds-target) < 30
     assert {row["speaker"] for row in records} == set(counts)
     for name, values in [("train", records), ("readers", {r: dict(clips=counts[r], seconds=durations[r])
                                                           for r in sorted(counts)})]:

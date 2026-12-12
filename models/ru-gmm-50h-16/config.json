@@ -1,0 +1,23 @@
+{
+  "features": {
+    "sample_rate": 16000,
+    "frame_length_ms": 25.0,
+    "frame_shift_ms": 10.0,
+    "preemphasis": 0.97,
+    "n_fft": 512,
+    "n_mels": 26,
+    "n_ceps": 13,
+    "low_freq": 20.0,
+    "high_freq": 7600.0,
+    "lifter": 22.0,
+    "cmn_window": 300,
+    "cmn_prior_weight": 100.0
+  },
+  "decoder": {
+    "beam": 250.0,
+    "lm_scale": 6,
+    "word_penalty": -20,
+    "sil_prob": 0.3,
+    "max_word_ends": 40
+  }
+}

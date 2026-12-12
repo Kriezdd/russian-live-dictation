@@ -52,7 +52,7 @@ def summarize(hours, mixtures):
 
 def main(hours):
     folder = ROOT / f"{hours}h"
-    prepare(hours * 3600, folder)
+    prepare(float("inf") if hours == 93 else hours * 3600, folder)
     training = folder / "training"
     stages = [1, 2, 4, 8] if hours == 20 else [1, 2, 4, 8, 16]
     run(["train", "--manifest", folder / "train.tsv", "--out", training, "--jobs", 6,
@@ -75,5 +75,5 @@ def main(hours):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("hours", type=int, choices=(20, 50))
+    parser.add_argument("hours", type=int, choices=(20, 50, 93), help="93 selects all unique training clips")
     main(parser.parse_args().hours)

@@ -1,0 +1,18 @@
+[
+  {
+    "mixtures": 8,
+    "cer": 0.5820435707474511,
+    "wer": 0.9159304645198062,
+    "substitutions": 5176,
+    "deletions": 1165,
+    "insertions": 87
+  },
+  {
+    "mixtures": 16,
+    "cer": 0.5412846279860143,
+    "wer": 0.8925619834710744,
+    "substitutions": 5080,
+    "deletions": 1077,
+    "insertions": 107
+  }
+]
