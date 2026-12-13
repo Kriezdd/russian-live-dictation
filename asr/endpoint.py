@@ -50,7 +50,7 @@ class Segmenter:
                  abs_min_db: float = -58.0, start_frames: int = 3, end_silence_s: float = 0.8,
                  min_speech_s: float = 0.15, preroll_s: float = 0.3, max_utt_s: float = 30.0,
                  vad_mode: Optional[int] = None, silero_vad: bool = False, vad_gain_db: float = 0.0,
-                 rumble_guard: bool = False):
+                 rumble_guard: bool = False, short_tail_ms: Optional[int] = None):
         self.silero = None
         if silero_vad:
             if sample_rate != 16000 or vad_mode is not None:
@@ -73,6 +73,9 @@ class Segmenter:
         self.margin_db, self.abs_min_db = margin_db, abs_min_db
         self.start_frames = max(start_frames, ceil(min_speech_s / self.frame_s))
         self.end_frames = max(1, int(round(end_silence_s / self.frame_s)))
+        self._keep = self.end_frames if short_tail_ms is None else max(0, ceil(short_tail_ms / frame_ms))
+        self._pending = []
+        self.trimmed_samples = 0
         self.max_frames = int(max_utt_s / self.frame_s)
         self._pre_frames = max(self.start_frames, 1, int(round(preroll_s / self.frame_s)))
         self._reserve = self.start_frames if rumble_guard else 0
@@ -135,13 +138,23 @@ class Segmenter:
                     events.append(("start", np.concatenate(frames)))
                     self._preroll.clear()
             else:
-                events.append(("audio", fr))
                 self._n_frames += 1
                 if is_speech:
                     self._quiet = 0
                 else:
                     self._quiet += 1
+                if self._quiet > self._keep and self._n_frames * self.frame_s <= 1.5:
+                    self._pending.append(fr)
+                else:
+                    events.extend(("audio", chunk) for chunk in self._pending)
+                    self._pending.clear()
+                    events.append(("audio", fr))
                 if self._quiet >= self.end_frames or self._n_frames >= self.max_frames:
+                    if self._quiet < self.end_frames:
+                        events.extend(("audio", chunk) for chunk in self._pending)
+                        self._pending.clear()
+                    self.trimmed_samples = len(self._pending) * self.fl
+                    self._pending.clear()
                     events.append(("end", None))
                     self._in_speech = False
                     self._run = 0
@@ -152,5 +165,8 @@ class Segmenter:
         """Конец потока: если речь ещё идёт — закрыть высказывание."""
         if self._in_speech:
             self._in_speech = False
-            return [("end", None)]
+            self.trimmed_samples = 0
+            events = [("audio", chunk) for chunk in self._pending]
+            self._pending.clear()
+            return events + [("end", None)]
         return []

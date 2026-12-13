@@ -229,7 +229,7 @@ def cmd_live(a):
 
     seg = Segmenter(sr, end_silence_s=a.end_silence, max_utt_s=a.max_utt,
                     vad_mode=a.vad_mode, silero_vad=a.silero_vad, vad_gain_db=a.vad_gain_db,
-                    rumble_guard=a.rumble_guard)
+                    rumble_guard=a.rumble_guard, short_tail_ms=a.short_tail_ms)
     out_f = open(a.output, "a", encoding="utf-8") if a.output else None
     tty = sys.stdout.isatty()
     tot_audio = tot_proc = 0.0
@@ -247,7 +247,7 @@ def cmd_live(a):
         if res.text:
             stamp = time.strftime('%H:%M:%S')
             if a.segment_times:
-                end = samples // seg.fl * seg.fl
+                end = samples // seg.fl * seg.fl - seg.trimmed_samples
                 stamp = f"{(end - segment_samples) / sr:.3f}-{end / sr:.3f}"
             line = f"[{stamp}] {res.text}"
             print(line + (f"   (RTF {res.rtf:.2f})" if a.rtf else ""), flush=True)
@@ -454,6 +454,8 @@ def main(argv=None):
     p.add_argument("--realtime", action="store_true", help="для файла: подавать с темпом реального времени")
     p.add_argument("--block-ms", type=float, default=100.0)
     p.add_argument("--end-silence", type=float, default=0.8, help="пауза (с), завершающая фразу")
+    p.add_argument("--short-tail-ms", type=int, choices=range(0, 1501), metavar="MS",
+                   help="оставить MS мс конечной паузы в сегментах до 1,5 с (эксперимент)")
     detector = p.add_mutually_exclusive_group()
     detector.add_argument("--vad-mode", type=int, choices=range(4), help="WebRTC VAD: 0–3, 3 — самый строгий")
     detector.add_argument("--silero-vad", action="store_true", help="локальный детектор речи Silero (CPU)")
