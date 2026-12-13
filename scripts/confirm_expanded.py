@@ -16,12 +16,14 @@ def scores(rows):
                 cer=cer(refs, new), wer=wer(refs, new))
 
 
-def main(refined=False):
+def main(refined=False, continued=False):
     training = json.loads((DATA / "20h/train.json").read_text(encoding="utf8"))
     speakers = {row["speaker"] for row in training}
     hashes = {row["sha256"] for row in training}
     texts = {" ".join(normalize_text(row["text"])) for row in training}
     source_file = DATA / "expanded-lexicons/control.tsv" if refined else OUT / "fresh-test-w6_p-20.tsv"
+    if continued:
+        source_file = DATA / "refinement/control.tsv"
     previous = source_file.read_text(encoding="utf8").splitlines()
     recordings = []
     for line, clip in zip(previous, clips(), strict=True):
@@ -33,7 +35,10 @@ def main(refined=False):
             recordings.append((*clip, old))
     if len(previous) != 175 or len({row[1] for row in recordings}) != 7:
         raise ValueError("Incomplete control")
-    if refined:
+    if continued:
+        engine = create_engine("asr", "models/ru-gmm-20h-64-continued", lm_bin=LM)
+        folder = DATA / "refinement/continued"
+    elif refined:
         engine = create_engine("asr", "models/ru-gmm-20h-32-variants", lm_bin=LM)
         folder = DATA / "refinement"
     else:
@@ -59,5 +64,7 @@ def main(refined=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--refined", action="store_true")
-    main(parser.parse_args().refined)
+    choice = parser.add_mutually_exclusive_group()
+    choice.add_argument("--refined", action="store_true")
+    choice.add_argument("--continued", action="store_true")
+    main(**vars(parser.parse_args()))
