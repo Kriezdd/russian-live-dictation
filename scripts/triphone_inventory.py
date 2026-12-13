@@ -14,16 +14,12 @@ from asr.acoustic import AcousticModel
 from asr.align import build_graph, viterbi
 from asr.audio import load_audio
 from asr.features import FeatureExtractor
-from asr.g2p import Lexicon, g2p_word, normalize_text
+from asr.g2p import Lexicon, g2p_word, normalize_text, within_word_contexts as contexts
 
 DATA = Path("data/ruls-pilot/20h")
 OUT = DATA / "triphones"
 MODEL = Path("models/ru-gmm-20h-64-continued")
 phones = lru_cache(None)(g2p_word)
-
-
-def contexts(seq):
-    return zip(["#", *seq], seq, [*seq[1:], "#"])
 
 
 def align(rows):

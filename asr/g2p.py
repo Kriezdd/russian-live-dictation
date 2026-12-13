@@ -208,3 +208,8 @@ class Lexicon:
                 if len(parts) >= 2:
                     lex.add(parts[0].lower(), parts[1:])
         return lex
+
+
+def within_word_contexts(phones):
+    """Yield left, center and right phones with # at word boundaries."""
+    return zip(["#", *phones], phones, [*phones[1:], "#"])

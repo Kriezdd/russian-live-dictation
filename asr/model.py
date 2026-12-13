@@ -45,6 +45,7 @@ class ASRModel:
         self.lm = lm
         self.feat_cfg: FeatureConfig = acoustic.feat_cfg
         self.decoder_cfg = decoder_cfg or DecoderConfig()
+        self.context = None
         self._tree: Optional[LexiconTree] = None
         self._scorer: Optional[AcousticScorer] = None
 
@@ -52,13 +53,14 @@ class ASRModel:
     def tree(self) -> LexiconTree:
         if self._tree is None:
             self._tree = LexiconTree(self.lexicon, self.acoustic.phone_to_id, self.acoustic.sil_id,
-                                     self.acoustic.trans_self)
+                                     self.acoustic.trans_self,
+                                     self.context.first_state if self.context else None)
         return self._tree
 
     @property
     def scorer(self) -> AcousticScorer:
         if self._scorer is None:
-            self._scorer = self.acoustic.scorer()
+            self._scorer = (self.context or self.acoustic).scorer()
         return self._scorer
 
     def set_scorer(self, scorer: AcousticScorer) -> None:
@@ -77,12 +79,16 @@ class ASRModel:
                   {"features": to_dict(self.feat_cfg), "decoder": to_dict(self.decoder_cfg)})
 
     @classmethod
-    def load(cls, path: str, lm_bin: Optional[str] = None) -> "ASRModel":
+    def load(cls, path: str, lm_bin: Optional[str] = None, context_offsets=None) -> "ASRModel":
         cfg = load_json(os.path.join(path, "config.json"))
         am = AcousticModel.load(os.path.join(path, "acoustic.npz"))
         lex = Lexicon.load(os.path.join(path, "lexicon.txt"))
         lm = PocketSphinxLM(lm_bin) if lm_bin else NGramLM.load(os.path.join(path, "lm.json.gz"))
-        return cls(am, lex, lm, from_dict(DecoderConfig, cfg.get("decoder", {})))
+        model = cls(am, lex, lm, from_dict(DecoderConfig, cfg.get("decoder", {})))
+        if context_offsets:
+            from .context_acoustic import ContextAcoustics
+            model.context = ContextAcoustics(os.path.join(path, "acoustic.npz"), context_offsets)
+        return model
 
     def recognizer(self, decoder_cfg: Optional[DecoderConfig] = None) -> "StreamingRecognizer":
         return StreamingRecognizer(self, decoder_cfg)

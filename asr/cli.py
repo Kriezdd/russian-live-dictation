@@ -177,10 +177,11 @@ def _decoder_cfg(model, a) -> DecoderConfig:
 def _engine(a):
     from .engines import create_engine
     over = {k: getattr(a, k, None) for k in ("beam", "lm_scale", "word_penalty", "sil_prob", "histories")}
-    return create_engine(a.engine, a.model, over, a.vosk_lang, a.lm_bin)
+    return create_engine(a.engine, a.model, over, a.vosk_lang, a.lm_bin, a.context_offsets)
 
 
 def _add_engine_args(p):
+    p.add_argument("--context-offsets", help="NPZ с адаптацией внутрисловных трифонов")
     p.add_argument("--lm-bin", help="внешняя языковая модель PocketSphinx для движка asr")
     p.add_argument("--engine", choices=["asr", "vosk"], default="asr", help="движок распознавания")
     p.add_argument("--vosk-lang", default="ru", help="для vosk без --model: язык модели для автоскачивания")

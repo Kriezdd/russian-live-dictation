@@ -19,7 +19,7 @@ from typing import Dict, List, Optional, Tuple
 import numpy as np
 
 from .config import DecoderConfig
-from .g2p import Lexicon
+from .g2p import Lexicon, within_word_contexts
 from .lm import BOS, EOS, NGramLM
 
 NEG = np.float32(-1e30)
@@ -40,9 +40,10 @@ class Hypothesis:
 class LexiconTree:
     """Префиксное дерево словаря в виде плоских массивов (строится один раз и делится между декодерами)."""
 
-    def __init__(self, lexicon: Lexicon, phone_to_id: Dict[str, int], sil_id: int, trans_self: np.ndarray):
+    def __init__(self, lexicon: Lexicon, phone_to_id: Dict[str, int], sil_id: int, trans_self: np.ndarray, first_state=None):
         trie: Dict[Tuple[int, int], int] = {}
         node_phone: List[int] = []
+        emissions = []
         node_parent: List[int] = []
         ends: Dict[int, List[str]] = {}
         skipped = 0
@@ -52,13 +53,16 @@ class LexiconTree:
                     skipped += 1
                     continue
                 parent = -1
-                for ph in pron:
-                    key = (parent, phone_to_id[ph])
+                for left, ph, right in within_word_contexts(pron):
+                    state = phone_to_id[ph] * 3 if first_state is None else first_state(
+                        left, ph, right)
+                    key = (parent, state)
                     node = trie.get(key)
                     if node is None:
                         node = len(node_phone)
                         trie[key] = node
                         node_phone.append(phone_to_id[ph])
+                        emissions.append(state)
                         node_parent.append(parent)
                     parent = node
                 ends.setdefault(parent, [])
@@ -71,8 +75,9 @@ class LexiconTree:
         phones = np.array(node_phone + [sil_id], np.int64)
         S = (N + 1) * 3
         self.n_states = S
-        self.state_pid = (phones[:, None] * 3 + np.arange(3)[None, :]).reshape(-1)
-        ts = np.clip(trans_self[self.state_pid], 1e-4, 1 - 1e-4)
+        transition_states = (phones[:, None] * 3 + np.arange(3)[None, :]).reshape(-1)
+        ts = np.clip(trans_self[transition_states], 1e-4, 1 - 1e-4)
+        self.state_pid = (np.array(emissions + [sil_id * 3])[:, None] + np.arange(3)).ravel()
         self.lp_self = np.log(ts).astype(np.float32)
         self.lp_fwd = np.log(1.0 - ts).astype(np.float32)
         self.first_idx = np.arange(N + 1) * 3
