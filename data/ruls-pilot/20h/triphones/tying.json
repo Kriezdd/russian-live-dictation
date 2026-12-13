@@ -1,0 +1,88 @@
+[
+  {
+    "min_frames": 500,
+    "side": "mono",
+    "exact": 605,
+    "pools": 0,
+    "occurrences": {
+      "exact": 494284,
+      "mono": 304821
+    },
+    "unseen_lexicon": {
+      "mono": 1365
+    }
+  },
+  {
+    "min_frames": 500,
+    "side": "left",
+    "exact": 605,
+    "pools": 297,
+    "occurrences": {
+      "exact": 494284,
+      "left": 259942,
+      "mono": 44879
+    },
+    "unseen_lexicon": {
+      "left": 613,
+      "mono": 752
+    }
+  },
+  {
+    "min_frames": 500,
+    "side": "right",
+    "exact": 605,
+    "pools": 323,
+    "occurrences": {
+      "exact": 494284,
+      "mono": 46831,
+      "right": 257990
+    },
+    "unseen_lexicon": {
+      "mono": 807,
+      "right": 558
+    }
+  },
+  {
+    "min_frames": 1000,
+    "side": "mono",
+    "exact": 297,
+    "pools": 0,
+    "occurrences": {
+      "exact": 374036,
+      "mono": 425069
+    },
+    "unseen_lexicon": {
+      "mono": 1365
+    }
+  },
+  {
+    "min_frames": 1000,
+    "side": "left",
+    "exact": 297,
+    "pools": 239,
+    "occurrences": {
+      "exact": 374036,
+      "left": 342932,
+      "mono": 82137
+    },
+    "unseen_lexicon": {
+      "left": 499,
+      "mono": 866
+    }
+  },
+  {
+    "min_frames": 1000,
+    "side": "right",
+    "exact": 297,
+    "pools": 232,
+    "occurrences": {
+      "exact": 374036,
+      "mono": 95292,
+      "right": 329777
+    },
+    "unseen_lexicon": {
+      "mono": 969,
+      "right": 396
+    }
+  }
+]
