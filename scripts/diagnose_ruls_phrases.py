@@ -10,12 +10,15 @@ from asr.model import ASRModel
 ROOT = Path("data/ruls-pilot")
 
 
-def forced(text, frames, model):
+def forced(text, frames, model, phones=None):
     words = text.split()
-    pronunciations = [model.lexicon.prons[w] for w in words]
-    assert all(len(p) == 1 for p in pronunciations)
+    if phones is None:
+        pronunciations = [model.lexicon.prons[w] for w in words]
+        assert all(len(p) == 1 for p in pronunciations)
+        phones = [p[0] for p in pronunciations]
     acoustic = model.acoustic
-    ids = [[acoustic.phone_to_id[ph] for ph in p[0]] for p in pronunciations]
+    p2i = acoustic.phone_to_id
+    ids = [[p2i[ph] for ph in seq] for seq in phones]
     cfg = model.decoder_cfg
     g = build_graph(ids, acoustic.sil_id, acoustic.trans_self, cfg.sil_prob)
     # Match StreamingDecoder's start probabilities and final word exit.
@@ -25,6 +28,8 @@ def forced(text, frames, model):
     emissions = frames[:,g.pid].astype(float)
     emissions[-1,-4] += np.log1p(-np.clip(acoustic.trans_self[g.pid[-4]],1e-4,1-1e-4))
     path, score = viterbi(g, emissions)
+    if path is None:
+        raise ValueError(f"No complete alignment for {text}")
     raw = frames[np.arange(len(path)),g.pid[path]].sum(dtype=float)
     hist = [BOS,BOS]
     lm = 0

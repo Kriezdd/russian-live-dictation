@@ -1,0 +1,44 @@
+{
+  "known": {
+    "clips": 63,
+    "words": 604,
+    "oov": 0,
+    "errors": 403,
+    "cer": 0.33126550868486354,
+    "wer": 0.6672185430463576,
+    "exact": 0,
+    "ref_wins": {
+      "raw": 13,
+      "acoustic": 14,
+      "lm": 9,
+      "penalty": 5,
+      "total": 1,
+      "primary_total": 1
+    },
+    "variants": {
+      "reference": 12,
+      "decoded": 11
+    }
+  },
+  "with_oov": {
+    "clips": 437,
+    "words": 6414,
+    "oov": 1225,
+    "errors": 5013,
+    "cer": 0.3958327803583278,
+    "wer": 0.7815715622076708,
+    "exact": 0,
+    "ref_wins": {
+      "raw": 83,
+      "acoustic": 78,
+      "lm": 48,
+      "penalty": 72,
+      "total": 26,
+      "primary_total": 26
+    },
+    "variants": {
+      "reference": 66,
+      "decoded": 90
+    }
+  }
+}
