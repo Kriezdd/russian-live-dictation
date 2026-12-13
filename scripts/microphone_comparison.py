@@ -48,16 +48,19 @@ def collect(root, speaker, device):
         if not np.any(samples):
             print("Записана тишина. Проверьте микрофон.")
             continue
+        path = root / (uuid4().hex + ".wav")
+        write_wav(str(path), samples, rate)
+        item = dict(speaker=speaker.strip(), wav=path.name, reference="")
+        save_json(path.with_suffix(".json"), item)
+        print("Запись сохранена:", path)
         if input("Прослушать? [д/Enter]: ").lower().startswith("д"):
             sd.play(samples, rate)
             sd.wait()
-        ref = input("Введите фактически сказанные слова (Enter — пропустить): ").strip()
-        if not normalize_text(ref):
-            continue
-        path = root / (uuid4().hex + ".wav")
-        write_wav(str(path), samples, rate)
-        save_json(path.with_suffix(".json"), dict(speaker=speaker.strip(), wav=path.name, reference=ref))
-        print("Сохранено:", path.name)
+        ref = input("Сказанные слова (Enter — расшифровать позже): ").strip()
+        if normalize_text(ref):
+            item["reference"] = ref
+            save_json(path.with_suffix(".json"), item)
+            print("Расшифровка сохранена.")
 
 
 def evaluate(root):
@@ -71,7 +74,10 @@ def evaluate(root):
         wav = (root / item["wav"]).resolve()
         ref = " ".join(normalize_text(item["reference"]))
         speaker = item["speaker"].strip()
-        if not ref or not speaker or wav in seen:
+        if not ref:
+            print("Ожидает расшифровки:", wav.name)
+            continue
+        if not speaker or wav in seen:
             raise ValueError(f"Проверьте эталон, диктора и уникальность WAV: {path}")
         seen.add(wav)
         audio = load_audio(str(wav), 16000)
@@ -80,7 +86,7 @@ def evaluate(root):
         inputs.append(audio)
         rows.append(dict(reader=speaker, wav=item["wav"], ref=ref, seconds=len(audio)/16000))
     if not rows:
-        raise SystemExit("Нет записей с расшифровками. Сначала выполните record.")
+        raise SystemExit("Нет записей с готовыми расшифровками.")
     for mode in ("mono", "tri"):
         offsets = OUT / "responsibility-offsets.npz" if mode == "tri" else None
         engine = create_engine("asr", MODEL, lm_bin=LM, context_offsets=offsets)
