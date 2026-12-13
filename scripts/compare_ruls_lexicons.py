@@ -1,4 +1,5 @@
 """Run from the repository root: python -m scripts.compare_ruls_lexicons."""
+import argparse
 import heapq
 import json
 import os
@@ -33,38 +34,43 @@ def ranked_words():
                 yield float(score), word
 
 
-def prepare():
-    lex = Lexicon.load(BASE / "lexicon.txt")
-    models = [BASE]
-    candidates = iter(heapq.nlargest(12000, ranked_words()))
-    for size in (8000, 12000):
+def prepare(base=BASE, sizes=(8000, 12000)):
+    lex = Lexicon.load(base / "lexicon.txt")
+    models = [base]
+    candidates = iter(heapq.nlargest(max(sizes), ranked_words()))
+    for size in sizes:
         while len(lex) < size:
             _, word = next(candidates)
             if word not in lex:
                 phones = g2p_word(word)
                 if phones:
                     lex.add(word, phones)
-        folder = Path(f"models/ru-gmm-{size}")
+        folder = base.with_name(f"{base.name}-{size}")
         folder.mkdir(exist_ok=True)
         for name in ("acoustic.npz", "config.json"):
-            shutil.copyfile(BASE / name, folder / name)
+            shutil.copyfile(base / name, folder / name)
         lex.save(folder / "lexicon.txt")
         models.append(folder)
     return models
 
 
 def main():
-    models = prepare()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--expanded", action="store_true")
+    args = parser.parse_args()
+    models = prepare(Path("models/ru-gmm-20h-16"), (25000, 50000)) if args.expanded else prepare()
+    out = DATA / "expanded-lexicons" if args.expanded else OUT
+    overrides = {"histories": 3} if args.expanded else {}
     entries = read_manifest(str(DATA / "validation.tsv"))
-    OUT.mkdir(exist_ok=True)
+    out.mkdir(exist_ok=True)
     results = []
     for model in models:
-        engine = create_engine("asr", str(model), lm_bin=str(LM))
+        engine = create_engine("asr", str(model), overrides, lm_bin=str(LM))
         lex = engine.model.lexicon
         refs, hyps = [], []
         oov = tokens = 0
         audio = seconds = 0.0
-        with (OUT / f"{len(lex)}.tsv").open("w", encoding="utf8") as output:
+        with (out / f"{len(lex)}.tsv").open("w", encoding="utf8", buffering=1) as output:
             for path, text in entries:
                 words = normalize_text(text)
                 tokens += len(words)
@@ -81,7 +87,7 @@ def main():
                    oov_tokens=oov, tokens=tokens, oov=oov/tokens)
         results.append(row)
         print(row, flush=True)
-        (OUT / "results.json").write_text(json.dumps(results, indent=2), encoding="utf8")
+        (out / "results.json").write_text(json.dumps(results, indent=2), encoding="utf8")
 
 
 if __name__ == "__main__":

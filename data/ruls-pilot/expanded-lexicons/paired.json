@@ -1,0 +1,32 @@
+[
+  {
+    "size": 25000,
+    "newly_covered": 586,
+    "present_in_hypothesis": 150,
+    "substitutions": 4660,
+    "deletions": 1252,
+    "insertions": 80,
+    "equal": 266,
+    "with_new_words_clips": 303,
+    "with_new_words_error_delta": -78,
+    "better": 126,
+    "worse": 108,
+    "without_new_words_clips": 197,
+    "without_new_words_error_delta": 41
+  },
+  {
+    "size": 50000,
+    "newly_covered": 1110,
+    "present_in_hypothesis": 267,
+    "substitutions": 4510,
+    "deletions": 1397,
+    "insertions": 38,
+    "equal": 191,
+    "with_new_words_clips": 426,
+    "with_new_words_error_delta": -107,
+    "better": 181,
+    "worse": 128,
+    "without_new_words_clips": 74,
+    "without_new_words_error_delta": 23
+  }
+]
