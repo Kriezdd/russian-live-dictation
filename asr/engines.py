@@ -84,8 +84,11 @@ class VoskEngine:
 
 
 def create_engine(name: str, model_path: Optional[str] = None, decoder_overrides: Optional[dict] = None,
-                  vosk_lang: str = "ru", lm_bin: Optional[str] = None, context_offsets=None):
+                  vosk_lang: str = "ru", lm_bin: Optional[str] = None, context_offsets=None,
+                  lm_orders=None):
     """Фабрика движков. decoder_overrides — только для asr (beam, lm_scale, ...)."""
+    if lm_orders and (name != "asr" or not lm_bin):
+        raise ValueError("--lm-orders требует --engine asr и --lm-bin")
     if name == "vosk":
         if context_offsets:
             raise ValueError("--context-offsets requires asr")
@@ -98,6 +101,9 @@ def create_engine(name: str, model_path: Optional[str] = None, decoder_overrides
         from .config import DecoderConfig, from_dict, to_dict
         from .model import ASRModel
         model = ASRModel.load(model_path, lm_bin=lm_bin, context_offsets=context_offsets)
+        if lm_orders:
+            from .lm import OrderMix
+            model.lm = OrderMix.load(model.lm, lm_bin, lm_orders)
         cfg = from_dict(DecoderConfig, to_dict(model.decoder_cfg))
         for k, v in (decoder_overrides or {}).items():
             if v is not None:

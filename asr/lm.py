@@ -35,6 +35,36 @@ class PocketSphinxLM:
         return max(self.logmath.log_to_ln(score), math.log(1e-12))
 
 
+def order_probabilities(lm, word, history):
+    return [math.exp(lm.logprob(word, h)) for h in ((), history[-1:], history[-2:])]
+
+
+class OrderMix:
+    """Linear interpolation of unigram, bigram and trigram probabilities."""
+    def __init__(self, lm, weights):
+        self.lm = lm
+        self.weights = tuple(map(float, weights))
+        if (len(self.weights) != 3 or min(self.weights) < 0
+                or not math.isclose(sum(self.weights), 1.)):
+            raise ValueError("Expected normalized order weights")
+
+    @classmethod
+    def load(cls, lm, lm_path, config_path):
+        import hashlib
+        with open(config_path, encoding="utf8") as f:
+            config = json.load(f)
+        digest = hashlib.sha256()
+        with open(lm_path, "rb") as f:
+            for block in iter(lambda: f.read(1048576), b""):
+                digest.update(block)
+        if config["hashes"][1] != digest.hexdigest():
+            raise ValueError("Параметры --lm-orders получены для другой языковой модели")
+        return cls(lm, config["weights"])
+
+    def logprob(self, word, history=()):
+        return math.log(sum(a*b for a, b in zip(self.weights, order_probabilities(self.lm, word, history))))
+
+
 class NGramLM:
     def __init__(self, order: int = 3, discount: float = 0.75):
         if order < 1:

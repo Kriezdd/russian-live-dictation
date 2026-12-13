@@ -29,7 +29,7 @@ def read(path):
     return json.loads(path.read_text(encoding="utf8"))
 
 
-def select(n):
+def select(n, groups="ABCD"):
     rng = random.Random(20261213)
     train = read(ROOT / "20h/train.json")
     hashes = {r["sha256"] for r in train}
@@ -64,12 +64,14 @@ def select(n):
             length = 5 + i % 9
             for tag, pool, folder in (("A", train, "20h"), ("B", unseen, "93h"), ("C", dev, "")):
                 r = take(pool, None if tag == "C" else speaker, length)
+                if tag not in groups:
+                    continue
                 path = ROOT / folder / r["path"]
                 with wave.open(str(path)) as w:
                     assert (w.getframerate(), w.getnchannels(), w.getsampwidth()) == (16000, 1, 2)
                     assert hashlib.sha256(w.readframes(w.getnframes())).hexdigest() == r["sha256"]
                 yield tag, r["speaker"], path, r["text"]
-    if (MIC / "results.json").exists():
+    if "D" in groups and (MIC / "results.json").exists():
         for row in read(MIC / "results.json")["recordings"]:
             for phrase in row["phrases"]:
                 yield "D", "mic", MIC / phrase["wav"], phrase["ref"]

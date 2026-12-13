@@ -21,7 +21,7 @@ from .config import DecoderConfig, FeatureConfig, from_dict, load_json, save_jso
 from .decoder import Hypothesis, LexiconTree, StreamingDecoder
 from .features import FeatureExtractor
 from .g2p import Lexicon
-from .lm import NGramLM, PocketSphinxLM
+from .lm import NGramLM, OrderMix, PocketSphinxLM
 
 
 @dataclass
@@ -69,7 +69,7 @@ class ASRModel:
 
     # ------------------------------------------------------------------ диск
     def save(self, path: str) -> None:
-        if isinstance(self.lm, PocketSphinxLM):
+        if isinstance(self.lm, (PocketSphinxLM, OrderMix)):
             raise ValueError("Внешняя языковая модель подключается для распознавания через --lm-bin")
         os.makedirs(path, exist_ok=True)
         self.acoustic.save(os.path.join(path, "acoustic.npz"))
