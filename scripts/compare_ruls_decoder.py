@@ -1,5 +1,7 @@
 """Compare word scoring settings with a fixed external LM on the complete validation set."""
+import argparse
 import json
+from functools import partial
 import os
 from concurrent.futures import ProcessPoolExecutor
 from itertools import product
@@ -19,14 +21,19 @@ MODEL = "models/ru-gmm-multireader"
 LM = "models/voxforge-ru/voxforge_ru.lm.bin"
 
 
-def evaluate(pair):
+def evaluate(pair, expanded=False):
     weight, penalty = pair
     entries = read_manifest(str(DATA / "validation.tsv"))
-    engine = create_engine("asr", MODEL, dict(lm_scale=weight, word_penalty=penalty), lm_bin=LM)
+    model = "models/ru-gmm-20h-16-50000" if expanded else MODEL
+    options = dict(lm_scale=weight, word_penalty=penalty)
+    if expanded:
+        options["histories"] = 3
+    engine = create_engine("asr", model, options, lm_bin=LM)
     refs, hyps = [], []
     s = d = i = n = 0
     name = f"w{weight}_p{penalty}.tsv"
-    with (OUT / name).open("w", encoding="utf8") as f:
+    folder = DATA / "expanded-lexicons/penalties" if expanded else OUT
+    with (folder / name).open("w", encoding="utf8", buffering=1) as f:
         for path, text in entries:
             ref = " ".join(normalize_text(text))
             result = recognize_with_engine(engine, load_audio(path, 16000))
@@ -47,7 +54,12 @@ def evaluate(pair):
 
 
 if __name__ == "__main__":
-    OUT.mkdir(parents=True, exist_ok=True)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--expanded", action="store_true")
+    expanded = parser.parse_args().expanded
+    folder = DATA / "expanded-lexicons/penalties" if expanded else OUT
+    folder.mkdir(parents=True, exist_ok=True)
+    grid = product((6,), (-10, 0, 10)) if expanded else product((6,10,14),(-20,0,15))
     with ProcessPoolExecutor(3) as pool:
-        rows = list(pool.map(evaluate, product((6,10,14),(-20,0,15))))
-    (OUT / "results.json").write_text(json.dumps(rows,indent=2), encoding="utf8")
+        rows = list(pool.map(partial(evaluate, expanded=expanded), grid))
+    (folder / "results.json").write_text(json.dumps(rows,indent=2), encoding="utf8")

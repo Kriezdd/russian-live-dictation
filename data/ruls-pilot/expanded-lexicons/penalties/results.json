@@ -1,0 +1,35 @@
+[
+  {
+    "weight": 6,
+    "penalty": -10,
+    "cer": 0.4661238661091958,
+    "wer": 0.841407808492448,
+    "substitutions": 4831,
+    "deletions": 936,
+    "insertions": 138,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 6,
+    "penalty": 0,
+    "cer": 0.46998704124795226,
+    "wer": 0.8818751781134226,
+    "substitutions": 5183,
+    "deletions": 457,
+    "insertions": 549,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 6,
+    "penalty": 10,
+    "cer": 0.5109660382894448,
+    "wer": 1.0443146195497293,
+    "substitutions": 5398,
+    "deletions": 129,
+    "insertions": 1802,
+    "clips": 500,
+    "words": 7018
+  }
+]
