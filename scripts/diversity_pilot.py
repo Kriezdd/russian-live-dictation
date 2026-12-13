@@ -80,7 +80,7 @@ def main():
     rows, used = choose(args.manifest, target, 20 if args.full else 5,
                         3615 if args.full else 65,
                         read(ROOT/"validation.json")+read(ROOT/"test.json"))
-    print(len(rows), sum(used.values()), used, flush=True)
+    print(len(rows), sum(used.values()), len(used), min(used.values()), max(used.values()), flush=True)
     payload = json.dumps(rows, ensure_ascii=False, sort_keys=True).encode()
     out = Path("data/local-audit") / ("balanced-"+hashlib.sha256(payload).hexdigest()[:16])
     out.mkdir(exist_ok=True, parents=True)
@@ -102,12 +102,28 @@ def main():
             if checkpoint.exists():
                 model = AcousticModel.load(checkpoint)
                 continue
+            done = 0
+            for i in range(count-1, 0, -1):
+                saved = out/f"iter-{mix}-{i}.npz"
+                if saved.exists():
+                    model = AcousticModel.load(saved)
+                    done = i
+                    record(f"resume {mix} after {done}")
+                    break
+
+            def save_iteration(current, iteration):
+                index = done+iteration
+                dest = out/f"iter-{mix}-{index}.npz" if index < count else checkpoint
+                part = out/"partial.npz"
+                current.save(part)
+                part.replace(dest)
+
             tmp = out/"training.npz"
             start = time.perf_counter()
             model = train_acoustic(items, all_phones(), cfg, TrainConfig(mixtures=[mix],
-                                   iters=[count], n_jobs=6 if args.full else 1),
+                                   iters=[count-done], n_jobs=6 if args.full else 1),
                                    str(out/"cache"), str(tmp), reuse_feats=True,
-                                   initial=model, log=record)
+                                   initial=model, log=record, on_iteration=save_iteration)
             tmp.replace(checkpoint)
             record(f"stage {mix}: {time.perf_counter()-start:.2f} s")
     shutil.copyfile(checkpoint, out/"acoustic.npz")

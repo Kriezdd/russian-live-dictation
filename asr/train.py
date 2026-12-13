@@ -146,7 +146,8 @@ def estimate_cmn_prior(audio_paths: List[str], feat_cfg: FeatureConfig, n: int, 
 def train_acoustic(items: List[Tuple[str, List[List[str]]]], phones: List[str], feat_cfg: FeatureConfig,
                    cfg: TrainConfig, work_dir: str, out_path: str,
                    log: Callable[[str], None] = print, reuse_feats: bool = False,
-                   initial: Optional[AcousticModel] = None) -> AcousticModel:
+                   initial: Optional[AcousticModel] = None,
+                   on_iteration: Optional[Callable[[AcousticModel, int], None]] = None) -> AcousticModel:
     """items: [(путь_к_аудио, [[фонемы слова1], [фонемы слова2], ...]), ...]"""
     os.makedirs(work_dir, exist_ok=True)
     feat_dir = os.path.join(work_dir, "feats")
@@ -262,6 +263,8 @@ def train_acoustic(items: List[Tuple[str, List[List[str]]]], phones: List[str], 
             log(f"[обучение] гауссиан/состояние={model.n_mix:<3d} итерация {it + 1}/{n_iter}  "
                 f"ср. логправдоподобие/кадр = {avg:8.3f}  реплик={st.utts} (сбоев выравнивания: {st.failed})  "
                 f"{time.time() - t1:.0f} с")
+            if on_iteration is not None:
+                on_iteration(model, it + 1)
         model.save(out_path)
         if stage < len(cfg.mixtures) - 1:
             model.save(os.path.join(work_dir, f"acoustic-{model.n_mix}.npz"))
