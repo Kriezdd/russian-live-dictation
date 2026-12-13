@@ -8,7 +8,7 @@ from asr.g2p import Lexicon
 from scripts.order_mix import MODEL, OUT, read, fingerprint_inputs
 
 
-def metrics(rows, vocab):
+def metrics(rows, vocab, systems=("base", "orders", "half")):
     words = np.array([len(r["ref"].split()) for r in rows])
     chars = sum(len(r["ref"]) for r in rows)
     audio = sum(r["seconds"] for r in rows)
@@ -20,7 +20,7 @@ def metrics(rows, vocab):
     indices = np.hstack([rng.choice(np.flatnonzero(readers == who),
                                     (10000, int((readers == who).sum())))
                          for who in np.unique(readers)])
-    for key in ("base", "orders", "half"):
+    for key in systems:
         sdi = np.array([edit_ops(r["ref"].split(), r[key].split()) for r in rows])
         errors = sdi.sum(1)
         ce = sum(sum(edit_ops(r["ref"], r[key])) for r in rows)
