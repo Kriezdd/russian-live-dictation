@@ -1,0 +1,33 @@
+{
+  "clips": 500,
+  "ref_words": 7018,
+  "rules": {
+    "mono": {
+      "errors": 5416,
+      "wer": 0.7717298375605586,
+      "tri_choices": 0
+    },
+    "tri": {
+      "errors": 5708,
+      "wer": 0.8133371330863494,
+      "tri_choices": 500
+    },
+    "oracle": {
+      "errors": 5214,
+      "wer": 0.7429467084639498,
+      "tri_choices": 117
+    },
+    "tri_acoustic": {
+      "errors": 5694,
+      "wer": 0.8113422627529211,
+      "tri_choices": 483
+    },
+    "equal_total": {
+      "errors": 5516,
+      "wer": 0.7859789113707609,
+      "tri_choices": 291
+    }
+  },
+  "acoustic_auc": 0.4836641852770885,
+  "acoustic_per_frame_auc": 0.4628136200716846
+}
