@@ -8,16 +8,15 @@ from asr.decoder import BOS, EOS, StreamingDecoder
 from asr.model import ASRModel
 
 ROOT = Path("data/ruls-pilot")
-MODEL = ASRModel.load("models/ru-gmm-multireader", lm_bin="models/voxforge-ru/voxforge_ru.lm.bin")
 
 
-def forced(text, frames):
+def forced(text, frames, model):
     words = text.split()
-    pronunciations = [MODEL.lexicon.prons[w] for w in words]
+    pronunciations = [model.lexicon.prons[w] for w in words]
     assert all(len(p) == 1 for p in pronunciations)
-    acoustic = MODEL.acoustic
+    acoustic = model.acoustic
     ids = [[acoustic.phone_to_id[ph] for ph in p[0]] for p in pronunciations]
-    cfg = MODEL.decoder_cfg
+    cfg = model.decoder_cfg
     g = build_graph(ids, acoustic.sil_id, acoustic.trans_self, cfg.sil_prob)
     # Match StreamingDecoder's start probabilities and final word exit.
     # Its final silence can end in any of the three states without an exit cost.
@@ -30,12 +29,13 @@ def forced(text, frames):
     hist = [BOS,BOS]
     lm = 0
     for w in words+[EOS]:
-        lm += MODEL.lm.logprob(w,hist)
+        lm += model.lm.logprob(w,hist)
         hist = [hist[-1],w]
-    return [round(x,2) for x in (raw,score,cfg.lm_scale*lm,score+cfg.lm_scale*lm+cfg.word_penalty*len(words))]
+    return [round(float(x),2) for x in (raw,score,cfg.lm_scale*lm,score+cfg.lm_scale*lm+cfg.word_penalty*len(words))]
 
 
 def main():
+    MODEL = ASRModel.load("models/ru-gmm-multireader", lm_bin="models/voxforge-ru/voxforge_ru.lm.bin")
     for line in (ROOT/'speaker-comparison/validation.tsv').read_text(encoding='utf8').splitlines():
         file,ref,hyp = line.split('\t')
         if not file.endswith(('-142.wav','-1228.wav')):
@@ -47,14 +47,14 @@ def main():
         frames = np.concatenate([MODEL.scorer.log_likelihoods(x) for x in blocks if len(x)])
         print(file,len(frames),flush=True)
         for text in [ref,hyp]:
-            print(text,forced(text, frames),flush=True)
+            print(text,forced(text, frames, MODEL),flush=True)
         for beam,ends in [(250,40),(float('inf'),40),(250,12000),(float('inf'),12000)]:
             decoder = StreamingDecoder(MODEL.tree,MODEL.lm,replace(MODEL.decoder_cfg,beam=beam,max_word_ends=ends))
             decoder.advance(frames)
             text = decoder.finalize().text
             if (beam,ends)==(250,40):
                 assert text == hyp
-            print(beam,ends,text,forced(text,frames),flush=True)
+            print(beam,ends,text,forced(text,frames, MODEL),flush=True)
 
 
 if __name__=='__main__':
