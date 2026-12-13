@@ -17,6 +17,9 @@ def main():
     assert all(r["file"] == s["file"] for r, s in zip(rows, old, strict=True))
     print("changes", sum(r["hyp"] != s["hyp"] for r, s in zip(rows, old)))
     lm = PocketSphinxLM(LM)
+    def raw(word, history):
+        context = [BOS] if history == [BOS, BOS] else history
+        return lm.logmath.log_to_ln(lm.model.prob([word, *reversed(context)]))
     vocab = set()
     with Path(LM).with_suffix(".complete.arpa").open(encoding="utf8") as f:
         for row in f:
@@ -48,12 +51,15 @@ def main():
             stats["oov"] += sum(w not in vocab for w in tokens)
             if set(tokens) <= vocab:
                 stats["n"] += len(tokens)+1
-                stats["log"] += r["scores"][0][1]
+                history = [BOS, BOS]
+                for w in tokens+[EOS]:
+                    stats["log"] += raw(w, history)
+                    history = [history[-1], w]
             if set(tokens) <= common:
                 stats["common"] += len(tokens)+1
                 h = [BOS, BOS]
                 for w in tokens+[EOS]:
-                    a, b = lm.logprob(w,h), train.logprob(w,h)
+                    a, b = raw(w,h), train.logprob(w,h)
                     stats["vox"] += a
                     stats["ruls"] += b
                     stats["mix"] += np.logaddexp(a,b)-math.log(2)
