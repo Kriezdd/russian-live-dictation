@@ -49,9 +49,12 @@ def summarize(rows, baseline):
                 substitutions=s, deletions=d, insertions=i, better=better, worse=worse)
 
 
-def evaluate(mix, variants):
-    name = str(mix) + ("-variants" if variants else "-base")
-    model = ASRModel.load(BASE if mix == 16 else OUT, lm_bin="models/voxforge-ru/voxforge_ru.lm.bin")
+def evaluate(mix, variants, continued=False):
+    name = str(mix) + ("-continued" if continued else "-variants" if variants else "-base")
+    folder = BASE if mix == 16 else OUT
+    if continued:
+        folder = PACKAGE.with_name(f"ru-gmm-20h-{mix}-continued")
+    model = ASRModel.load(folder, lm_bin="models/voxforge-ru/voxforge_ru.lm.bin")
     if model.acoustic.n_mix != mix:
         raise ValueError("Wrong checkpoint")
     if variants:
@@ -63,7 +66,7 @@ def evaluate(mix, variants):
     model.decoder_cfg.word_penalty = -10
     model.decoder_cfg.lm_scale = 6
     engine = model.recognizer()
-    baseline = read(REFERENCE)
+    baseline = read(RESULTS / "32-variants.tsv" if continued else REFERENCE)
     RESULTS.mkdir(exist_ok=True)
     path = RESULTS / f"{name}.tsv"
     elapsed = seconds = 0
