@@ -1,0 +1,98 @@
+{
+  "more": {
+    "clips": 248,
+    "error_change": 494,
+    "mean_lm": -53.47353349800912,
+    "mean_penalty": -9.07258064516129,
+    "mean_acoustic_shift": 234.25694611252115,
+    "median_acoustic_shift": 201.4176799409979,
+    "mono": {
+      "mean_acoustic": -47.717734683777024,
+      "mean_total": -110.26384882694744,
+      "tri_wins": [
+        68,
+        5,
+        3
+      ],
+      "lm_flips": 69,
+      "penalty_flips": 4,
+      "combined_flips": 71
+    },
+    "tri": {
+      "mean_acoustic": 186.53921142874412,
+      "mean_total": 123.9930972855737,
+      "tri_wins": [
+        239,
+        243,
+        245
+      ],
+      "lm_flips": 10,
+      "penalty_flips": 2,
+      "combined_flips": 10
+    }
+  },
+  "fewer": {
+    "clips": 117,
+    "error_change": -202,
+    "mean_lm": -35.819721864263954,
+    "mean_penalty": -6.837606837606837,
+    "mean_acoustic_shift": 225.00509131871996,
+    "median_acoustic_shift": 198.3248613099713,
+    "mono": {
+      "mean_acoustic": -48.338936266707016,
+      "mean_total": -90.99626496857782,
+      "tri_wins": [
+        30,
+        6,
+        6
+      ],
+      "lm_flips": 30,
+      "penalty_flips": 2,
+      "combined_flips": 32
+    },
+    "tri": {
+      "mean_acoustic": 176.66615505201293,
+      "mean_total": 134.00882635014216,
+      "tri_wins": [
+        116,
+        117,
+        117
+      ],
+      "lm_flips": 1,
+      "penalty_flips": 0,
+      "combined_flips": 1
+    }
+  },
+  "equal": {
+    "clips": 131,
+    "error_change": 0,
+    "mean_lm": -40.420693502819425,
+    "mean_penalty": -4.961832061068702,
+    "mean_acoustic_shift": 204.3556299397302,
+    "median_acoustic_shift": 152.2356341684208,
+    "mono": {
+      "mean_acoustic": -45.63969653541867,
+      "mean_total": -91.02222209930682,
+      "tri_wins": [
+        27,
+        5,
+        3
+      ],
+      "lm_flips": 26,
+      "penalty_flips": 2,
+      "combined_flips": 28
+    },
+    "tri": {
+      "mean_acoustic": 158.71593340431153,
+      "mean_total": 113.33340784042338,
+      "tri_wins": [
+        128,
+        129,
+        129
+      ],
+      "lm_flips": 3,
+      "penalty_flips": 0,
+      "combined_flips": 3
+    }
+  }
+}
