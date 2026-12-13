@@ -1,0 +1,13 @@
+{
+  "clips": 500,
+  "cer": 0.39074304995232156,
+  "wer": 0.7717298375605586,
+  "substitutions": 4337,
+  "deletions": 908,
+  "insertions": 171,
+  "better": 0,
+  "worse": 0,
+  "rtf": 0.39262369191072327,
+  "audio_sec": 3611.679999999998,
+  "identical": 500
+}
