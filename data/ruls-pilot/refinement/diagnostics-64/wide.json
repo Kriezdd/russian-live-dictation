@@ -1,0 +1,10 @@
+{
+  "clips": 63,
+  "cer": 0.3390198511166253,
+  "wer": 0.6821192052980133,
+  "substitutions": 308,
+  "deletions": 82,
+  "insertions": 22,
+  "better": 4,
+  "worse": 12
+}

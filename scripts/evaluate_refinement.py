@@ -30,8 +30,8 @@ def package():
     assert Lexicon.load(PACKAGE / "lexicon.txt").prons == lex.prons
 
 
-def summarize(rows, baseline):
-    if len(baseline) != 500 or [r[:2] for r in rows] != [r[:2] for r in baseline]:
+def summarize(rows, baseline, expected=500):
+    if len(baseline) != expected or [r[:2] for r in rows] != [r[:2] for r in baseline]:
         raise ValueError("Validation mismatch")
     refs, hyps = [], []
     s = d = i = better = worse = 0
