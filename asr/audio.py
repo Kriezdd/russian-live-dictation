@@ -40,7 +40,7 @@ class StreamResampler:
     """Потоковый ресемплер (для микрофонов, не поддерживающих 16 кГц напрямую).
 
     Каждый блок обрабатывается вместе с «контекстом» предыдущих отсчётов, чтобы на стыках
-    блоков не возникало артефактов фильтра. Задержка ~10 мс.
+    блоков не возникало артефактов фильтра. Задержка зависит от отношения частот.
     """
 
     def __init__(self, sr_in: int, sr_out: int):
@@ -48,33 +48,37 @@ class StreamResampler:
         g = math.gcd(sr_in, sr_out)
         self.up, self.down = sr_out // g, sr_in // g
         self._passthrough = sr_in == sr_out
-        self._ctx_in = self.down * 3      # контекст слева (вход), кратен down
-        self._hold_in = self.down         # «хвост», который выдаётся со следующим блоком
+        # Cover both wings of the polyphase FIR. Drop only full periods
+        # to preserve the sampling phase across arbitrary block boundaries.
+        periods = math.ceil(12 * max(self.up, self.down) / (self.up * self.down))
+        self._margin = max(1, periods) * self.down
         self._buf = np.zeros(0, np.float32)
-        self._primed = False
+        self._left = 0
 
     def process(self, x: np.ndarray) -> np.ndarray:
         x = x.astype(np.float32, copy=False)
         if self._passthrough:
             return x
-        if not self._primed:
-            # слева ставим нулевой контекст, чтобы выход был выровнен с началом потока
-            self._buf = np.zeros(self._ctx_in + self._hold_in, np.float32)
-            self._primed = True
-        buf = np.concatenate([self._buf, x])
-        n_use = (len(buf) // self.down) * self.down
-        if n_use <= self._ctx_in + self._hold_in:
-            self._buf = buf
+        self._buf = np.concatenate([self._buf, x])
+        stop = len(self._buf) // self.down * self.down - self._margin
+        if stop <= self._left:
             return np.zeros(0, np.float32)
-        work = buf[:n_use]
-        y = resample(work, self.sr_in, self.sr_out)
-        ctx_out = self._ctx_in * self.up // self.down
-        hold_out = self._hold_in * self.up // self.down
-        out = y[ctx_out:len(y) - hold_out]
-        # оставляем: контекст + хвост + нерастраченный остаток
-        keep = self._ctx_in + self._hold_in
-        self._buf = np.concatenate([work[-keep:], buf[n_use:]])
-        return out.astype(np.float32)
+        y = resample(self._buf, self.sr_in, self.sr_out)
+        out = y[self._left // self.down * self.up:stop // self.down * self.up]
+        drop = max(0, stop - self._margin)
+        self._buf = self._buf[drop:].copy()
+        self._left = stop - drop
+        return out
+
+    def flush(self) -> np.ndarray:
+        """Emit the right edge once and reset for a new stream."""
+        if not len(self._buf):
+            return np.zeros(0, np.float32)
+        out = resample(self._buf, self.sr_in, self.sr_out)
+        start = self._left // self.down * self.up
+        self._buf = np.zeros(0, np.float32)
+        self._left = 0
+        return out[start:]
 
 
 def read_wav(path: str) -> Tuple[np.ndarray, int]:

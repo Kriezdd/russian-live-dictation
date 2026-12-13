@@ -88,6 +88,8 @@ def build_graph(words: List[List[int]], sil_id: int, trans_self: np.ndarray, sil
 def viterbi(g: UttGraph, emit: np.ndarray) -> Tuple[Optional[np.ndarray], float]:
     """emit: (T, N) log p(x_t | узел). Возвращает (путь по узлам (T,), лучший лог-score) либо (None, -inf)."""
     T, N = emit.shape
+    if T < g.n_min_frames or not T:
+        return None, float("-inf")
     A = len(g.src)
     arc_idx = np.arange(A)
     delta = g.init_lp + emit[0]

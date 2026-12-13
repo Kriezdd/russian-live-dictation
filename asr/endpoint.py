@@ -163,10 +163,13 @@ class Segmenter:
 
     def flush(self) -> List[Tuple[str, Optional[np.ndarray]]]:
         """Конец потока: если речь ещё идёт — закрыть высказывание."""
+        rest, self._rest = self._rest, np.zeros(0, np.float32)
         if self._in_speech:
             self._in_speech = False
             self.trimmed_samples = 0
             events = [("audio", chunk) for chunk in self._pending]
             self._pending.clear()
+            if rest.size:
+                events.append(("audio", rest))
             return events + [("end", None)]
         return []

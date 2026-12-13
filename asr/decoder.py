@@ -106,6 +106,7 @@ class StreamingDecoder:
         self.d = np.full(S, NEG, np.float32)
         self.bp = np.full(S, -1, np.int32)
         self.t = 0
+        self._offset = 0.0
         self.rec_word: List[str] = []
         self.rec_prev: List[int] = []
         self.rec_frame: List[int] = []
@@ -200,12 +201,12 @@ class StreamingDecoder:
                 we_score, we_bp = float(NEG), -1
             else:
                 tot, w, b = best
-                we_score, we_bp = tot, self._new_record(w, b, self.t - 1)
+                we_score, we_bp = tot, self._new_record(w, b, self.t)
                 if cfg.histories > 1:
                     histories = [(we_bp, 0.0)]
                     for score, word, prev in self._runners:
                         if score >= tot - cfg.beam:
-                            histories.append((self._new_record(word, prev, self.t - 1), score - tot))
+                            histories.append((self._new_record(word, prev, self.t), score - tot))
                     self.alternatives[we_bp] = histories
 
         root_entry, root_bp = float(NEG), -1
@@ -237,6 +238,7 @@ class StreamingDecoder:
 
         new += row[tr.state_pid]
         best_s = new.max()
+        self._offset += float(best_s)
         new -= best_s
         new[new < -cfg.beam] = NEG
         self.d, self.bp = new, nbp
@@ -253,7 +255,7 @@ class StreamingDecoder:
             return Hypothesis()
         j = int(np.argmax(self.d))
         words, frames = self._chain(int(self.bp[j]))
-        return Hypothesis(words, frames, float(self.d[j]))
+        return Hypothesis(words, frames, self._offset + float(self.d[j]))
 
     def finalize(self) -> Hypothesis:
         """Завершить высказывание: лучшая гипотеза, закончившаяся словом или паузой (+ вероятность </s>)."""
@@ -269,9 +271,12 @@ class StreamingDecoder:
             words, frames = self._chain(b)
             cands.append((tot, words + [w], frames + [self.t]))
         s0 = tr.sil_node * 3
-        k = int(np.argmax(self.d[s0:s0 + 3]))
-        v = float(self.d[s0 + k])
-        if v > _HALF_NEG:
+        # EOS depends on history. Compare all reachable silence states
+        # after applying EOS, even if the leading acoustic path differs.
+        for k in range(3):
+            v = float(self.d[s0 + k])
+            if v <= _HALF_NEG:
+                continue
             b = int(self.bp[s0 + k])
             for prev, delta in self.alternatives.get(b, ((b, 0.0),)):
                 w2, w1 = self._hist(prev)
@@ -280,4 +285,4 @@ class StreamingDecoder:
         if not cands:                      # запасной вариант: лучшая текущая гипотеза
             return self.partial()
         tot, words, frames = max(cands, key=lambda c: c[0])
-        return Hypothesis(words, frames, tot)
+        return Hypothesis(words, frames, self._offset + tot)

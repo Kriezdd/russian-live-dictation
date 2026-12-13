@@ -94,6 +94,9 @@ class MicrophoneSource:
                 out = self._resampler.process(block)
                 if len(out):
                     yield out
+            tail = self._resampler.flush()
+            if len(tail):
+                yield tail
         finally:
             self.close()
 
