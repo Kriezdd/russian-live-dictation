@@ -1,0 +1,104 @@
+{
+  "all": {
+    "mono_acoustic": {
+      "ref_first": 75,
+      "ref_second": 116,
+      "ref_third": 309,
+      "mono_hyp_wins": 371,
+      "tri_hyp_wins": 125,
+      "hypotheses_tied": 4
+    },
+    "mono_total": {
+      "ref_first": 27,
+      "ref_second": 64,
+      "ref_third": 409,
+      "mono_hyp_wins": 484,
+      "tri_hyp_wins": 12,
+      "hypotheses_tied": 4
+    },
+    "triphone_acoustic": {
+      "ref_first": 32,
+      "ref_second": 174,
+      "ref_third": 294,
+      "mono_hyp_wins": 13,
+      "tri_hyp_wins": 483,
+      "hypotheses_tied": 4
+    },
+    "triphone_total": {
+      "ref_first": 13,
+      "ref_second": 57,
+      "ref_third": 430,
+      "mono_hyp_wins": 5,
+      "tri_hyp_wins": 491,
+      "hypotheses_tied": 4
+    }
+  },
+  "known": {
+    "mono_acoustic": {
+      "ref_first": 10,
+      "ref_second": 12,
+      "ref_third": 41,
+      "mono_hyp_wins": 42,
+      "tri_hyp_wins": 19,
+      "hypotheses_tied": 2
+    },
+    "mono_total": {
+      "ref_first": 1,
+      "ref_second": 10,
+      "ref_third": 52,
+      "mono_hyp_wins": 57,
+      "tri_hyp_wins": 4,
+      "hypotheses_tied": 2
+    },
+    "triphone_acoustic": {
+      "ref_first": 3,
+      "ref_second": 23,
+      "ref_third": 37,
+      "mono_hyp_wins": 3,
+      "tri_hyp_wins": 58,
+      "hypotheses_tied": 2
+    },
+    "triphone_total": {
+      "ref_first": 0,
+      "ref_second": 7,
+      "ref_third": 56,
+      "mono_hyp_wins": 1,
+      "tri_hyp_wins": 60,
+      "hypotheses_tied": 2
+    }
+  },
+  "with_oov": {
+    "mono_acoustic": {
+      "ref_first": 65,
+      "ref_second": 104,
+      "ref_third": 268,
+      "mono_hyp_wins": 329,
+      "tri_hyp_wins": 106,
+      "hypotheses_tied": 2
+    },
+    "mono_total": {
+      "ref_first": 26,
+      "ref_second": 54,
+      "ref_third": 357,
+      "mono_hyp_wins": 427,
+      "tri_hyp_wins": 8,
+      "hypotheses_tied": 2
+    },
+    "triphone_acoustic": {
+      "ref_first": 29,
+      "ref_second": 151,
+      "ref_third": 257,
+      "mono_hyp_wins": 10,
+      "tri_hyp_wins": 425,
+      "hypotheses_tied": 2
+    },
+    "triphone_total": {
+      "ref_first": 13,
+      "ref_second": 50,
+      "ref_third": 374,
+      "mono_hyp_wins": 4,
+      "tri_hyp_wins": 431,
+      "hypotheses_tied": 2
+    }
+  }
+}
