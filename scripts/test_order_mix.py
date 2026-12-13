@@ -10,6 +10,9 @@ import numpy as np
 from asr.engines import create_engine
 from asr.lm import OrderMix
 from scripts.fit_orders import fit
+from scripts.stress_probe import stress_index, MARKED
+from scripts.stress_variants import reduced
+from asr.g2p import g2p_word, VOWELS
 from scripts.order_report import metrics
 
 
@@ -42,6 +45,23 @@ class Tests(unittest.TestCase):
         self.assertEqual(out["orders"]["sdi"], [0,0,1])
         self.assertEqual(out["half"]["delta_ci"], [-50.,-50.])
         self.assertEqual(out["base"]["wer"], 50.)
+
+    def test_reduction(self):
+        self.assertEqual(reduced("хорошО"), ("h", "a", "r", "a", "sh", "o"))
+        for word in MARKED:
+            original = g2p_word(word.lower())
+            for a,b in zip(original, reduced(word), strict=True):
+                if a != b:
+                    self.assertEqual((a,b), ("o","a"))
+
+    def test_stress_syllables(self):
+        self.assertEqual(stress_index("хорошО"),2)
+        self.assertEqual(stress_index("гОлос"),0)
+        for word in MARKED:
+            self.assertLess(stress_index(word),sum(ph in VOWELS for ph in g2p_word(word.lower())))
+        for word in ("молоко","мОлокО"):
+            with self.assertRaises(ValueError):
+                stress_index(word)
 
     def test_model_identity(self):
         with tempfile.TemporaryDirectory() as tmp:
