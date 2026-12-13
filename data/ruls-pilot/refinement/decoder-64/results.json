@@ -1,0 +1,101 @@
+[
+  {
+    "weight": 6,
+    "penalty": -10,
+    "cer": 0.39074304995232156,
+    "wer": 0.7717298375605586,
+    "substitutions": 4337,
+    "deletions": 908,
+    "insertions": 171,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 8,
+    "penalty": -10,
+    "cer": 0.4060245971784151,
+    "wer": 0.7734397264177828,
+    "substitutions": 4065,
+    "deletions": 1297,
+    "insertions": 66,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 6,
+    "penalty": -20,
+    "cer": 0.3972957774028705,
+    "wer": 0.7750071245369051,
+    "substitutions": 4104,
+    "deletions": 1280,
+    "insertions": 55,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 8,
+    "penalty": 0,
+    "cer": 0.4074427247609966,
+    "wer": 0.786691365061271,
+    "substitutions": 4430,
+    "deletions": 847,
+    "insertions": 244,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 4,
+    "penalty": -20,
+    "cer": 0.38856695762732585,
+    "wer": 0.7898261612995156,
+    "substitutions": 4525,
+    "deletions": 870,
+    "insertions": 148,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 8,
+    "penalty": -20,
+    "cer": 0.41551138169637397,
+    "wer": 0.7903961242519236,
+    "substitutions": 3872,
+    "deletions": 1646,
+    "insertions": 29,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 4,
+    "penalty": -10,
+    "cer": 0.3901317880632778,
+    "wer": 0.805072670276432,
+    "substitutions": 4701,
+    "deletions": 525,
+    "insertions": 424,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 6,
+    "penalty": 0,
+    "cer": 0.39692902026944427,
+    "wer": 0.8089199202051867,
+    "substitutions": 4633,
+    "deletions": 471,
+    "insertions": 573,
+    "clips": 500,
+    "words": 7018
+  },
+  {
+    "weight": 4,
+    "penalty": 0,
+    "cer": 0.4091298075747573,
+    "wer": 0.8938444001139926,
+    "substitutions": 4883,
+    "deletions": 169,
+    "insertions": 1221,
+    "clips": 500,
+    "words": 7018
+  }
+]
