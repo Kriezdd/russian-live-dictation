@@ -2,6 +2,7 @@
 import os
 os.environ["OPENBLAS_NUM_THREADS"] = "1"
 
+import argparse
 import json
 
 import numpy as np
@@ -15,8 +16,9 @@ from scripts.triphone_inventory import MODEL, OUT
 
 
 def evaluate(mode):
+    offsets = "responsibility-offsets.npz" if mode == "responsibility" else "mean-offsets.npz"
     model = ASRModel.load(MODEL, lm_bin="models/voxforge-ru/voxforge_ru.lm.bin",
-                          context_offsets=OUT / "mean-offsets.npz")
+                          context_offsets=OUT / offsets)
     if mode == "fallback":
         model.context.groups.clear()
         parent = model.acoustic
@@ -48,5 +50,8 @@ def evaluate(mode):
 
 
 if __name__ == "__main__":
-    evaluate("fallback")
-    evaluate("triphone")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--mode", choices=("fallback", "triphone", "responsibility"))
+    mode = parser.parse_args().mode
+    for run in ([mode] if mode else ["fallback", "triphone"]):
+        evaluate(run)
