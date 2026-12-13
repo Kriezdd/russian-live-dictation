@@ -1,0 +1,6663 @@
+[
+  {
+    "word": "автор",
+    "phones": [
+      "a",
+      "f",
+      "t",
+      "a",
+      "r"
+    ],
+    "wins": 8,
+    "count": 13,
+    "mean_gain": 2.897
+  },
+  {
+    "word": "автора",
+    "phones": [
+      "a",
+      "f",
+      "t",
+      "a",
+      "r",
+      "a"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 4.854
+  },
+  {
+    "word": "александра",
+    "phones": [
+      "a",
+      "lj",
+      "i",
+      "k",
+      "s",
+      "a",
+      "n",
+      "d",
+      "r",
+      "a"
+    ],
+    "wins": 7,
+    "count": 10,
+    "mean_gain": 1.793
+  },
+  {
+    "word": "александровна",
+    "phones": [
+      "a",
+      "lj",
+      "i",
+      "k",
+      "s",
+      "a",
+      "n",
+      "d",
+      "r",
+      "o",
+      "v",
+      "n",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.289
+  },
+  {
+    "word": "алексей",
+    "phones": [
+      "a",
+      "lj",
+      "i",
+      "k",
+      "sj",
+      "e",
+      "j"
+    ],
+    "wins": 27,
+    "count": 42,
+    "mean_gain": 1.766
+  },
+  {
+    "word": "алексею",
+    "phones": [
+      "a",
+      "lj",
+      "e",
+      "k",
+      "sj",
+      "i",
+      "j",
+      "u"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 1.467
+  },
+  {
+    "word": "алексея",
+    "phones": [
+      "a",
+      "lj",
+      "e",
+      "k",
+      "sj",
+      "i",
+      "j",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 1.334
+  },
+  {
+    "word": "андреич",
+    "phones": [
+      "a",
+      "n",
+      "d",
+      "rj",
+      "i",
+      "i",
+      "ch"
+    ],
+    "wins": 8,
+    "count": 12,
+    "mean_gain": 3.472
+  },
+  {
+    "word": "бабушке",
+    "phones": [
+      "b",
+      "a",
+      "b",
+      "u",
+      "sh",
+      "kj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 6.548
+  },
+  {
+    "word": "безо",
+    "phones": [
+      "bj",
+      "e",
+      "z",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 1.451
+  },
+  {
+    "word": "беспрестанно",
+    "phones": [
+      "bj",
+      "e",
+      "s",
+      "p",
+      "rj",
+      "e",
+      "s",
+      "t",
+      "a",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 6.209
+  },
+  {
+    "word": "благо",
+    "phones": [
+      "b",
+      "l",
+      "a",
+      "g",
+      "a"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 7.792
+  },
+  {
+    "word": "близко",
+    "phones": [
+      "b",
+      "lj",
+      "i",
+      "s",
+      "k",
+      "a"
+    ],
+    "wins": 9,
+    "count": 14,
+    "mean_gain": 6.8
+  },
+  {
+    "word": "болезнь",
+    "phones": [
+      "b",
+      "o",
+      "lj",
+      "i",
+      "z",
+      "nj"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 4.225
+  },
+  {
+    "word": "большевики",
+    "phones": [
+      "b",
+      "o",
+      "lj",
+      "sh",
+      "i",
+      "vj",
+      "i",
+      "kj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 4.115
+  },
+  {
+    "word": "большей",
+    "phones": [
+      "b",
+      "o",
+      "lj",
+      "sh",
+      "i",
+      "j"
+    ],
+    "wins": 8,
+    "count": 11,
+    "mean_gain": 2.84
+  },
+  {
+    "word": "братец",
+    "phones": [
+      "b",
+      "r",
+      "a",
+      "tj",
+      "i",
+      "ts"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 1.676
+  },
+  {
+    "word": "будете",
+    "phones": [
+      "b",
+      "u",
+      "dj",
+      "i",
+      "tj",
+      "e"
+    ],
+    "wins": 10,
+    "count": 14,
+    "mean_gain": 2.811
+  },
+  {
+    "word": "будущего",
+    "phones": [
+      "b",
+      "u",
+      "d",
+      "u",
+      "sch",
+      "e",
+      "v",
+      "a"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 18.707
+  },
+  {
+    "word": "важно",
+    "phones": [
+      "v",
+      "a",
+      "zh",
+      "n",
+      "a"
+    ],
+    "wins": 7,
+    "count": 9,
+    "mean_gain": 8.304
+  },
+  {
+    "word": "важное",
+    "phones": [
+      "v",
+      "a",
+      "zh",
+      "n",
+      "a",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 3.851
+  },
+  {
+    "word": "васильевич",
+    "phones": [
+      "v",
+      "a",
+      "sj",
+      "i",
+      "lj",
+      "j",
+      "i",
+      "vj",
+      "i",
+      "ch"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 4.997
+  },
+  {
+    "word": "ведет",
+    "phones": [
+      "vj",
+      "i",
+      "dj",
+      "e",
+      "t"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 7.446
+  },
+  {
+    "word": "вере",
+    "phones": [
+      "vj",
+      "e",
+      "rj",
+      "i"
+    ],
+    "wins": 6,
+    "count": 9,
+    "mean_gain": 1.386
+  },
+  {
+    "word": "верно",
+    "phones": [
+      "vj",
+      "e",
+      "r",
+      "n",
+      "a"
+    ],
+    "wins": 18,
+    "count": 26,
+    "mean_gain": 7.552
+  },
+  {
+    "word": "вечерний",
+    "phones": [
+      "vj",
+      "i",
+      "ch",
+      "e",
+      "r",
+      "nj",
+      "i",
+      "j"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 1.346
+  },
+  {
+    "word": "вечно",
+    "phones": [
+      "vj",
+      "e",
+      "ch",
+      "n",
+      "a"
+    ],
+    "wins": 7,
+    "count": 10,
+    "mean_gain": 2.384
+  },
+  {
+    "word": "вещей",
+    "phones": [
+      "vj",
+      "i",
+      "sch",
+      "e",
+      "j"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 6.741
+  },
+  {
+    "word": "вещей",
+    "phones": [
+      "vj",
+      "e",
+      "sch",
+      "i",
+      "j"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 7.604
+  },
+  {
+    "word": "вздохнул",
+    "phones": [
+      "v",
+      "z",
+      "d",
+      "a",
+      "h",
+      "n",
+      "u",
+      "l"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 4.171
+  },
+  {
+    "word": "виноват",
+    "phones": [
+      "vj",
+      "i",
+      "n",
+      "a",
+      "v",
+      "a",
+      "t"
+    ],
+    "wins": 13,
+    "count": 21,
+    "mean_gain": 1.173
+  },
+  {
+    "word": "внешней",
+    "phones": [
+      "v",
+      "nj",
+      "e",
+      "sh",
+      "nj",
+      "i",
+      "j"
+    ],
+    "wins": 7,
+    "count": 8,
+    "mean_gain": 8.11
+  },
+  {
+    "word": "внимательно",
+    "phones": [
+      "v",
+      "nj",
+      "i",
+      "m",
+      "a",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 6.869
+  },
+  {
+    "word": "внутренней",
+    "phones": [
+      "v",
+      "n",
+      "u",
+      "t",
+      "rj",
+      "e",
+      "n",
+      "nj",
+      "i",
+      "j"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 5.876
+  },
+  {
+    "word": "волею",
+    "phones": [
+      "v",
+      "o",
+      "lj",
+      "i",
+      "j",
+      "u"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 3.752
+  },
+  {
+    "word": "воображение",
+    "phones": [
+      "v",
+      "a",
+      "o",
+      "b",
+      "r",
+      "a",
+      "zh",
+      "e",
+      "nj",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 7,
+    "count": 9,
+    "mean_gain": 4.217
+  },
+  {
+    "word": "воспоминания",
+    "phones": [
+      "v",
+      "o",
+      "s",
+      "p",
+      "a",
+      "mj",
+      "i",
+      "n",
+      "a",
+      "nj",
+      "i",
+      "j",
+      "a"
+    ],
+    "wins": 7,
+    "count": 10,
+    "mean_gain": 0.315
+  },
+  {
+    "word": "впечатление",
+    "phones": [
+      "f",
+      "pj",
+      "e",
+      "ch",
+      "a",
+      "t",
+      "lj",
+      "i",
+      "nj",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 8,
+    "count": 12,
+    "mean_gain": 1.657
+  },
+  {
+    "word": "времен",
+    "phones": [
+      "v",
+      "rj",
+      "i",
+      "mj",
+      "e",
+      "n"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 1.46
+  },
+  {
+    "word": "времени",
+    "phones": [
+      "v",
+      "rj",
+      "e",
+      "mj",
+      "i",
+      "nj",
+      "i"
+    ],
+    "wins": 23,
+    "count": 33,
+    "mean_gain": 1.185
+  },
+  {
+    "word": "всегда",
+    "phones": [
+      "f",
+      "sj",
+      "i",
+      "g",
+      "d",
+      "a"
+    ],
+    "wins": 64,
+    "count": 106,
+    "mean_gain": 1.728
+  },
+  {
+    "word": "вторая",
+    "phones": [
+      "f",
+      "t",
+      "a",
+      "r",
+      "a",
+      "j",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.024
+  },
+  {
+    "word": "второго",
+    "phones": [
+      "f",
+      "t",
+      "a",
+      "r",
+      "o",
+      "v",
+      "o"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 8.847
+  },
+  {
+    "word": "входя",
+    "phones": [
+      "f",
+      "h",
+      "a",
+      "dj",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 3.844
+  },
+  {
+    "word": "генерал",
+    "phones": [
+      "gj",
+      "i",
+      "nj",
+      "e",
+      "r",
+      "a",
+      "l"
+    ],
+    "wins": 6,
+    "count": 10,
+    "mean_gain": 3.008
+  },
+  {
+    "word": "главное",
+    "phones": [
+      "g",
+      "l",
+      "a",
+      "v",
+      "n",
+      "a",
+      "j",
+      "e"
+    ],
+    "wins": 9,
+    "count": 14,
+    "mean_gain": 0.222
+  },
+  {
+    "word": "годится",
+    "phones": [
+      "g",
+      "a",
+      "dj",
+      "i",
+      "ts",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.904
+  },
+  {
+    "word": "гораздо",
+    "phones": [
+      "g",
+      "a",
+      "r",
+      "a",
+      "z",
+      "d",
+      "o"
+    ],
+    "wins": 18,
+    "count": 23,
+    "mean_gain": 7.208
+  },
+  {
+    "word": "господь",
+    "phones": [
+      "g",
+      "a",
+      "s",
+      "p",
+      "o",
+      "tj"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 5.01
+  },
+  {
+    "word": "гостей",
+    "phones": [
+      "g",
+      "a",
+      "s",
+      "tj",
+      "e",
+      "j"
+    ],
+    "wins": 11,
+    "count": 17,
+    "mean_gain": 3.593
+  },
+  {
+    "word": "государство",
+    "phones": [
+      "g",
+      "o",
+      "s",
+      "u",
+      "d",
+      "a",
+      "r",
+      "s",
+      "t",
+      "v",
+      "a"
+    ],
+    "wins": 9,
+    "count": 12,
+    "mean_gain": 13.408
+  },
+  {
+    "word": "готова",
+    "phones": [
+      "g",
+      "a",
+      "t",
+      "o",
+      "v",
+      "a"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 7.615
+  },
+  {
+    "word": "готовы",
+    "phones": [
+      "g",
+      "a",
+      "t",
+      "o",
+      "v",
+      "y"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 8.076
+  },
+  {
+    "word": "гоффредо",
+    "phones": [
+      "g",
+      "o",
+      "f",
+      "f",
+      "rj",
+      "e",
+      "d",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 9.592
+  },
+  {
+    "word": "грустно",
+    "phones": [
+      "g",
+      "r",
+      "u",
+      "s",
+      "n",
+      "a"
+    ],
+    "wins": 8,
+    "count": 12,
+    "mean_gain": 0.684
+  },
+  {
+    "word": "дверей",
+    "phones": [
+      "d",
+      "vj",
+      "e",
+      "rj",
+      "i",
+      "j"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 1.569
+  },
+  {
+    "word": "девицы",
+    "phones": [
+      "dj",
+      "i",
+      "vj",
+      "i",
+      "ts",
+      "y"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 3.563
+  },
+  {
+    "word": "действие",
+    "phones": [
+      "dj",
+      "i",
+      "j",
+      "s",
+      "t",
+      "vj",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 9.758
+  },
+  {
+    "word": "действительно",
+    "phones": [
+      "dj",
+      "i",
+      "j",
+      "s",
+      "t",
+      "vj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "o"
+    ],
+    "wins": 26,
+    "count": 33,
+    "mean_gain": 4.992
+  },
+  {
+    "word": "действительно",
+    "phones": [
+      "dj",
+      "e",
+      "j",
+      "s",
+      "t",
+      "vj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 23,
+    "count": 33,
+    "mean_gain": 12.358
+  },
+  {
+    "word": "действительности",
+    "phones": [
+      "dj",
+      "i",
+      "j",
+      "s",
+      "t",
+      "vj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "o",
+      "s",
+      "tj",
+      "i"
+    ],
+    "wins": 9,
+    "count": 13,
+    "mean_gain": 4.426
+  },
+  {
+    "word": "действовать",
+    "phones": [
+      "dj",
+      "i",
+      "j",
+      "s",
+      "t",
+      "v",
+      "o",
+      "v",
+      "a",
+      "tj"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 6.434
+  },
+  {
+    "word": "действует",
+    "phones": [
+      "dj",
+      "i",
+      "j",
+      "s",
+      "t",
+      "v",
+      "u",
+      "j",
+      "e",
+      "t"
+    ],
+    "wins": 8,
+    "count": 8,
+    "mean_gain": 7.456
+  },
+  {
+    "word": "демократов",
+    "phones": [
+      "dj",
+      "e",
+      "m",
+      "o",
+      "k",
+      "r",
+      "a",
+      "t",
+      "a",
+      "f"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.145
+  },
+  {
+    "word": "дерево",
+    "phones": [
+      "dj",
+      "e",
+      "rj",
+      "e",
+      "v",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 6.216
+  },
+  {
+    "word": "деревья",
+    "phones": [
+      "dj",
+      "i",
+      "rj",
+      "e",
+      "vj",
+      "j",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 0.459
+  },
+  {
+    "word": "деревянной",
+    "phones": [
+      "dj",
+      "e",
+      "rj",
+      "i",
+      "vj",
+      "a",
+      "n",
+      "n",
+      "o",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.805
+  },
+  {
+    "word": "детей",
+    "phones": [
+      "dj",
+      "i",
+      "tj",
+      "e",
+      "j"
+    ],
+    "wins": 19,
+    "count": 25,
+    "mean_gain": 7.871
+  },
+  {
+    "word": "детей",
+    "phones": [
+      "dj",
+      "e",
+      "tj",
+      "i",
+      "j"
+    ],
+    "wins": 20,
+    "count": 25,
+    "mean_gain": 4.038
+  },
+  {
+    "word": "дети",
+    "phones": [
+      "dj",
+      "i",
+      "tj",
+      "i"
+    ],
+    "wins": 14,
+    "count": 21,
+    "mean_gain": 7.538
+  },
+  {
+    "word": "деятельности",
+    "phones": [
+      "dj",
+      "i",
+      "j",
+      "a",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "o",
+      "s",
+      "tj",
+      "i"
+    ],
+    "wins": 13,
+    "count": 13,
+    "mean_gain": 5.309
+  },
+  {
+    "word": "деятельность",
+    "phones": [
+      "dj",
+      "i",
+      "j",
+      "a",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "o",
+      "s",
+      "tj"
+    ],
+    "wins": 12,
+    "count": 13,
+    "mean_gain": 6.302
+  },
+  {
+    "word": "деятельностью",
+    "phones": [
+      "dj",
+      "i",
+      "j",
+      "a",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "o",
+      "s",
+      "tj",
+      "j",
+      "u"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 6.04
+  },
+  {
+    "word": "длинные",
+    "phones": [
+      "d",
+      "lj",
+      "i",
+      "n",
+      "n",
+      "y",
+      "j",
+      "i"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.504
+  },
+  {
+    "word": "довольный",
+    "phones": [
+      "d",
+      "a",
+      "v",
+      "o",
+      "lj",
+      "n",
+      "y",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.389
+  },
+  {
+    "word": "дорога",
+    "phones": [
+      "d",
+      "a",
+      "r",
+      "o",
+      "g",
+      "a"
+    ],
+    "wins": 12,
+    "count": 13,
+    "mean_gain": 14.374
+  },
+  {
+    "word": "дороге",
+    "phones": [
+      "d",
+      "a",
+      "r",
+      "o",
+      "gj",
+      "e"
+    ],
+    "wins": 17,
+    "count": 19,
+    "mean_gain": 12.414
+  },
+  {
+    "word": "дорогой",
+    "phones": [
+      "d",
+      "a",
+      "r",
+      "o",
+      "g",
+      "o",
+      "j"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 13.678
+  },
+  {
+    "word": "дорогу",
+    "phones": [
+      "d",
+      "a",
+      "r",
+      "o",
+      "g",
+      "u"
+    ],
+    "wins": 17,
+    "count": 20,
+    "mean_gain": 9.62
+  },
+  {
+    "word": "достиг",
+    "phones": [
+      "d",
+      "a",
+      "s",
+      "tj",
+      "i",
+      "k"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.256
+  },
+  {
+    "word": "достоинства",
+    "phones": [
+      "d",
+      "a",
+      "s",
+      "t",
+      "o",
+      "i",
+      "n",
+      "s",
+      "t",
+      "v",
+      "a"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 4.331
+  },
+  {
+    "word": "досуга",
+    "phones": [
+      "d",
+      "a",
+      "s",
+      "u",
+      "g",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 0.829
+  },
+  {
+    "word": "дурно",
+    "phones": [
+      "d",
+      "u",
+      "r",
+      "n",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 5.318
+  },
+  {
+    "word": "евреев",
+    "phones": [
+      "j",
+      "e",
+      "v",
+      "rj",
+      "i",
+      "j",
+      "e",
+      "f"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 3.487
+  },
+  {
+    "word": "еврей",
+    "phones": [
+      "j",
+      "i",
+      "v",
+      "rj",
+      "e",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 3.689
+  },
+  {
+    "word": "еврей",
+    "phones": [
+      "j",
+      "e",
+      "v",
+      "rj",
+      "i",
+      "j"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 5.449
+  },
+  {
+    "word": "еврейские",
+    "phones": [
+      "j",
+      "e",
+      "v",
+      "rj",
+      "i",
+      "j",
+      "s",
+      "kj",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 6.302
+  },
+  {
+    "word": "еврейские",
+    "phones": [
+      "j",
+      "e",
+      "v",
+      "rj",
+      "e",
+      "j",
+      "s",
+      "kj",
+      "i",
+      "j",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.04
+  },
+  {
+    "word": "европейского",
+    "phones": [
+      "j",
+      "e",
+      "v",
+      "r",
+      "o",
+      "pj",
+      "i",
+      "j",
+      "s",
+      "k",
+      "o",
+      "v",
+      "o"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 7.088
+  },
+  {
+    "word": "европейской",
+    "phones": [
+      "j",
+      "e",
+      "v",
+      "r",
+      "o",
+      "pj",
+      "i",
+      "j",
+      "s",
+      "k",
+      "o",
+      "j"
+    ],
+    "wins": 7,
+    "count": 7,
+    "mean_gain": 9.074
+  },
+  {
+    "word": "европейской",
+    "phones": [
+      "j",
+      "e",
+      "v",
+      "r",
+      "o",
+      "pj",
+      "e",
+      "j",
+      "s",
+      "k",
+      "a",
+      "j"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 2.705
+  },
+  {
+    "word": "единственно",
+    "phones": [
+      "j",
+      "i",
+      "dj",
+      "i",
+      "n",
+      "s",
+      "t",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "o"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 2.313
+  },
+  {
+    "word": "единственно",
+    "phones": [
+      "j",
+      "e",
+      "dj",
+      "i",
+      "n",
+      "s",
+      "t",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 5.496
+  },
+  {
+    "word": "единственное",
+    "phones": [
+      "j",
+      "i",
+      "dj",
+      "i",
+      "n",
+      "s",
+      "t",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "o",
+      "j",
+      "e"
+    ],
+    "wins": 9,
+    "count": 10,
+    "mean_gain": 6.676
+  },
+  {
+    "word": "единственное",
+    "phones": [
+      "j",
+      "e",
+      "dj",
+      "i",
+      "n",
+      "s",
+      "t",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "a",
+      "j",
+      "e"
+    ],
+    "wins": 6,
+    "count": 10,
+    "mean_gain": 4.724
+  },
+  {
+    "word": "единственной",
+    "phones": [
+      "j",
+      "i",
+      "dj",
+      "i",
+      "n",
+      "s",
+      "t",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "o",
+      "j"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 3.853
+  },
+  {
+    "word": "единственным",
+    "phones": [
+      "j",
+      "i",
+      "dj",
+      "i",
+      "n",
+      "s",
+      "t",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "y",
+      "m"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 8.77
+  },
+  {
+    "word": "естественно",
+    "phones": [
+      "j",
+      "e",
+      "s",
+      "tj",
+      "e",
+      "s",
+      "t",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 10.067
+  },
+  {
+    "word": "ею",
+    "phones": [
+      "j",
+      "i",
+      "j",
+      "u"
+    ],
+    "wins": 20,
+    "count": 29,
+    "mean_gain": 0.081
+  },
+  {
+    "word": "женщине",
+    "phones": [
+      "zh",
+      "e",
+      "n",
+      "sch",
+      "i",
+      "nj",
+      "i"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 0.076
+  },
+  {
+    "word": "заведено",
+    "phones": [
+      "z",
+      "a",
+      "vj",
+      "i",
+      "dj",
+      "e",
+      "n",
+      "o"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 2.613
+  },
+  {
+    "word": "западе",
+    "phones": [
+      "z",
+      "a",
+      "p",
+      "a",
+      "dj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.139
+  },
+  {
+    "word": "засмеялась",
+    "phones": [
+      "z",
+      "a",
+      "s",
+      "mj",
+      "i",
+      "j",
+      "a",
+      "l",
+      "a",
+      "sj"
+    ],
+    "wins": 6,
+    "count": 9,
+    "mean_gain": 2.754
+  },
+  {
+    "word": "затей",
+    "phones": [
+      "z",
+      "a",
+      "tj",
+      "i",
+      "j"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 4.223
+  },
+  {
+    "word": "захотел",
+    "phones": [
+      "z",
+      "a",
+      "h",
+      "a",
+      "tj",
+      "e",
+      "l"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.186
+  },
+  {
+    "word": "здоров",
+    "phones": [
+      "z",
+      "d",
+      "a",
+      "r",
+      "o",
+      "f"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 11.986
+  },
+  {
+    "word": "здорова",
+    "phones": [
+      "z",
+      "d",
+      "a",
+      "r",
+      "o",
+      "v",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 11.2
+  },
+  {
+    "word": "здоровье",
+    "phones": [
+      "z",
+      "d",
+      "a",
+      "r",
+      "o",
+      "vj",
+      "j",
+      "e"
+    ],
+    "wins": 20,
+    "count": 21,
+    "mean_gain": 9.939
+  },
+  {
+    "word": "зовет",
+    "phones": [
+      "z",
+      "a",
+      "vj",
+      "e",
+      "t"
+    ],
+    "wins": 10,
+    "count": 10,
+    "mean_gain": 15.748
+  },
+  {
+    "word": "иванович",
+    "phones": [
+      "i",
+      "v",
+      "a",
+      "n",
+      "a",
+      "vj",
+      "i",
+      "ch"
+    ],
+    "wins": 14,
+    "count": 21,
+    "mean_gain": 1.317
+  },
+  {
+    "word": "идеей",
+    "phones": [
+      "i",
+      "dj",
+      "i",
+      "j",
+      "e",
+      "j"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 6.67
+  },
+  {
+    "word": "идеей",
+    "phones": [
+      "i",
+      "dj",
+      "e",
+      "j",
+      "i",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 3.281
+  },
+  {
+    "word": "идеи",
+    "phones": [
+      "i",
+      "dj",
+      "i",
+      "i"
+    ],
+    "wins": 25,
+    "count": 30,
+    "mean_gain": 4.535
+  },
+  {
+    "word": "идей",
+    "phones": [
+      "i",
+      "dj",
+      "i",
+      "j"
+    ],
+    "wins": 21,
+    "count": 22,
+    "mean_gain": 8.113
+  },
+  {
+    "word": "идею",
+    "phones": [
+      "i",
+      "dj",
+      "i",
+      "j",
+      "u"
+    ],
+    "wins": 10,
+    "count": 11,
+    "mean_gain": 6.87
+  },
+  {
+    "word": "изо",
+    "phones": [
+      "i",
+      "z",
+      "a"
+    ],
+    "wins": 7,
+    "count": 10,
+    "mean_gain": 3.981
+  },
+  {
+    "word": "имеет",
+    "phones": [
+      "i",
+      "mj",
+      "i",
+      "j",
+      "e",
+      "t"
+    ],
+    "wins": 23,
+    "count": 28,
+    "mean_gain": 3.047
+  },
+  {
+    "word": "именем",
+    "phones": [
+      "i",
+      "mj",
+      "i",
+      "nj",
+      "e",
+      "m"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 0.061
+  },
+  {
+    "word": "имени",
+    "phones": [
+      "i",
+      "mj",
+      "i",
+      "nj",
+      "i"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 1.955
+  },
+  {
+    "word": "имения",
+    "phones": [
+      "i",
+      "mj",
+      "i",
+      "nj",
+      "i",
+      "j",
+      "a"
+    ],
+    "wins": 6,
+    "count": 6,
+    "mean_gain": 3.88
+  },
+  {
+    "word": "именно",
+    "phones": [
+      "i",
+      "mj",
+      "e",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 52,
+    "count": 77,
+    "mean_gain": 13.154
+  },
+  {
+    "word": "имеют",
+    "phones": [
+      "i",
+      "mj",
+      "i",
+      "j",
+      "u",
+      "t"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 3.271
+  },
+  {
+    "word": "иногда",
+    "phones": [
+      "i",
+      "n",
+      "a",
+      "g",
+      "d",
+      "a"
+    ],
+    "wins": 49,
+    "count": 66,
+    "mean_gain": 4.313
+  },
+  {
+    "word": "интеллигентов",
+    "phones": [
+      "i",
+      "n",
+      "tj",
+      "e",
+      "l",
+      "lj",
+      "i",
+      "gj",
+      "e",
+      "n",
+      "t",
+      "a",
+      "f"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.895
+  },
+  {
+    "word": "интеллигенцией",
+    "phones": [
+      "i",
+      "n",
+      "tj",
+      "e",
+      "l",
+      "lj",
+      "i",
+      "gj",
+      "e",
+      "n",
+      "ts",
+      "y",
+      "j",
+      "i",
+      "j"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 5.964
+  },
+  {
+    "word": "исповедь",
+    "phones": [
+      "i",
+      "s",
+      "p",
+      "o",
+      "vj",
+      "i",
+      "tj"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.314
+  },
+  {
+    "word": "истине",
+    "phones": [
+      "i",
+      "s",
+      "tj",
+      "i",
+      "nj",
+      "i"
+    ],
+    "wins": 8,
+    "count": 10,
+    "mean_gain": 16.864
+  },
+  {
+    "word": "историческое",
+    "phones": [
+      "i",
+      "s",
+      "t",
+      "o",
+      "rj",
+      "i",
+      "ch",
+      "e",
+      "s",
+      "k",
+      "a",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.106
+  },
+  {
+    "word": "книге",
+    "phones": [
+      "k",
+      "nj",
+      "i",
+      "gj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 5.455
+  },
+  {
+    "word": "козлов",
+    "phones": [
+      "k",
+      "a",
+      "z",
+      "l",
+      "o",
+      "f"
+    ],
+    "wins": 10,
+    "count": 11,
+    "mean_gain": 4.464
+  },
+  {
+    "word": "колени",
+    "phones": [
+      "k",
+      "a",
+      "lj",
+      "e",
+      "nj",
+      "i"
+    ],
+    "wins": 10,
+    "count": 16,
+    "mean_gain": 1.534
+  },
+  {
+    "word": "коляску",
+    "phones": [
+      "k",
+      "a",
+      "lj",
+      "a",
+      "s",
+      "k",
+      "u"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 5.044
+  },
+  {
+    "word": "конец",
+    "phones": [
+      "k",
+      "a",
+      "nj",
+      "e",
+      "ts"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 0.715
+  },
+  {
+    "word": "конца",
+    "phones": [
+      "k",
+      "a",
+      "n",
+      "ts",
+      "a"
+    ],
+    "wins": 17,
+    "count": 22,
+    "mean_gain": 6.852
+  },
+  {
+    "word": "конце",
+    "phones": [
+      "k",
+      "a",
+      "n",
+      "ts",
+      "e"
+    ],
+    "wins": 13,
+    "count": 17,
+    "mean_gain": 7.584
+  },
+  {
+    "word": "концов",
+    "phones": [
+      "k",
+      "a",
+      "n",
+      "ts",
+      "o",
+      "f"
+    ],
+    "wins": 6,
+    "count": 10,
+    "mean_gain": 3.43
+  },
+  {
+    "word": "концу",
+    "phones": [
+      "k",
+      "a",
+      "n",
+      "ts",
+      "u"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 3.62
+  },
+  {
+    "word": "крайней",
+    "phones": [
+      "k",
+      "r",
+      "a",
+      "j",
+      "nj",
+      "i",
+      "j"
+    ],
+    "wins": 25,
+    "count": 28,
+    "mean_gain": 4.698
+  },
+  {
+    "word": "красоте",
+    "phones": [
+      "k",
+      "r",
+      "a",
+      "s",
+      "a",
+      "tj",
+      "e"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 5.925
+  },
+  {
+    "word": "крестьяне",
+    "phones": [
+      "k",
+      "rj",
+      "e",
+      "s",
+      "tj",
+      "j",
+      "a",
+      "nj",
+      "i"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 3.584
+  },
+  {
+    "word": "культуре",
+    "phones": [
+      "k",
+      "u",
+      "lj",
+      "t",
+      "u",
+      "rj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 10.951
+  },
+  {
+    "word": "лакей",
+    "phones": [
+      "l",
+      "a",
+      "kj",
+      "i",
+      "j"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 4.802
+  },
+  {
+    "word": "летит",
+    "phones": [
+      "lj",
+      "i",
+      "tj",
+      "i",
+      "t"
+    ],
+    "wins": 7,
+    "count": 10,
+    "mean_gain": 4.513
+  },
+  {
+    "word": "лизе",
+    "phones": [
+      "lj",
+      "i",
+      "zj",
+      "i"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 4.116
+  },
+  {
+    "word": "лошадей",
+    "phones": [
+      "l",
+      "o",
+      "sh",
+      "a",
+      "dj",
+      "i",
+      "j"
+    ],
+    "wins": 10,
+    "count": 15,
+    "mean_gain": 2.775
+  },
+  {
+    "word": "людей",
+    "phones": [
+      "lj",
+      "u",
+      "dj",
+      "i",
+      "j"
+    ],
+    "wins": 77,
+    "count": 92,
+    "mean_gain": 4.978
+  },
+  {
+    "word": "малейшей",
+    "phones": [
+      "m",
+      "a",
+      "lj",
+      "i",
+      "j",
+      "sh",
+      "e",
+      "j"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.203
+  },
+  {
+    "word": "маленькая",
+    "phones": [
+      "m",
+      "a",
+      "lj",
+      "i",
+      "nj",
+      "k",
+      "a",
+      "j",
+      "a"
+    ],
+    "wins": 10,
+    "count": 14,
+    "mean_gain": 1.889
+  },
+  {
+    "word": "маленький",
+    "phones": [
+      "m",
+      "a",
+      "lj",
+      "i",
+      "nj",
+      "kj",
+      "i",
+      "j"
+    ],
+    "wins": 8,
+    "count": 11,
+    "mean_gain": 1.16
+  },
+  {
+    "word": "марье",
+    "phones": [
+      "m",
+      "a",
+      "rj",
+      "j",
+      "i"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 3.532
+  },
+  {
+    "word": "материальной",
+    "phones": [
+      "m",
+      "a",
+      "tj",
+      "i",
+      "rj",
+      "i",
+      "a",
+      "lj",
+      "n",
+      "o",
+      "j"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.094
+  },
+  {
+    "word": "машинально",
+    "phones": [
+      "m",
+      "a",
+      "sh",
+      "y",
+      "n",
+      "a",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 10.384
+  },
+  {
+    "word": "мгновенье",
+    "phones": [
+      "m",
+      "g",
+      "n",
+      "a",
+      "vj",
+      "e",
+      "nj",
+      "j",
+      "e"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 5.011
+  },
+  {
+    "word": "менее",
+    "phones": [
+      "mj",
+      "e",
+      "nj",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 16,
+    "count": 23,
+    "mean_gain": 3.841
+  },
+  {
+    "word": "место",
+    "phones": [
+      "mj",
+      "e",
+      "s",
+      "t",
+      "a"
+    ],
+    "wins": 21,
+    "count": 34,
+    "mean_gain": 4.695
+  },
+  {
+    "word": "мечта",
+    "phones": [
+      "mj",
+      "i",
+      "ch",
+      "t",
+      "a"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 1.764
+  },
+  {
+    "word": "мечты",
+    "phones": [
+      "mj",
+      "i",
+      "ch",
+      "t",
+      "y"
+    ],
+    "wins": 15,
+    "count": 24,
+    "mean_gain": 1.133
+  },
+  {
+    "word": "мировоззрения",
+    "phones": [
+      "mj",
+      "i",
+      "r",
+      "o",
+      "v",
+      "a",
+      "z",
+      "z",
+      "rj",
+      "e",
+      "nj",
+      "i",
+      "j",
+      "a"
+    ],
+    "wins": 7,
+    "count": 11,
+    "mean_gain": 1.258
+  },
+  {
+    "word": "мнению",
+    "phones": [
+      "m",
+      "nj",
+      "i",
+      "nj",
+      "i",
+      "j",
+      "u"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 0.307
+  },
+  {
+    "word": "мнения",
+    "phones": [
+      "m",
+      "nj",
+      "i",
+      "nj",
+      "i",
+      "j",
+      "a"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 2.562
+  },
+  {
+    "word": "многое",
+    "phones": [
+      "m",
+      "n",
+      "o",
+      "g",
+      "a",
+      "j",
+      "e"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 4.767
+  },
+  {
+    "word": "моде",
+    "phones": [
+      "m",
+      "o",
+      "dj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 7.23
+  },
+  {
+    "word": "можете",
+    "phones": [
+      "m",
+      "o",
+      "zh",
+      "e",
+      "tj",
+      "i"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 0.278
+  },
+  {
+    "word": "молодость",
+    "phones": [
+      "m",
+      "o",
+      "l",
+      "o",
+      "d",
+      "a",
+      "s",
+      "tj"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 3.13
+  },
+  {
+    "word": "молчал",
+    "phones": [
+      "m",
+      "a",
+      "l",
+      "ch",
+      "a",
+      "l"
+    ],
+    "wins": 13,
+    "count": 16,
+    "mean_gain": 0.224
+  },
+  {
+    "word": "мораль",
+    "phones": [
+      "m",
+      "a",
+      "r",
+      "a",
+      "lj"
+    ],
+    "wins": 8,
+    "count": 10,
+    "mean_gain": 8.974
+  },
+  {
+    "word": "морально",
+    "phones": [
+      "m",
+      "a",
+      "r",
+      "a",
+      "lj",
+      "n",
+      "o"
+    ],
+    "wins": 7,
+    "count": 9,
+    "mean_gain": 4.62
+  },
+  {
+    "word": "морально",
+    "phones": [
+      "m",
+      "o",
+      "r",
+      "a",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 11.045
+  },
+  {
+    "word": "морального",
+    "phones": [
+      "m",
+      "a",
+      "r",
+      "a",
+      "lj",
+      "n",
+      "o",
+      "v",
+      "o"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.294
+  },
+  {
+    "word": "моральной",
+    "phones": [
+      "m",
+      "a",
+      "r",
+      "a",
+      "lj",
+      "n",
+      "o",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.306
+  },
+  {
+    "word": "моральный",
+    "phones": [
+      "m",
+      "a",
+      "r",
+      "a",
+      "lj",
+      "n",
+      "y",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 5.637
+  },
+  {
+    "word": "мотивы",
+    "phones": [
+      "m",
+      "a",
+      "tj",
+      "i",
+      "v",
+      "y"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 4.637
+  },
+  {
+    "word": "наверное",
+    "phones": [
+      "n",
+      "a",
+      "vj",
+      "e",
+      "r",
+      "n",
+      "a",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.796
+  },
+  {
+    "word": "наденька",
+    "phones": [
+      "n",
+      "a",
+      "dj",
+      "i",
+      "nj",
+      "k",
+      "a"
+    ],
+    "wins": 10,
+    "count": 10,
+    "mean_gain": 5.084
+  },
+  {
+    "word": "надеялась",
+    "phones": [
+      "n",
+      "a",
+      "dj",
+      "i",
+      "j",
+      "a",
+      "l",
+      "a",
+      "sj"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 7.584
+  },
+  {
+    "word": "надеяться",
+    "phones": [
+      "n",
+      "a",
+      "dj",
+      "i",
+      "j",
+      "a",
+      "ts",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 6.135
+  },
+  {
+    "word": "наедине",
+    "phones": [
+      "n",
+      "a",
+      "j",
+      "i",
+      "dj",
+      "i",
+      "nj",
+      "e"
+    ],
+    "wins": 10,
+    "count": 11,
+    "mean_gain": 5.183
+  },
+  {
+    "word": "наиболее",
+    "phones": [
+      "n",
+      "a",
+      "i",
+      "b",
+      "o",
+      "lj",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 15,
+    "count": 22,
+    "mean_gain": 2.872
+  },
+  {
+    "word": "настоящего",
+    "phones": [
+      "n",
+      "a",
+      "s",
+      "t",
+      "o",
+      "j",
+      "a",
+      "sch",
+      "e",
+      "v",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.283
+  },
+  {
+    "word": "настоящее",
+    "phones": [
+      "n",
+      "a",
+      "s",
+      "t",
+      "o",
+      "j",
+      "a",
+      "sch",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.176
+  },
+  {
+    "word": "настроением",
+    "phones": [
+      "n",
+      "a",
+      "s",
+      "t",
+      "r",
+      "o",
+      "j",
+      "i",
+      "nj",
+      "i",
+      "j",
+      "e",
+      "m"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 1.354
+  },
+  {
+    "word": "находил",
+    "phones": [
+      "n",
+      "a",
+      "h",
+      "a",
+      "dj",
+      "i",
+      "l"
+    ],
+    "wins": 7,
+    "count": 7,
+    "mean_gain": 6.561
+  },
+  {
+    "word": "находился",
+    "phones": [
+      "n",
+      "a",
+      "h",
+      "a",
+      "dj",
+      "i",
+      "l",
+      "sj",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 0.444
+  },
+  {
+    "word": "небрежно",
+    "phones": [
+      "nj",
+      "e",
+      "b",
+      "rj",
+      "e",
+      "zh",
+      "n",
+      "a"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 5.224
+  },
+  {
+    "word": "невесту",
+    "phones": [
+      "nj",
+      "i",
+      "vj",
+      "e",
+      "s",
+      "t",
+      "u"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.455
+  },
+  {
+    "word": "невинной",
+    "phones": [
+      "nj",
+      "i",
+      "vj",
+      "i",
+      "n",
+      "n",
+      "o",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.087
+  },
+  {
+    "word": "невинный",
+    "phones": [
+      "nj",
+      "i",
+      "vj",
+      "i",
+      "n",
+      "n",
+      "y",
+      "j"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 2.957
+  },
+  {
+    "word": "невозможно",
+    "phones": [
+      "nj",
+      "e",
+      "v",
+      "o",
+      "z",
+      "m",
+      "o",
+      "zh",
+      "n",
+      "a"
+    ],
+    "wins": 10,
+    "count": 13,
+    "mean_gain": 10.504
+  },
+  {
+    "word": "неделе",
+    "phones": [
+      "nj",
+      "i",
+      "dj",
+      "e",
+      "lj",
+      "e"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 6.218
+  },
+  {
+    "word": "недели",
+    "phones": [
+      "nj",
+      "i",
+      "dj",
+      "e",
+      "lj",
+      "i"
+    ],
+    "wins": 6,
+    "count": 10,
+    "mean_gain": 0.205
+  },
+  {
+    "word": "незаметно",
+    "phones": [
+      "nj",
+      "i",
+      "z",
+      "a",
+      "mj",
+      "e",
+      "t",
+      "n",
+      "o"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 6.777
+  },
+  {
+    "word": "нездорова",
+    "phones": [
+      "nj",
+      "e",
+      "z",
+      "d",
+      "a",
+      "r",
+      "o",
+      "v",
+      "a"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 16.885
+  },
+  {
+    "word": "неизбежно",
+    "phones": [
+      "nj",
+      "i",
+      "i",
+      "z",
+      "bj",
+      "e",
+      "zh",
+      "n",
+      "o"
+    ],
+    "wins": 10,
+    "count": 10,
+    "mean_gain": 5.193
+  },
+  {
+    "word": "некоторого",
+    "phones": [
+      "nj",
+      "e",
+      "k",
+      "a",
+      "t",
+      "o",
+      "r",
+      "o",
+      "v",
+      "o"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 4.752
+  },
+  {
+    "word": "некоторой",
+    "phones": [
+      "nj",
+      "e",
+      "k",
+      "a",
+      "t",
+      "o",
+      "r",
+      "o",
+      "j"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 7.634
+  },
+  {
+    "word": "некоторые",
+    "phones": [
+      "nj",
+      "e",
+      "k",
+      "a",
+      "t",
+      "o",
+      "r",
+      "y",
+      "j",
+      "e"
+    ],
+    "wins": 13,
+    "count": 19,
+    "mean_gain": 3.051
+  },
+  {
+    "word": "некоторых",
+    "phones": [
+      "nj",
+      "e",
+      "k",
+      "a",
+      "t",
+      "o",
+      "r",
+      "y",
+      "h"
+    ],
+    "wins": 7,
+    "count": 8,
+    "mean_gain": 8.973
+  },
+  {
+    "word": "неловко",
+    "phones": [
+      "nj",
+      "e",
+      "l",
+      "o",
+      "f",
+      "k",
+      "a"
+    ],
+    "wins": 7,
+    "count": 8,
+    "mean_gain": 8.959
+  },
+  {
+    "word": "немецки",
+    "phones": [
+      "nj",
+      "i",
+      "mj",
+      "e",
+      "ts",
+      "kj",
+      "i"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 3.088
+  },
+  {
+    "word": "немного",
+    "phones": [
+      "nj",
+      "i",
+      "m",
+      "n",
+      "o",
+      "g",
+      "o"
+    ],
+    "wins": 20,
+    "count": 33,
+    "mean_gain": 0.922
+  },
+  {
+    "word": "ненавидеть",
+    "phones": [
+      "nj",
+      "e",
+      "n",
+      "a",
+      "vj",
+      "i",
+      "dj",
+      "i",
+      "tj"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 15.731
+  },
+  {
+    "word": "необходимо",
+    "phones": [
+      "nj",
+      "e",
+      "o",
+      "p",
+      "h",
+      "o",
+      "dj",
+      "i",
+      "m",
+      "a"
+    ],
+    "wins": 12,
+    "count": 19,
+    "mean_gain": 2.436
+  },
+  {
+    "word": "неожиданно",
+    "phones": [
+      "nj",
+      "e",
+      "a",
+      "zh",
+      "y",
+      "d",
+      "a",
+      "n",
+      "n",
+      "o"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 1.64
+  },
+  {
+    "word": "неожиданно",
+    "phones": [
+      "nj",
+      "e",
+      "o",
+      "zh",
+      "y",
+      "d",
+      "a",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 8.915
+  },
+  {
+    "word": "непонимание",
+    "phones": [
+      "nj",
+      "i",
+      "p",
+      "o",
+      "nj",
+      "i",
+      "m",
+      "a",
+      "nj",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 3.088
+  },
+  {
+    "word": "непосредственно",
+    "phones": [
+      "nj",
+      "e",
+      "p",
+      "o",
+      "s",
+      "rj",
+      "e",
+      "t",
+      "s",
+      "t",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 15.564
+  },
+  {
+    "word": "неправда",
+    "phones": [
+      "nj",
+      "i",
+      "p",
+      "r",
+      "a",
+      "v",
+      "d",
+      "a"
+    ],
+    "wins": 6,
+    "count": 9,
+    "mean_gain": 4.474
+  },
+  {
+    "word": "несмотря",
+    "phones": [
+      "nj",
+      "i",
+      "s",
+      "m",
+      "o",
+      "t",
+      "rj",
+      "a"
+    ],
+    "wins": 20,
+    "count": 32,
+    "mean_gain": 0.967
+  },
+  {
+    "word": "несомненно",
+    "phones": [
+      "nj",
+      "i",
+      "s",
+      "o",
+      "m",
+      "nj",
+      "e",
+      "n",
+      "n",
+      "o"
+    ],
+    "wins": 7,
+    "count": 8,
+    "mean_gain": 4.157
+  },
+  {
+    "word": "несомненно",
+    "phones": [
+      "nj",
+      "e",
+      "s",
+      "a",
+      "m",
+      "nj",
+      "e",
+      "n",
+      "n",
+      "o"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 4.332
+  },
+  {
+    "word": "несомненно",
+    "phones": [
+      "nj",
+      "e",
+      "s",
+      "o",
+      "m",
+      "nj",
+      "e",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 11.503
+  },
+  {
+    "word": "нести",
+    "phones": [
+      "nj",
+      "i",
+      "s",
+      "tj",
+      "i"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 2.85
+  },
+  {
+    "word": "несут",
+    "phones": [
+      "nj",
+      "i",
+      "s",
+      "u",
+      "t"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 7.609
+  },
+  {
+    "word": "нехорошо",
+    "phones": [
+      "nj",
+      "i",
+      "h",
+      "o",
+      "r",
+      "o",
+      "sh",
+      "o"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 7.389
+  },
+  {
+    "word": "нечто",
+    "phones": [
+      "nj",
+      "e",
+      "ch",
+      "t",
+      "a"
+    ],
+    "wins": 8,
+    "count": 13,
+    "mean_gain": 7.306
+  },
+  {
+    "word": "никогда",
+    "phones": [
+      "nj",
+      "i",
+      "k",
+      "a",
+      "g",
+      "d",
+      "a"
+    ],
+    "wins": 68,
+    "count": 112,
+    "mean_gain": 1.421
+  },
+  {
+    "word": "николаевна",
+    "phones": [
+      "nj",
+      "i",
+      "k",
+      "a",
+      "l",
+      "a",
+      "j",
+      "e",
+      "v",
+      "n",
+      "a"
+    ],
+    "wins": 11,
+    "count": 16,
+    "mean_gain": 1.243
+  },
+  {
+    "word": "никоныч",
+    "phones": [
+      "nj",
+      "i",
+      "k",
+      "a",
+      "n",
+      "y",
+      "ch"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 1.82
+  },
+  {
+    "word": "ногам",
+    "phones": [
+      "n",
+      "a",
+      "g",
+      "a",
+      "m"
+    ],
+    "wins": 9,
+    "count": 11,
+    "mean_gain": 9.492
+  },
+  {
+    "word": "ночей",
+    "phones": [
+      "n",
+      "o",
+      "ch",
+      "i",
+      "j"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 6.84
+  },
+  {
+    "word": "об",
+    "phones": [
+      "o",
+      "b"
+    ],
+    "wins": 77,
+    "count": 103,
+    "mean_gain": 15.199
+  },
+  {
+    "word": "обед",
+    "phones": [
+      "a",
+      "bj",
+      "e",
+      "t"
+    ],
+    "wins": 11,
+    "count": 12,
+    "mean_gain": 8.1
+  },
+  {
+    "word": "обеда",
+    "phones": [
+      "a",
+      "bj",
+      "e",
+      "d",
+      "a"
+    ],
+    "wins": 13,
+    "count": 13,
+    "mean_gain": 7.637
+  },
+  {
+    "word": "обедать",
+    "phones": [
+      "a",
+      "bj",
+      "e",
+      "d",
+      "a",
+      "tj"
+    ],
+    "wins": 7,
+    "count": 9,
+    "mean_gain": 4.893
+  },
+  {
+    "word": "обеими",
+    "phones": [
+      "a",
+      "bj",
+      "e",
+      "i",
+      "mj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 3.098
+  },
+  {
+    "word": "обеими",
+    "phones": [
+      "o",
+      "bj",
+      "i",
+      "i",
+      "mj",
+      "i"
+    ],
+    "wins": 6,
+    "count": 6,
+    "mean_gain": 6.098
+  },
+  {
+    "word": "обеих",
+    "phones": [
+      "o",
+      "bj",
+      "i",
+      "i",
+      "h"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 6.545
+  },
+  {
+    "word": "обещали",
+    "phones": [
+      "a",
+      "bj",
+      "e",
+      "sch",
+      "a",
+      "lj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 3.016
+  },
+  {
+    "word": "общей",
+    "phones": [
+      "o",
+      "p",
+      "sch",
+      "i",
+      "j"
+    ],
+    "wins": 7,
+    "count": 8,
+    "mean_gain": 12.454
+  },
+  {
+    "word": "объективные",
+    "phones": [
+      "o",
+      "b",
+      "j",
+      "i",
+      "k",
+      "tj",
+      "i",
+      "v",
+      "n",
+      "y",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 13.986
+  },
+  {
+    "word": "обыкновению",
+    "phones": [
+      "o",
+      "b",
+      "y",
+      "k",
+      "n",
+      "a",
+      "vj",
+      "e",
+      "nj",
+      "i",
+      "j",
+      "u"
+    ],
+    "wins": 9,
+    "count": 14,
+    "mean_gain": 2.438
+  },
+  {
+    "word": "обыкновенно",
+    "phones": [
+      "o",
+      "b",
+      "y",
+      "k",
+      "n",
+      "a",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "o"
+    ],
+    "wins": 15,
+    "count": 23,
+    "mean_gain": 2.741
+  },
+  {
+    "word": "обыкновенно",
+    "phones": [
+      "o",
+      "b",
+      "y",
+      "k",
+      "n",
+      "o",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 14,
+    "count": 23,
+    "mean_gain": 1.439
+  },
+  {
+    "word": "обязанностей",
+    "phones": [
+      "o",
+      "bj",
+      "a",
+      "z",
+      "a",
+      "n",
+      "n",
+      "o",
+      "s",
+      "tj",
+      "i",
+      "j"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.266
+  },
+  {
+    "word": "обязанность",
+    "phones": [
+      "o",
+      "bj",
+      "a",
+      "z",
+      "a",
+      "n",
+      "n",
+      "a",
+      "s",
+      "tj"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 0.13
+  },
+  {
+    "word": "одет",
+    "phones": [
+      "a",
+      "dj",
+      "e",
+      "t"
+    ],
+    "wins": 7,
+    "count": 9,
+    "mean_gain": 5.553
+  },
+  {
+    "word": "оказывается",
+    "phones": [
+      "a",
+      "k",
+      "a",
+      "z",
+      "y",
+      "v",
+      "a",
+      "j",
+      "e",
+      "ts",
+      "a"
+    ],
+    "wins": 7,
+    "count": 11,
+    "mean_gain": 1.905
+  },
+  {
+    "word": "окончательно",
+    "phones": [
+      "a",
+      "k",
+      "o",
+      "n",
+      "ch",
+      "a",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "o"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 8.158
+  },
+  {
+    "word": "окончательно",
+    "phones": [
+      "o",
+      "k",
+      "a",
+      "n",
+      "ch",
+      "a",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "o"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 5.946
+  },
+  {
+    "word": "ольге",
+    "phones": [
+      "o",
+      "lj",
+      "gj",
+      "i"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 4.096
+  },
+  {
+    "word": "оне",
+    "phones": [
+      "a",
+      "nj",
+      "e"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 10.129
+  },
+  {
+    "word": "опять",
+    "phones": [
+      "a",
+      "pj",
+      "a",
+      "tj"
+    ],
+    "wins": 89,
+    "count": 137,
+    "mean_gain": 5.147
+  },
+  {
+    "word": "осень",
+    "phones": [
+      "o",
+      "sj",
+      "i",
+      "nj"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 9.733
+  },
+  {
+    "word": "остановиться",
+    "phones": [
+      "a",
+      "s",
+      "t",
+      "a",
+      "n",
+      "o",
+      "vj",
+      "i",
+      "ts",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 8.725
+  },
+  {
+    "word": "ответил",
+    "phones": [
+      "a",
+      "t",
+      "vj",
+      "e",
+      "tj",
+      "i",
+      "l"
+    ],
+    "wins": 7,
+    "count": 8,
+    "mean_gain": 3.903
+  },
+  {
+    "word": "ответила",
+    "phones": [
+      "a",
+      "t",
+      "vj",
+      "e",
+      "tj",
+      "i",
+      "l",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 1.889
+  },
+  {
+    "word": "отворилась",
+    "phones": [
+      "a",
+      "t",
+      "v",
+      "o",
+      "rj",
+      "i",
+      "l",
+      "a",
+      "sj"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 2.71
+  },
+  {
+    "word": "отвращение",
+    "phones": [
+      "o",
+      "t",
+      "v",
+      "r",
+      "a",
+      "sch",
+      "i",
+      "nj",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 3.607
+  },
+  {
+    "word": "отдохнуть",
+    "phones": [
+      "o",
+      "d",
+      "d",
+      "a",
+      "h",
+      "n",
+      "u",
+      "tj"
+    ],
+    "wins": 7,
+    "count": 10,
+    "mean_gain": 3.003
+  },
+  {
+    "word": "откровенно",
+    "phones": [
+      "o",
+      "t",
+      "k",
+      "r",
+      "o",
+      "vj",
+      "e",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.331
+  },
+  {
+    "word": "отлично",
+    "phones": [
+      "a",
+      "t",
+      "lj",
+      "i",
+      "ch",
+      "n",
+      "o"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 3.4
+  },
+  {
+    "word": "отставной",
+    "phones": [
+      "a",
+      "t",
+      "s",
+      "t",
+      "a",
+      "v",
+      "n",
+      "o",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 6.242
+  },
+  {
+    "word": "отчасти",
+    "phones": [
+      "a",
+      "t",
+      "ch",
+      "a",
+      "s",
+      "tj",
+      "i"
+    ],
+    "wins": 7,
+    "count": 10,
+    "mean_gain": 5.088
+  },
+  {
+    "word": "офицеров",
+    "phones": [
+      "a",
+      "fj",
+      "i",
+      "ts",
+      "e",
+      "r",
+      "o",
+      "f"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.712
+  },
+  {
+    "word": "охотник",
+    "phones": [
+      "a",
+      "h",
+      "o",
+      "t",
+      "nj",
+      "i",
+      "k"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 6.752
+  },
+  {
+    "word": "охоты",
+    "phones": [
+      "a",
+      "h",
+      "o",
+      "t",
+      "y"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 4.349
+  },
+  {
+    "word": "оценки",
+    "phones": [
+      "a",
+      "ts",
+      "e",
+      "n",
+      "kj",
+      "i"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 1.101
+  },
+  {
+    "word": "очевидно",
+    "phones": [
+      "o",
+      "ch",
+      "i",
+      "vj",
+      "i",
+      "d",
+      "n",
+      "o"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 3.856
+  },
+  {
+    "word": "очей",
+    "phones": [
+      "a",
+      "ch",
+      "e",
+      "j"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 2.603
+  },
+  {
+    "word": "очередь",
+    "phones": [
+      "o",
+      "ch",
+      "e",
+      "rj",
+      "i",
+      "tj"
+    ],
+    "wins": 6,
+    "count": 9,
+    "mean_gain": 2.675
+  },
+  {
+    "word": "очутился",
+    "phones": [
+      "a",
+      "ch",
+      "u",
+      "tj",
+      "i",
+      "l",
+      "sj",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.016
+  },
+  {
+    "word": "ошибся",
+    "phones": [
+      "a",
+      "sh",
+      "y",
+      "p",
+      "sj",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.018
+  },
+  {
+    "word": "певец",
+    "phones": [
+      "pj",
+      "i",
+      "vj",
+      "e",
+      "ts"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 4.038
+  },
+  {
+    "word": "перебил",
+    "phones": [
+      "pj",
+      "i",
+      "rj",
+      "e",
+      "bj",
+      "i",
+      "l"
+    ],
+    "wins": 10,
+    "count": 13,
+    "mean_gain": 2.066
+  },
+  {
+    "word": "перебил",
+    "phones": [
+      "pj",
+      "e",
+      "rj",
+      "i",
+      "bj",
+      "i",
+      "l"
+    ],
+    "wins": 9,
+    "count": 13,
+    "mean_gain": 1.291
+  },
+  {
+    "word": "перебила",
+    "phones": [
+      "pj",
+      "i",
+      "rj",
+      "e",
+      "bj",
+      "i",
+      "l",
+      "a"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 1.953
+  },
+  {
+    "word": "передней",
+    "phones": [
+      "pj",
+      "i",
+      "rj",
+      "e",
+      "d",
+      "nj",
+      "e",
+      "j"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 1.342
+  },
+  {
+    "word": "передней",
+    "phones": [
+      "pj",
+      "e",
+      "rj",
+      "e",
+      "d",
+      "nj",
+      "i",
+      "j"
+    ],
+    "wins": 7,
+    "count": 7,
+    "mean_gain": 5.876
+  },
+  {
+    "word": "переднюю",
+    "phones": [
+      "pj",
+      "e",
+      "rj",
+      "i",
+      "d",
+      "nj",
+      "u",
+      "j",
+      "u"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 2.004
+  },
+  {
+    "word": "перенес",
+    "phones": [
+      "pj",
+      "i",
+      "rj",
+      "e",
+      "nj",
+      "e",
+      "s"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 1.778
+  },
+  {
+    "word": "перенес",
+    "phones": [
+      "pj",
+      "e",
+      "rj",
+      "i",
+      "nj",
+      "e",
+      "s"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 2.856
+  },
+  {
+    "word": "перестали",
+    "phones": [
+      "pj",
+      "e",
+      "rj",
+      "i",
+      "s",
+      "t",
+      "a",
+      "lj",
+      "i"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 0.334
+  },
+  {
+    "word": "перестань",
+    "phones": [
+      "pj",
+      "i",
+      "rj",
+      "e",
+      "s",
+      "t",
+      "a",
+      "nj"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 17.852
+  },
+  {
+    "word": "переход",
+    "phones": [
+      "pj",
+      "e",
+      "rj",
+      "i",
+      "h",
+      "o",
+      "t"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 5.175
+  },
+  {
+    "word": "петербург",
+    "phones": [
+      "pj",
+      "i",
+      "tj",
+      "e",
+      "r",
+      "b",
+      "u",
+      "r",
+      "k"
+    ],
+    "wins": 6,
+    "count": 10,
+    "mean_gain": 0.643
+  },
+  {
+    "word": "печально",
+    "phones": [
+      "pj",
+      "e",
+      "ch",
+      "a",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 11.714
+  },
+  {
+    "word": "печальное",
+    "phones": [
+      "pj",
+      "i",
+      "ch",
+      "a",
+      "lj",
+      "n",
+      "o",
+      "j",
+      "e"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 2.672
+  },
+  {
+    "word": "печальной",
+    "phones": [
+      "pj",
+      "i",
+      "ch",
+      "a",
+      "lj",
+      "n",
+      "o",
+      "j"
+    ],
+    "wins": 8,
+    "count": 10,
+    "mean_gain": 5.071
+  },
+  {
+    "word": "печальный",
+    "phones": [
+      "pj",
+      "i",
+      "ch",
+      "a",
+      "lj",
+      "n",
+      "y",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 6.346
+  },
+  {
+    "word": "печальных",
+    "phones": [
+      "pj",
+      "i",
+      "ch",
+      "a",
+      "lj",
+      "n",
+      "y",
+      "h"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 7.5
+  },
+  {
+    "word": "пистолет",
+    "phones": [
+      "pj",
+      "i",
+      "s",
+      "t",
+      "a",
+      "lj",
+      "e",
+      "t"
+    ],
+    "wins": 14,
+    "count": 16,
+    "mean_gain": 10.515
+  },
+  {
+    "word": "пистолета",
+    "phones": [
+      "pj",
+      "i",
+      "s",
+      "t",
+      "a",
+      "lj",
+      "e",
+      "t",
+      "a"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 17.391
+  },
+  {
+    "word": "поверьте",
+    "phones": [
+      "p",
+      "o",
+      "vj",
+      "e",
+      "rj",
+      "tj",
+      "i"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 2.645
+  },
+  {
+    "word": "подошел",
+    "phones": [
+      "p",
+      "o",
+      "d",
+      "a",
+      "sh",
+      "e",
+      "l"
+    ],
+    "wins": 20,
+    "count": 27,
+    "mean_gain": 2.842
+  },
+  {
+    "word": "подошла",
+    "phones": [
+      "p",
+      "o",
+      "d",
+      "a",
+      "sh",
+      "l",
+      "a"
+    ],
+    "wins": 7,
+    "count": 8,
+    "mean_gain": 6.256
+  },
+  {
+    "word": "подошли",
+    "phones": [
+      "p",
+      "o",
+      "d",
+      "a",
+      "sh",
+      "lj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 5.317
+  },
+  {
+    "word": "пожал",
+    "phones": [
+      "p",
+      "a",
+      "zh",
+      "a",
+      "l"
+    ],
+    "wins": 6,
+    "count": 9,
+    "mean_gain": 3.872
+  },
+  {
+    "word": "познания",
+    "phones": [
+      "p",
+      "a",
+      "z",
+      "n",
+      "a",
+      "nj",
+      "i",
+      "j",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 5.757
+  },
+  {
+    "word": "полей",
+    "phones": [
+      "p",
+      "o",
+      "lj",
+      "i",
+      "j"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 4.398
+  },
+  {
+    "word": "политике",
+    "phones": [
+      "p",
+      "o",
+      "lj",
+      "i",
+      "tj",
+      "i",
+      "kj",
+      "i"
+    ],
+    "wins": 8,
+    "count": 11,
+    "mean_gain": 15.234
+  },
+  {
+    "word": "политическую",
+    "phones": [
+      "p",
+      "o",
+      "lj",
+      "i",
+      "tj",
+      "i",
+      "ch",
+      "i",
+      "s",
+      "k",
+      "u",
+      "j",
+      "u"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.726
+  },
+  {
+    "word": "полтора",
+    "phones": [
+      "p",
+      "o",
+      "l",
+      "t",
+      "a",
+      "r",
+      "a"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 7.38
+  },
+  {
+    "word": "понятно",
+    "phones": [
+      "p",
+      "o",
+      "nj",
+      "a",
+      "t",
+      "n",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 11.471
+  },
+  {
+    "word": "пора",
+    "phones": [
+      "p",
+      "a",
+      "r",
+      "a"
+    ],
+    "wins": 28,
+    "count": 43,
+    "mean_gain": 4.997
+  },
+  {
+    "word": "поразительно",
+    "phones": [
+      "p",
+      "a",
+      "r",
+      "a",
+      "zj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "o"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 0.763
+  },
+  {
+    "word": "порог",
+    "phones": [
+      "p",
+      "a",
+      "r",
+      "o",
+      "k"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.288
+  },
+  {
+    "word": "пороге",
+    "phones": [
+      "p",
+      "o",
+      "r",
+      "o",
+      "gj",
+      "i"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 2.904
+  },
+  {
+    "word": "порой",
+    "phones": [
+      "p",
+      "a",
+      "r",
+      "o",
+      "j"
+    ],
+    "wins": 8,
+    "count": 10,
+    "mean_gain": 9.402
+  },
+  {
+    "word": "порывы",
+    "phones": [
+      "p",
+      "a",
+      "r",
+      "y",
+      "v",
+      "y"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 5.941
+  },
+  {
+    "word": "порядке",
+    "phones": [
+      "p",
+      "o",
+      "rj",
+      "a",
+      "t",
+      "kj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.87
+  },
+  {
+    "word": "порядочно",
+    "phones": [
+      "p",
+      "o",
+      "rj",
+      "a",
+      "d",
+      "o",
+      "ch",
+      "n",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 6.292
+  },
+  {
+    "word": "поскорей",
+    "phones": [
+      "p",
+      "o",
+      "s",
+      "k",
+      "a",
+      "rj",
+      "e",
+      "j"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 3.363
+  },
+  {
+    "word": "поспешно",
+    "phones": [
+      "p",
+      "o",
+      "s",
+      "pj",
+      "e",
+      "sh",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 11.021
+  },
+  {
+    "word": "посреди",
+    "phones": [
+      "p",
+      "o",
+      "s",
+      "rj",
+      "i",
+      "dj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.992
+  },
+  {
+    "word": "постоянно",
+    "phones": [
+      "p",
+      "o",
+      "s",
+      "t",
+      "o",
+      "j",
+      "a",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 9,
+    "count": 14,
+    "mean_gain": 4.568
+  },
+  {
+    "word": "потерял",
+    "phones": [
+      "p",
+      "a",
+      "tj",
+      "e",
+      "rj",
+      "a",
+      "l"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.21
+  },
+  {
+    "word": "поэзии",
+    "phones": [
+      "p",
+      "o",
+      "i",
+      "zj",
+      "i",
+      "i"
+    ],
+    "wins": 8,
+    "count": 13,
+    "mean_gain": 21.159
+  },
+  {
+    "word": "поэта",
+    "phones": [
+      "p",
+      "a",
+      "e",
+      "t",
+      "a"
+    ],
+    "wins": 15,
+    "count": 18,
+    "mean_gain": 18.242
+  },
+  {
+    "word": "поэтом",
+    "phones": [
+      "p",
+      "a",
+      "e",
+      "t",
+      "o",
+      "m"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 29.445
+  },
+  {
+    "word": "правительство",
+    "phones": [
+      "p",
+      "r",
+      "a",
+      "vj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "s",
+      "t",
+      "v",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 4.126
+  },
+  {
+    "word": "правовые",
+    "phones": [
+      "p",
+      "r",
+      "a",
+      "v",
+      "o",
+      "v",
+      "y",
+      "j",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.044
+  },
+  {
+    "word": "предо",
+    "phones": [
+      "p",
+      "rj",
+      "e",
+      "d",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 4.987
+  },
+  {
+    "word": "представителей",
+    "phones": [
+      "p",
+      "rj",
+      "e",
+      "t",
+      "s",
+      "t",
+      "a",
+      "vj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "i",
+      "j"
+    ],
+    "wins": 6,
+    "count": 6,
+    "mean_gain": 8.622
+  },
+  {
+    "word": "прекрасно",
+    "phones": [
+      "p",
+      "rj",
+      "e",
+      "k",
+      "r",
+      "a",
+      "s",
+      "n",
+      "a"
+    ],
+    "wins": 6,
+    "count": 10,
+    "mean_gain": 4.187
+  },
+  {
+    "word": "привести",
+    "phones": [
+      "p",
+      "rj",
+      "i",
+      "vj",
+      "i",
+      "s",
+      "tj",
+      "i"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 9.608
+  },
+  {
+    "word": "привычке",
+    "phones": [
+      "p",
+      "rj",
+      "i",
+      "v",
+      "y",
+      "ch",
+      "kj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 3.005
+  },
+  {
+    "word": "принципиально",
+    "phones": [
+      "p",
+      "rj",
+      "i",
+      "n",
+      "ts",
+      "y",
+      "pj",
+      "i",
+      "a",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 14.508
+  },
+  {
+    "word": "пристально",
+    "phones": [
+      "p",
+      "rj",
+      "i",
+      "s",
+      "t",
+      "a",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 10,
+    "count": 14,
+    "mean_gain": 8.557
+  },
+  {
+    "word": "приходил",
+    "phones": [
+      "p",
+      "rj",
+      "i",
+      "h",
+      "a",
+      "dj",
+      "i",
+      "l"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 4.322
+  },
+  {
+    "word": "приходило",
+    "phones": [
+      "p",
+      "rj",
+      "i",
+      "h",
+      "a",
+      "dj",
+      "i",
+      "l",
+      "o"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 4.643
+  },
+  {
+    "word": "причине",
+    "phones": [
+      "p",
+      "rj",
+      "i",
+      "ch",
+      "i",
+      "nj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 0.55
+  },
+  {
+    "word": "продолжал",
+    "phones": [
+      "p",
+      "r",
+      "o",
+      "d",
+      "a",
+      "l",
+      "zh",
+      "a",
+      "l"
+    ],
+    "wins": 33,
+    "count": 47,
+    "mean_gain": 4.445
+  },
+  {
+    "word": "произошло",
+    "phones": [
+      "p",
+      "r",
+      "o",
+      "i",
+      "z",
+      "a",
+      "sh",
+      "l",
+      "o"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 0.917
+  },
+  {
+    "word": "промолвила",
+    "phones": [
+      "p",
+      "r",
+      "o",
+      "m",
+      "a",
+      "l",
+      "vj",
+      "i",
+      "l",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.194
+  },
+  {
+    "word": "пропало",
+    "phones": [
+      "p",
+      "r",
+      "o",
+      "p",
+      "a",
+      "l",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 3.414
+  },
+  {
+    "word": "просить",
+    "phones": [
+      "p",
+      "r",
+      "a",
+      "sj",
+      "i",
+      "tj"
+    ],
+    "wins": 7,
+    "count": 11,
+    "mean_gain": 1.002
+  },
+  {
+    "word": "прости",
+    "phones": [
+      "p",
+      "r",
+      "a",
+      "s",
+      "tj",
+      "i"
+    ],
+    "wins": 8,
+    "count": 13,
+    "mean_gain": 3.584
+  },
+  {
+    "word": "противоречие",
+    "phones": [
+      "p",
+      "r",
+      "a",
+      "tj",
+      "i",
+      "v",
+      "o",
+      "rj",
+      "e",
+      "ch",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 1.092
+  },
+  {
+    "word": "процесс",
+    "phones": [
+      "p",
+      "r",
+      "a",
+      "ts",
+      "e",
+      "s",
+      "s"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.277
+  },
+  {
+    "word": "прощайте",
+    "phones": [
+      "p",
+      "r",
+      "o",
+      "sch",
+      "a",
+      "j",
+      "tj",
+      "i"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 1.623
+  },
+  {
+    "word": "прощения",
+    "phones": [
+      "p",
+      "r",
+      "o",
+      "sch",
+      "i",
+      "nj",
+      "i",
+      "j",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 1.955
+  },
+  {
+    "word": "радость",
+    "phones": [
+      "r",
+      "a",
+      "d",
+      "a",
+      "s",
+      "tj"
+    ],
+    "wins": 6,
+    "count": 10,
+    "mean_gain": 1.162
+  },
+  {
+    "word": "рассеянно",
+    "phones": [
+      "r",
+      "a",
+      "s",
+      "sj",
+      "i",
+      "j",
+      "a",
+      "n",
+      "n",
+      "o"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 4.999
+  },
+  {
+    "word": "рассеянно",
+    "phones": [
+      "r",
+      "a",
+      "s",
+      "sj",
+      "e",
+      "j",
+      "a",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 13.211
+  },
+  {
+    "word": "ребенка",
+    "phones": [
+      "rj",
+      "i",
+      "bj",
+      "e",
+      "n",
+      "k",
+      "a"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 1.108
+  },
+  {
+    "word": "религиозное",
+    "phones": [
+      "rj",
+      "e",
+      "lj",
+      "i",
+      "gj",
+      "i",
+      "o",
+      "z",
+      "n",
+      "a",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.305
+  },
+  {
+    "word": "речей",
+    "phones": [
+      "rj",
+      "i",
+      "ch",
+      "e",
+      "j"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 6.934
+  },
+  {
+    "word": "решилась",
+    "phones": [
+      "rj",
+      "i",
+      "sh",
+      "y",
+      "l",
+      "a",
+      "sj"
+    ],
+    "wins": 6,
+    "count": 9,
+    "mean_gain": 0.294
+  },
+  {
+    "word": "робко",
+    "phones": [
+      "r",
+      "o",
+      "p",
+      "k",
+      "a"
+    ],
+    "wins": 7,
+    "count": 8,
+    "mean_gain": 18.289
+  },
+  {
+    "word": "родилась",
+    "phones": [
+      "r",
+      "a",
+      "dj",
+      "i",
+      "l",
+      "a",
+      "sj"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 4.056
+  },
+  {
+    "word": "родителей",
+    "phones": [
+      "r",
+      "a",
+      "dj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "e",
+      "j"
+    ],
+    "wins": 7,
+    "count": 9,
+    "mean_gain": 2.103
+  },
+  {
+    "word": "родителей",
+    "phones": [
+      "r",
+      "o",
+      "dj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "i",
+      "j"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 2.353
+  },
+  {
+    "word": "родители",
+    "phones": [
+      "r",
+      "o",
+      "dj",
+      "i",
+      "tj",
+      "i",
+      "lj",
+      "i"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.274
+  },
+  {
+    "word": "роковой",
+    "phones": [
+      "r",
+      "o",
+      "k",
+      "a",
+      "v",
+      "o",
+      "j"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 8.226
+  },
+  {
+    "word": "роман",
+    "phones": [
+      "r",
+      "a",
+      "m",
+      "a",
+      "n"
+    ],
+    "wins": 11,
+    "count": 17,
+    "mean_gain": 2.876
+  },
+  {
+    "word": "романа",
+    "phones": [
+      "r",
+      "a",
+      "m",
+      "a",
+      "n",
+      "a"
+    ],
+    "wins": 12,
+    "count": 13,
+    "mean_gain": 5.568
+  },
+  {
+    "word": "рублей",
+    "phones": [
+      "r",
+      "u",
+      "b",
+      "lj",
+      "i",
+      "j"
+    ],
+    "wins": 6,
+    "count": 10,
+    "mean_gain": 1.692
+  },
+  {
+    "word": "ручке",
+    "phones": [
+      "r",
+      "u",
+      "ch",
+      "kj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 1.236
+  },
+  {
+    "word": "своей",
+    "phones": [
+      "s",
+      "v",
+      "o",
+      "j",
+      "i",
+      "j"
+    ],
+    "wins": 138,
+    "count": 195,
+    "mean_gain": 2.517
+  },
+  {
+    "word": "своею",
+    "phones": [
+      "s",
+      "v",
+      "o",
+      "j",
+      "i",
+      "j",
+      "u"
+    ],
+    "wins": 7,
+    "count": 11,
+    "mean_gain": 1.481
+  },
+  {
+    "word": "семи",
+    "phones": [
+      "sj",
+      "i",
+      "mj",
+      "i"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 1.789
+  },
+  {
+    "word": "сильно",
+    "phones": [
+      "sj",
+      "i",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 23,
+    "count": 29,
+    "mean_gain": 2.937
+  },
+  {
+    "word": "синей",
+    "phones": [
+      "sj",
+      "i",
+      "nj",
+      "i",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 1.458
+  },
+  {
+    "word": "сказано",
+    "phones": [
+      "s",
+      "k",
+      "a",
+      "z",
+      "a",
+      "n",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 0.772
+  },
+  {
+    "word": "скорее",
+    "phones": [
+      "s",
+      "k",
+      "a",
+      "rj",
+      "e",
+      "j",
+      "e"
+    ],
+    "wins": 10,
+    "count": 16,
+    "mean_gain": 1.27
+  },
+  {
+    "word": "скорей",
+    "phones": [
+      "s",
+      "k",
+      "a",
+      "rj",
+      "e",
+      "j"
+    ],
+    "wins": 10,
+    "count": 13,
+    "mean_gain": 8.123
+  },
+  {
+    "word": "скучно",
+    "phones": [
+      "s",
+      "k",
+      "u",
+      "sh",
+      "n",
+      "a"
+    ],
+    "wins": 15,
+    "count": 18,
+    "mean_gain": 8.546
+  },
+  {
+    "word": "следовательно",
+    "phones": [
+      "s",
+      "lj",
+      "e",
+      "d",
+      "o",
+      "v",
+      "a",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 11,
+    "count": 13,
+    "mean_gain": 19.805
+  },
+  {
+    "word": "случайно",
+    "phones": [
+      "s",
+      "l",
+      "u",
+      "ch",
+      "a",
+      "j",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 5.23
+  },
+  {
+    "word": "современное",
+    "phones": [
+      "s",
+      "a",
+      "v",
+      "rj",
+      "e",
+      "mj",
+      "e",
+      "n",
+      "n",
+      "o",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 0.412
+  },
+  {
+    "word": "согласен",
+    "phones": [
+      "s",
+      "a",
+      "g",
+      "l",
+      "a",
+      "sj",
+      "e",
+      "n"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 0.953
+  },
+  {
+    "word": "согласился",
+    "phones": [
+      "s",
+      "a",
+      "g",
+      "l",
+      "a",
+      "sj",
+      "i",
+      "l",
+      "sj",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 3.545
+  },
+  {
+    "word": "согласитесь",
+    "phones": [
+      "s",
+      "a",
+      "g",
+      "l",
+      "a",
+      "sj",
+      "i",
+      "tj",
+      "e",
+      "sj"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.613
+  },
+  {
+    "word": "содержания",
+    "phones": [
+      "s",
+      "a",
+      "dj",
+      "e",
+      "r",
+      "zh",
+      "a",
+      "nj",
+      "i",
+      "j",
+      "a"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 2.022
+  },
+  {
+    "word": "сознанию",
+    "phones": [
+      "s",
+      "a",
+      "z",
+      "n",
+      "a",
+      "nj",
+      "i",
+      "j",
+      "u"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.483
+  },
+  {
+    "word": "соловей",
+    "phones": [
+      "s",
+      "o",
+      "l",
+      "o",
+      "vj",
+      "i",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.753
+  },
+  {
+    "word": "сомнение",
+    "phones": [
+      "s",
+      "o",
+      "m",
+      "nj",
+      "i",
+      "nj",
+      "i",
+      "j",
+      "e"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 3.805
+  },
+  {
+    "word": "сомнения",
+    "phones": [
+      "s",
+      "o",
+      "m",
+      "nj",
+      "i",
+      "nj",
+      "i",
+      "j",
+      "a"
+    ],
+    "wins": 9,
+    "count": 13,
+    "mean_gain": 0.306
+  },
+  {
+    "word": "сосед",
+    "phones": [
+      "s",
+      "a",
+      "sj",
+      "e",
+      "t"
+    ],
+    "wins": 9,
+    "count": 9,
+    "mean_gain": 6.086
+  },
+  {
+    "word": "соседа",
+    "phones": [
+      "s",
+      "a",
+      "sj",
+      "e",
+      "d",
+      "a"
+    ],
+    "wins": 7,
+    "count": 8,
+    "mean_gain": 11.109
+  },
+  {
+    "word": "соседей",
+    "phones": [
+      "s",
+      "a",
+      "sj",
+      "e",
+      "dj",
+      "e",
+      "j"
+    ],
+    "wins": 6,
+    "count": 6,
+    "mean_gain": 6.734
+  },
+  {
+    "word": "социального",
+    "phones": [
+      "s",
+      "a",
+      "ts",
+      "y",
+      "a",
+      "lj",
+      "n",
+      "o",
+      "v",
+      "o"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 2.081
+  },
+  {
+    "word": "спокойно",
+    "phones": [
+      "s",
+      "p",
+      "o",
+      "k",
+      "o",
+      "j",
+      "n",
+      "a"
+    ],
+    "wins": 13,
+    "count": 18,
+    "mean_gain": 7.277
+  },
+  {
+    "word": "сравнительно",
+    "phones": [
+      "s",
+      "r",
+      "a",
+      "v",
+      "nj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 0.77
+  },
+  {
+    "word": "среде",
+    "phones": [
+      "s",
+      "rj",
+      "i",
+      "dj",
+      "e"
+    ],
+    "wins": 5,
+    "count": 8,
+    "mean_gain": 0.976
+  },
+  {
+    "word": "становятся",
+    "phones": [
+      "s",
+      "t",
+      "a",
+      "n",
+      "a",
+      "vj",
+      "a",
+      "ts",
+      "a"
+    ],
+    "wins": 6,
+    "count": 6,
+    "mean_gain": 8.699
+  },
+  {
+    "word": "степи",
+    "phones": [
+      "s",
+      "tj",
+      "i",
+      "pj",
+      "i"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 5.111
+  },
+  {
+    "word": "стихотворений",
+    "phones": [
+      "s",
+      "tj",
+      "i",
+      "h",
+      "o",
+      "t",
+      "v",
+      "o",
+      "rj",
+      "i",
+      "nj",
+      "i",
+      "j"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 4.835
+  },
+  {
+    "word": "стола",
+    "phones": [
+      "s",
+      "t",
+      "a",
+      "l",
+      "a"
+    ],
+    "wins": 15,
+    "count": 20,
+    "mean_gain": 4.643
+  },
+  {
+    "word": "столицы",
+    "phones": [
+      "s",
+      "t",
+      "a",
+      "lj",
+      "i",
+      "ts",
+      "y"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 7.247
+  },
+  {
+    "word": "столом",
+    "phones": [
+      "s",
+      "t",
+      "a",
+      "l",
+      "o",
+      "m"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 3.57
+  },
+  {
+    "word": "сторон",
+    "phones": [
+      "s",
+      "t",
+      "a",
+      "r",
+      "o",
+      "n"
+    ],
+    "wins": 9,
+    "count": 11,
+    "mean_gain": 6.328
+  },
+  {
+    "word": "сторона",
+    "phones": [
+      "s",
+      "t",
+      "a",
+      "r",
+      "o",
+      "n",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 3.103
+  },
+  {
+    "word": "сторона",
+    "phones": [
+      "s",
+      "t",
+      "o",
+      "r",
+      "a",
+      "n",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.31
+  },
+  {
+    "word": "стороне",
+    "phones": [
+      "s",
+      "t",
+      "a",
+      "r",
+      "o",
+      "nj",
+      "e"
+    ],
+    "wins": 11,
+    "count": 14,
+    "mean_gain": 4.334
+  },
+  {
+    "word": "странно",
+    "phones": [
+      "s",
+      "t",
+      "r",
+      "a",
+      "n",
+      "n",
+      "a"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 4.911
+  },
+  {
+    "word": "страстно",
+    "phones": [
+      "s",
+      "t",
+      "r",
+      "a",
+      "s",
+      "n",
+      "a"
+    ],
+    "wins": 8,
+    "count": 9,
+    "mean_gain": 16.452
+  },
+  {
+    "word": "тайно",
+    "phones": [
+      "t",
+      "a",
+      "j",
+      "n",
+      "a"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 7.321
+  },
+  {
+    "word": "такова",
+    "phones": [
+      "t",
+      "a",
+      "k",
+      "a",
+      "v",
+      "a"
+    ],
+    "wins": 6,
+    "count": 9,
+    "mean_gain": 15.933
+  },
+  {
+    "word": "тактике",
+    "phones": [
+      "t",
+      "a",
+      "k",
+      "tj",
+      "i",
+      "kj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 7.304
+  },
+  {
+    "word": "татьяне",
+    "phones": [
+      "t",
+      "a",
+      "tj",
+      "j",
+      "a",
+      "nj",
+      "i"
+    ],
+    "wins": 7,
+    "count": 9,
+    "mean_gain": 3.366
+  },
+  {
+    "word": "твоей",
+    "phones": [
+      "t",
+      "v",
+      "o",
+      "j",
+      "i",
+      "j"
+    ],
+    "wins": 8,
+    "count": 11,
+    "mean_gain": 0.464
+  },
+  {
+    "word": "темноте",
+    "phones": [
+      "tj",
+      "e",
+      "m",
+      "n",
+      "a",
+      "tj",
+      "e"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 4.26
+  },
+  {
+    "word": "тени",
+    "phones": [
+      "tj",
+      "i",
+      "nj",
+      "i"
+    ],
+    "wins": 14,
+    "count": 20,
+    "mean_gain": 9.393
+  },
+  {
+    "word": "тесно",
+    "phones": [
+      "tj",
+      "e",
+      "s",
+      "n",
+      "a"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 19.832
+  },
+  {
+    "word": "тимофеевна",
+    "phones": [
+      "tj",
+      "i",
+      "m",
+      "o",
+      "fj",
+      "i",
+      "j",
+      "e",
+      "v",
+      "n",
+      "a"
+    ],
+    "wins": 8,
+    "count": 8,
+    "mean_gain": 6.551
+  },
+  {
+    "word": "товарищей",
+    "phones": [
+      "t",
+      "o",
+      "v",
+      "a",
+      "rj",
+      "i",
+      "sch",
+      "i",
+      "j"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 10.948
+  },
+  {
+    "word": "толпа",
+    "phones": [
+      "t",
+      "a",
+      "l",
+      "p",
+      "a"
+    ],
+    "wins": 6,
+    "count": 10,
+    "mean_gain": 1.114
+  },
+  {
+    "word": "толпою",
+    "phones": [
+      "t",
+      "a",
+      "l",
+      "p",
+      "o",
+      "j",
+      "u"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 4.335
+  },
+  {
+    "word": "толстого",
+    "phones": [
+      "t",
+      "o",
+      "l",
+      "s",
+      "t",
+      "o",
+      "v",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 0.294
+  },
+  {
+    "word": "тоски",
+    "phones": [
+      "t",
+      "a",
+      "s",
+      "kj",
+      "i"
+    ],
+    "wins": 4,
+    "count": 6,
+    "mean_gain": 2.625
+  },
+  {
+    "word": "трудно",
+    "phones": [
+      "t",
+      "r",
+      "u",
+      "d",
+      "n",
+      "a"
+    ],
+    "wins": 12,
+    "count": 18,
+    "mean_gain": 14.752
+  },
+  {
+    "word": "турок",
+    "phones": [
+      "t",
+      "u",
+      "r",
+      "a",
+      "k"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 2.31
+  },
+  {
+    "word": "тщательно",
+    "phones": [
+      "t",
+      "sch",
+      "a",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 0.164
+  },
+  {
+    "word": "уголок",
+    "phones": [
+      "u",
+      "g",
+      "a",
+      "l",
+      "o",
+      "k"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 2.395
+  },
+  {
+    "word": "удивительно",
+    "phones": [
+      "u",
+      "dj",
+      "i",
+      "vj",
+      "i",
+      "tj",
+      "e",
+      "lj",
+      "n",
+      "a"
+    ],
+    "wins": 6,
+    "count": 8,
+    "mean_gain": 9.355
+  },
+  {
+    "word": "умереть",
+    "phones": [
+      "u",
+      "mj",
+      "i",
+      "rj",
+      "e",
+      "tj"
+    ],
+    "wins": 6,
+    "count": 9,
+    "mean_gain": 2.36
+  },
+  {
+    "word": "утро",
+    "phones": [
+      "u",
+      "t",
+      "r",
+      "a"
+    ],
+    "wins": 11,
+    "count": 16,
+    "mean_gain": 3.5
+  },
+  {
+    "word": "ученик",
+    "phones": [
+      "u",
+      "ch",
+      "i",
+      "nj",
+      "i",
+      "k"
+    ],
+    "wins": 5,
+    "count": 6,
+    "mean_gain": 5.471
+  },
+  {
+    "word": "физиономии",
+    "phones": [
+      "fj",
+      "i",
+      "zj",
+      "i",
+      "a",
+      "n",
+      "o",
+      "mj",
+      "i",
+      "i"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 22.3
+  },
+  {
+    "word": "философией",
+    "phones": [
+      "fj",
+      "i",
+      "l",
+      "o",
+      "s",
+      "o",
+      "fj",
+      "i",
+      "j",
+      "i",
+      "j"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 5.552
+  },
+  {
+    "word": "ходили",
+    "phones": [
+      "h",
+      "a",
+      "dj",
+      "i",
+      "lj",
+      "i"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 2.565
+  },
+  {
+    "word": "хозяйство",
+    "phones": [
+      "h",
+      "o",
+      "zj",
+      "a",
+      "j",
+      "s",
+      "t",
+      "v",
+      "a"
+    ],
+    "wins": 6,
+    "count": 7,
+    "mean_gain": 8.232
+  },
+  {
+    "word": "холодно",
+    "phones": [
+      "h",
+      "o",
+      "l",
+      "o",
+      "d",
+      "n",
+      "a"
+    ],
+    "wins": 9,
+    "count": 10,
+    "mean_gain": 17.5
+  },
+  {
+    "word": "хорош",
+    "phones": [
+      "h",
+      "a",
+      "r",
+      "o",
+      "sh"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 3.605
+  },
+  {
+    "word": "хорошенько",
+    "phones": [
+      "h",
+      "o",
+      "r",
+      "o",
+      "sh",
+      "e",
+      "nj",
+      "k",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 1.001
+  },
+  {
+    "word": "хотел",
+    "phones": [
+      "h",
+      "a",
+      "tj",
+      "e",
+      "l"
+    ],
+    "wins": 30,
+    "count": 47,
+    "mean_gain": 1.62
+  },
+  {
+    "word": "хотела",
+    "phones": [
+      "h",
+      "a",
+      "tj",
+      "e",
+      "l",
+      "a"
+    ],
+    "wins": 20,
+    "count": 26,
+    "mean_gain": 3.871
+  },
+  {
+    "word": "хотелось",
+    "phones": [
+      "h",
+      "a",
+      "tj",
+      "e",
+      "l",
+      "o",
+      "sj"
+    ],
+    "wins": 21,
+    "count": 27,
+    "mean_gain": 2.778
+  },
+  {
+    "word": "ценностей",
+    "phones": [
+      "ts",
+      "e",
+      "n",
+      "n",
+      "o",
+      "s",
+      "tj",
+      "i",
+      "j"
+    ],
+    "wins": 7,
+    "count": 7,
+    "mean_gain": 22.226
+  },
+  {
+    "word": "цыпочках",
+    "phones": [
+      "ts",
+      "y",
+      "p",
+      "a",
+      "ch",
+      "k",
+      "a",
+      "h"
+    ],
+    "wins": 5,
+    "count": 7,
+    "mean_gain": 1.764
+  },
+  {
+    "word": "человечества",
+    "phones": [
+      "ch",
+      "e",
+      "l",
+      "o",
+      "vj",
+      "e",
+      "ch",
+      "i",
+      "s",
+      "t",
+      "v",
+      "a"
+    ],
+    "wins": 7,
+    "count": 11,
+    "mean_gain": 0.19
+  },
+  {
+    "word": "чистое",
+    "phones": [
+      "ch",
+      "i",
+      "s",
+      "t",
+      "a",
+      "j",
+      "e"
+    ],
+    "wins": 4,
+    "count": 5,
+    "mean_gain": 4.809
+  },
+  {
+    "word": "читателей",
+    "phones": [
+      "ch",
+      "i",
+      "t",
+      "a",
+      "tj",
+      "e",
+      "lj",
+      "i",
+      "j"
+    ],
+    "wins": 5,
+    "count": 5,
+    "mean_gain": 3.056
+  },
+  {
+    "word": "чудо",
+    "phones": [
+      "ch",
+      "u",
+      "d",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 5.697
+  },
+  {
+    "word": "ярко",
+    "phones": [
+      "j",
+      "a",
+      "r",
+      "k",
+      "a"
+    ],
+    "wins": 3,
+    "count": 5,
+    "mean_gain": 16.963
+  }
+]
