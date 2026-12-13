@@ -1,0 +1,33 @@
+{
+  "clips": 11909,
+  "frames": 7176504,
+  "speech_frames": 6017462,
+  "phones": 799105,
+  "contexts": 8088,
+  "singletons": 1053,
+  "one_reader": 1514,
+  "thresholds": [
+    {
+      "min_frames_per_state": 100,
+      "contexts": 2236,
+      "occurrences": 717568
+    },
+    {
+      "min_frames_per_state": 500,
+      "contexts": 605,
+      "occurrences": 494284
+    },
+    {
+      "min_frames_per_state": 1000,
+      "contexts": 297,
+      "occurrences": 374036
+    },
+    {
+      "min_frames_per_state": 3000,
+      "contexts": 60,
+      "occurrences": 164499
+    }
+  ],
+  "lexicon_contexts": 8716,
+  "unseen_contexts": 1365
+}
