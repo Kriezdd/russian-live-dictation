@@ -145,7 +145,8 @@ def estimate_cmn_prior(audio_paths: List[str], feat_cfg: FeatureConfig, n: int, 
 # ============================================================================ основной цикл
 def train_acoustic(items: List[Tuple[str, List[List[str]]]], phones: List[str], feat_cfg: FeatureConfig,
                    cfg: TrainConfig, work_dir: str, out_path: str,
-                   log: Callable[[str], None] = print, reuse_feats: bool = False) -> AcousticModel:
+                   log: Callable[[str], None] = print, reuse_feats: bool = False,
+                   initial: Optional[AcousticModel] = None) -> AcousticModel:
     """items: [(путь_к_аудио, [[фонемы слова1], [фонемы слова2], ...]), ...]"""
     os.makedirs(work_dir, exist_ok=True)
     feat_dir = os.path.join(work_dir, "feats")
@@ -210,8 +211,20 @@ def train_acoustic(items: List[Tuple[str, List[List[str]]]], phones: List[str], 
         n += len(x)
     gmean = s1 / n
     gvar = np.maximum(s2 / n - gmean ** 2, 1e-4)
-    model = AcousticModel(phones, feat_cfg, n_mix=1, cmn_prior=prior)
-    model.init_flat(gmean, gvar)
+    if initial is None:
+        model = AcousticModel(phones, feat_cfg, n_mix=1, cmn_prior=prior)
+        model.init_flat(gmean, gvar)
+    else:
+        if (initial.phones != phones or initial.feat_cfg != feat_cfg
+                or not np.array_equal(initial.cmn_prior, prior)):
+            raise ValueError("Несовместимые фонемы, признаки или CMN исходной модели")
+        count = initial.n_mix
+        for target in cfg.mixtures:
+            while count < target:
+                count *= 2
+            if count != target:
+                raise ValueError("Число компонент можно только сохранять или удваивать")
+        model = initial
 
     def run_iteration(uniform: bool) -> Stats:
         S, M, D_ = model.means.shape
@@ -230,9 +243,12 @@ def train_acoustic(items: List[Tuple[str, List[List[str]]]], phones: List[str], 
         return total
 
     # ---- 3. итерации
-    log("[обучение] плоский старт, равномерная сегментация")
-    st = run_iteration(uniform=True)
-    update_model(model, st, cfg, gvar)
+    if initial is None:
+        log("[обучение] плоский старт, равномерная сегментация")
+        st = run_iteration(uniform=True)
+        update_model(model, st, cfg, gvar)
+    else:
+        log(f"[обучение] продолжение с {model.n_mix} компонент")
     history = []
     for stage, (n_mix, n_iter) in enumerate(zip(cfg.mixtures, cfg.iters)):
         while model.n_mix < n_mix:
