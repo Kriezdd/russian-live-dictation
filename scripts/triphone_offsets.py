@@ -14,19 +14,14 @@ from scripts.triphone_inventory import (AcousticModel, DATA, FeatureExtractor, M
 from scripts.triphone_tying import resolve
 
 
-def accumulate(rows):
-    model = AcousticModel.load(MODEL / "acoustic.npz")
+def aligned_batches(rows, model):
     mapping = json.loads((OUT / "tying-map.json").read_text(encoding="utf8"))
     exact, left = [set(map(tuple, mapping[k])) for k in ("exact", "left")]
     keys = sorted(exact | left)
     indices = {k: i for i, k in enumerate(keys)}
-    size = len(keys) * 3
-    sums = np.zeros((size, model.feat_cfg.feat_dim))
-    counts = np.zeros(size, dtype=np.int64)
     extractor = FeatureExtractor(model.feat_cfg, model.cmn_prior)
     scorer = model.scorer()
     ids = model.phone_to_id
-    total = 0
     for row in rows:
         words = [phones(w) for w in normalize_text(row["text"])]
         graph = build_graph([[ids[p] for p in w] for w in words],
@@ -41,9 +36,20 @@ def accumulate(rows):
         target[graph.mandatory] = (3 * np.array(groups)[:, None] + np.arange(3)).ravel()
         states = target[path]
         keep = states >= 0
-        np.add.at(sums, states[keep], x[keep])
-        counts += np.bincount(states[keep], minlength=size)
-        total += len(x)
+        yield x[keep], states[keep], graph.pid[path[keep]], len(x)
+
+
+def accumulate(rows):
+    model = AcousticModel.load(MODEL / "acoustic.npz")
+    mapping = json.loads((OUT / "tying-map.json").read_text(encoding="utf8"))
+    size = 3 * (len(mapping["exact"]) + len(mapping["left"]))
+    sums = np.zeros((size, model.feat_cfg.feat_dim))
+    counts = np.zeros(size, dtype=np.int64)
+    total = 0
+    for x, states, _, length in aligned_batches(rows, model):
+        np.add.at(sums, states, x)
+        counts += np.bincount(states, minlength=size)
+        total += length
     return sums, counts, total
 
 

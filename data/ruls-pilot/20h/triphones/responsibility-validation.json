@@ -1,0 +1,29 @@
+{
+  "frames": 360168,
+  "clips": 500,
+  "path_rows": [
+    "mono",
+    "previous_triphone"
+  ],
+  "model_columns": [
+    "mono",
+    "previous_offsets",
+    "responsibility_offsets"
+  ],
+  "emission_per_frame": [
+    [
+      -108.5510436625856,
+      -108.79229836374596,
+      -108.45195459450109
+    ],
+    [
+      -108.69766246076577,
+      -108.6340655906081,
+      -108.53575343506144
+    ]
+  ],
+  "improved_vs_previous_clips": [
+    499,
+    439
+  ]
+}
