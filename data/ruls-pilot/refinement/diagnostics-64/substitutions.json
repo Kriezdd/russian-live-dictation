@@ -1,0 +1,4472 @@
+[
+  {
+    "path": "validation/validation-00000-of-00001-18.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "трон",
+    "wrong": "божеством",
+    "clean_context": {
+      "acoustic": 212.55,
+      "lm": 0.78,
+      "total": 213.32
+    },
+    "acoustic": -234.43,
+    "lm": 0.78,
+    "total": -233.66
+  },
+  {
+    "path": "validation/validation-00000-of-00001-18.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "облаком",
+    "wrong": "облако",
+    "clean_context": {
+      "acoustic": -1.67,
+      "lm": -2.4,
+      "total": -4.09
+    },
+    "acoustic": -1.67,
+    "lm": -2.4,
+    "total": -4.09
+  },
+  {
+    "path": "validation/validation-00000-of-00001-18.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "вновь",
+    "wrong": "наше",
+    "clean_context": {
+      "acoustic": -43.62,
+      "lm": -2.72,
+      "total": -46.35
+    },
+    "acoustic": -43.62,
+    "lm": -2.72,
+    "total": -46.35
+  },
+  {
+    "path": "validation/validation-00000-of-00001-22.wav",
+    "ref_index": 9,
+    "hyp_index": 5,
+    "correct": "не",
+    "wrong": "тени",
+    "clean_context": {
+      "acoustic": -21.28,
+      "lm": 34.13,
+      "total": 12.85
+    },
+    "acoustic": -105.55,
+    "lm": 23.84,
+    "total": -81.71
+  },
+  {
+    "path": "validation/validation-00000-of-00001-22.wav",
+    "ref_index": 8,
+    "hyp_index": 4,
+    "correct": "очей",
+    "wrong": "субъектов",
+    "clean_context": {
+      "acoustic": 120.85,
+      "lm": 7.78,
+      "total": 128.63
+    },
+    "acoustic": -190.04,
+    "lm": -31.95,
+    "total": -221.99
+  },
+  {
+    "path": "validation/validation-00000-of-00001-22.wav",
+    "ref_index": 3,
+    "hyp_index": 1,
+    "correct": "толпе",
+    "wrong": "секторе",
+    "clean_context": {
+      "acoustic": 79.23,
+      "lm": 6.82,
+      "total": 86.05
+    },
+    "acoustic": -429.3,
+    "lm": 3.06,
+    "total": -426.24
+  },
+  {
+    "path": "validation/validation-00000-of-00001-24.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "мил",
+    "wrong": "имел",
+    "clean_context": {
+      "acoustic": 17.02,
+      "lm": -14.69,
+      "total": 2.33
+    },
+    "acoustic": 1.18,
+    "lm": -45.33,
+    "total": -44.16
+  },
+  {
+    "path": "validation/validation-00000-of-00001-24.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "сердцу",
+    "wrong": "отец",
+    "clean_context": {
+      "acoustic": 54.3,
+      "lm": 31.5,
+      "total": 85.8
+    },
+    "acoustic": -38.48,
+    "lm": -13.61,
+    "total": -52.08
+  },
+  {
+    "path": "validation/validation-00000-of-00001-24.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "он",
+    "wrong": "впадины",
+    "clean_context": {
+      "acoustic": 31.95,
+      "lm": 66.71,
+      "total": 98.66
+    },
+    "acoustic": -316.62,
+    "lm": 17.78,
+    "total": -298.84
+  },
+  {
+    "path": "validation/validation-00000-of-00001-24.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "один",
+    "wrong": "план",
+    "clean_context": {
+      "acoustic": 281.02,
+      "lm": 16.04,
+      "total": 297.06
+    },
+    "acoustic": -71.36,
+    "lm": 7.78,
+    "total": -63.58
+  },
+  {
+    "path": "validation/validation-00000-of-00001-24.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "он",
+    "wrong": "замечала",
+    "clean_context": {
+      "acoustic": 235.08,
+      "lm": 54.91,
+      "total": 289.99
+    },
+    "acoustic": -420.61,
+    "lm": 35.76,
+    "total": -384.86
+  },
+  {
+    "path": "validation/validation-00000-of-00001-51.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "печальная",
+    "wrong": "печалью",
+    "clean_context": {
+      "acoustic": -31.21,
+      "lm": 4.57,
+      "total": -26.64
+    },
+    "acoustic": -31.21,
+    "lm": 4.58,
+    "total": -26.64
+  },
+  {
+    "path": "validation/validation-00000-of-00001-51.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "она",
+    "wrong": "всякая",
+    "clean_context": {
+      "acoustic": 25.12,
+      "lm": -4.93,
+      "total": 20.19
+    },
+    "acoustic": -220.79,
+    "lm": 1.57,
+    "total": -219.23
+  },
+  {
+    "path": "validation/validation-00000-of-00001-95.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "я",
+    "wrong": "божья",
+    "clean_context": {
+      "acoustic": 51.88,
+      "lm": 43.78,
+      "total": 95.66
+    },
+    "acoustic": -243.87,
+    "lm": 11.55,
+    "total": -232.31
+  },
+  {
+    "path": "validation/validation-00000-of-00001-95.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "скажи",
+    "wrong": "сказали",
+    "clean_context": {
+      "acoustic": -17.39,
+      "lm": 0.0,
+      "total": -17.39
+    },
+    "acoustic": -17.38,
+    "lm": -0.01,
+    "total": -17.39
+  },
+  {
+    "path": "validation/validation-00000-of-00001-110.wav",
+    "ref_index": 10,
+    "hyp_index": 7,
+    "correct": "нею",
+    "wrong": "средние",
+    "clean_context": {
+      "acoustic": 92.36,
+      "lm": 37.1,
+      "total": 129.44
+    },
+    "acoustic": -236.58,
+    "lm": -4.02,
+    "total": -240.6
+  },
+  {
+    "path": "validation/validation-00000-of-00001-110.wav",
+    "ref_index": 9,
+    "hyp_index": 6,
+    "correct": "пред",
+    "wrong": "впереди",
+    "clean_context": {
+      "acoustic": 85.26,
+      "lm": -13.75,
+      "total": 71.49
+    },
+    "acoustic": -225.85,
+    "lm": 9.55,
+    "total": -216.3
+  },
+  {
+    "path": "validation/validation-00000-of-00001-110.wav",
+    "ref_index": 8,
+    "hyp_index": 5,
+    "correct": "здесь",
+    "wrong": "тобою",
+    "clean_context": {
+      "acoustic": 231.85,
+      "lm": 43.33,
+      "total": 275.17
+    },
+    "acoustic": -289.26,
+    "lm": 30.1,
+    "total": -259.17
+  },
+  {
+    "path": "validation/validation-00000-of-00001-110.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "марии",
+    "wrong": "мари",
+    "clean_context": {
+      "acoustic": -8.83,
+      "lm": 8.44,
+      "total": -0.4
+    },
+    "acoustic": -8.84,
+    "lm": 8.44,
+    "total": -0.4
+  },
+  {
+    "path": "validation/validation-00000-of-00001-110.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "отец",
+    "wrong": "актера",
+    "clean_context": {
+      "acoustic": -67.67,
+      "lm": -15.63,
+      "total": -83.31
+    },
+    "acoustic": -67.68,
+    "lm": -15.63,
+    "total": -83.31
+  },
+  {
+    "path": "validation/validation-00000-of-00001-117.wav",
+    "ref_index": 6,
+    "hyp_index": 7,
+    "correct": "высоты",
+    "wrong": "ваты",
+    "clean_context": {
+      "acoustic": 73.35,
+      "lm": 11.29,
+      "total": 84.66
+    },
+    "acoustic": -79.96,
+    "lm": 11.3,
+    "total": -68.66
+  },
+  {
+    "path": "validation/validation-00000-of-00001-117.wav",
+    "ref_index": 5,
+    "hyp_index": 6,
+    "correct": "эфира",
+    "wrong": "рябов",
+    "clean_context": {
+      "acoustic": 98.89,
+      "lm": 6.74,
+      "total": 105.64
+    },
+    "acoustic": -129.84,
+    "lm": -1.45,
+    "total": -131.28
+  },
+  {
+    "path": "validation/validation-00000-of-00001-117.wav",
+    "ref_index": 4,
+    "hyp_index": 5,
+    "correct": "двор",
+    "wrong": "и",
+    "clean_context": {
+      "acoustic": 237.19,
+      "lm": -29.61,
+      "total": 207.59
+    },
+    "acoustic": -143.14,
+    "lm": -51.02,
+    "total": -194.16
+  },
+  {
+    "path": "validation/validation-00000-of-00001-117.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "ты",
+    "wrong": "три",
+    "clean_context": {
+      "acoustic": -44.77,
+      "lm": 1.47,
+      "total": -43.29
+    },
+    "acoustic": -44.77,
+    "lm": -18.12,
+    "total": -62.9
+  },
+  {
+    "path": "validation/validation-00000-of-00001-117.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "оставил",
+    "wrong": "поставил",
+    "clean_context": {
+      "acoustic": 5.43,
+      "lm": 0.21,
+      "total": 5.65
+    },
+    "acoustic": 5.44,
+    "lm": -19.39,
+    "total": -13.95
+  },
+  {
+    "path": "validation/validation-00000-of-00001-117.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "зачем",
+    "wrong": "затем",
+    "clean_context": {
+      "acoustic": -69.54,
+      "lm": -8.22,
+      "total": -77.75
+    },
+    "acoustic": -69.54,
+    "lm": -8.21,
+    "total": -77.75
+  },
+  {
+    "path": "validation/validation-00000-of-00001-122.wav",
+    "ref_index": 6,
+    "hyp_index": 4,
+    "correct": "так",
+    "wrong": "как",
+    "clean_context": {
+      "acoustic": -18.89,
+      "lm": -8.41,
+      "total": -27.3
+    },
+    "acoustic": -18.88,
+    "lm": -8.17,
+    "total": -27.05
+  },
+  {
+    "path": "validation/validation-00000-of-00001-122.wav",
+    "ref_index": 5,
+    "hyp_index": 3,
+    "correct": "речи",
+    "wrong": "верите",
+    "clean_context": {
+      "acoustic": -59.12,
+      "lm": 34.33,
+      "total": -24.79
+    },
+    "acoustic": -96.01,
+    "lm": 11.92,
+    "total": -84.09
+  },
+  {
+    "path": "validation/validation-00000-of-00001-122.wav",
+    "ref_index": 4,
+    "hyp_index": 2,
+    "correct": "и",
+    "wrong": "играла",
+    "clean_context": {
+      "acoustic": 193.12,
+      "lm": 68.32,
+      "total": 261.43
+    },
+    "acoustic": -309.15,
+    "lm": 16.81,
+    "total": -292.34
+  },
+  {
+    "path": "validation/validation-00000-of-00001-122.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "усталые",
+    "wrong": "вторая",
+    "clean_context": {
+      "acoustic": -32.67,
+      "lm": -3.23,
+      "total": -35.9
+    },
+    "acoustic": -32.66,
+    "lm": -3.23,
+    "total": -35.9
+  },
+  {
+    "path": "validation/validation-00000-of-00001-141.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "богу",
+    "wrong": "богом",
+    "clean_context": {
+      "acoustic": -43.99,
+      "lm": 22.95,
+      "total": -21.04
+    },
+    "acoustic": -43.98,
+    "lm": 3.66,
+    "total": -40.33
+  },
+  {
+    "path": "validation/validation-00000-of-00001-141.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "слава",
+    "wrong": "снова",
+    "clean_context": {
+      "acoustic": -17.88,
+      "lm": 8.97,
+      "total": -8.92
+    },
+    "acoustic": -17.87,
+    "lm": -10.33,
+    "total": -28.22
+  },
+  {
+    "path": "validation/validation-00000-of-00001-141.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "шепчет",
+    "wrong": "степан",
+    "clean_context": {
+      "acoustic": 135.85,
+      "lm": -1.44,
+      "total": 134.41
+    },
+    "acoustic": -57.15,
+    "lm": -1.44,
+    "total": -58.59
+  },
+  {
+    "path": "validation/validation-00000-of-00001-141.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "мать",
+    "wrong": "потише",
+    "clean_context": {
+      "acoustic": 49.44,
+      "lm": 16.53,
+      "total": 65.97
+    },
+    "acoustic": -143.55,
+    "lm": 0.02,
+    "total": -143.54
+  },
+  {
+    "path": "validation/validation-00000-of-00001-141.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "муж",
+    "wrong": "что",
+    "clean_context": {
+      "acoustic": 147.64,
+      "lm": -56.37,
+      "total": 91.26
+    },
+    "acoustic": 1.15,
+    "lm": -43.9,
+    "total": -42.77
+  },
+  {
+    "path": "validation/validation-00000-of-00001-141.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "восторге",
+    "wrong": "повторю",
+    "clean_context": {
+      "acoustic": -103.83,
+      "lm": 0.95,
+      "total": -102.87
+    },
+    "acoustic": -241.8,
+    "lm": -8.01,
+    "total": -249.82
+  },
+  {
+    "path": "validation/validation-00000-of-00001-142.wav",
+    "ref_index": 5,
+    "hyp_index": 3,
+    "correct": "окна",
+    "wrong": "окном",
+    "clean_context": {
+      "acoustic": -15.95,
+      "lm": 27.62,
+      "total": 11.67
+    },
+    "acoustic": -15.95,
+    "lm": 7.56,
+    "total": -8.39
+  },
+  {
+    "path": "validation/validation-00000-of-00001-142.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "друг",
+    "wrong": "дорог",
+    "clean_context": {
+      "acoustic": -23.46,
+      "lm": 43.79,
+      "total": 20.34
+    },
+    "acoustic": -23.46,
+    "lm": 1.24,
+    "total": -22.22
+  },
+  {
+    "path": "validation/validation-00000-of-00001-142.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "старый",
+    "wrong": "автора",
+    "clean_context": {
+      "acoustic": 3.76,
+      "lm": 24.41,
+      "total": 28.18
+    },
+    "acoustic": -93.79,
+    "lm": -0.86,
+    "total": -94.65
+  },
+  {
+    "path": "validation/validation-00000-of-00001-164.wav",
+    "ref_index": 10,
+    "hyp_index": 7,
+    "correct": "закона",
+    "wrong": "сгладить",
+    "clean_context": {
+      "acoustic": -156.96,
+      "lm": 18.36,
+      "total": -138.59
+    },
+    "acoustic": -194.39,
+    "lm": 12.84,
+    "total": -181.55
+  },
+  {
+    "path": "validation/validation-00000-of-00001-164.wav",
+    "ref_index": 9,
+    "hyp_index": 6,
+    "correct": "без",
+    "wrong": "сегодня",
+    "clean_context": {
+      "acoustic": 115.82,
+      "lm": 64.05,
+      "total": 179.88
+    },
+    "acoustic": -298.65,
+    "lm": -23.41,
+    "total": -322.06
+  },
+  {
+    "path": "validation/validation-00000-of-00001-164.wav",
+    "ref_index": 8,
+    "hyp_index": 5,
+    "correct": "власти",
+    "wrong": "за",
+    "clean_context": {
+      "acoustic": -122.36,
+      "lm": 51.64,
+      "total": -70.71
+    },
+    "acoustic": -135.87,
+    "lm": -16.41,
+    "total": -152.28
+  },
+  {
+    "path": "validation/validation-00000-of-00001-164.wav",
+    "ref_index": 7,
+    "hyp_index": 4,
+    "correct": "без",
+    "wrong": "судья",
+    "clean_context": {
+      "acoustic": -8.32,
+      "lm": 77.31,
+      "total": 69.0
+    },
+    "acoustic": -217.47,
+    "lm": -3.78,
+    "total": -221.25
+  },
+  {
+    "path": "validation/validation-00000-of-00001-164.wav",
+    "ref_index": 6,
+    "hyp_index": 3,
+    "correct": "живут",
+    "wrong": "все",
+    "clean_context": {
+      "acoustic": -32.26,
+      "lm": 18.69,
+      "total": -13.56
+    },
+    "acoustic": -123.96,
+    "lm": -26.51,
+    "total": -150.47
+  },
+  {
+    "path": "validation/validation-00000-of-00001-164.wav",
+    "ref_index": 5,
+    "hyp_index": 2,
+    "correct": "сердец",
+    "wrong": "западная",
+    "clean_context": {
+      "acoustic": 204.98,
+      "lm": 3.88,
+      "total": 208.87
+    },
+    "acoustic": -502.76,
+    "lm": 3.88,
+    "total": -498.89
+  },
+  {
+    "path": "validation/validation-00000-of-00001-164.wav",
+    "ref_index": 4,
+    "hyp_index": 1,
+    "correct": "всех",
+    "wrong": "зов",
+    "clean_context": {
+      "acoustic": 15.7,
+      "lm": 52.37,
+      "total": 68.09
+    },
+    "acoustic": -154.41,
+    "lm": 21.22,
+    "total": -133.18
+  },
+  {
+    "path": "validation/validation-00000-of-00001-164.wav",
+    "ref_index": 3,
+    "hyp_index": 0,
+    "correct": "для",
+    "wrong": "л",
+    "clean_context": {
+      "acoustic": 107.54,
+      "lm": 33.47,
+      "total": 141.02
+    },
+    "acoustic": -174.65,
+    "lm": 10.91,
+    "total": -163.75
+  },
+  {
+    "path": "validation/validation-00000-of-00001-166.wav",
+    "ref_index": 7,
+    "hyp_index": 9,
+    "correct": "семейства",
+    "wrong": "страшного",
+    "clean_context": {
+      "acoustic": -202.54,
+      "lm": 1.65,
+      "total": -200.88
+    },
+    "acoustic": -323.01,
+    "lm": 1.66,
+    "total": -321.35
+  },
+  {
+    "path": "validation/validation-00000-of-00001-166.wav",
+    "ref_index": 6,
+    "hyp_index": 8,
+    "correct": "страшного",
+    "wrong": "пузо",
+    "clean_context": {
+      "acoustic": -234.18,
+      "lm": 10.12,
+      "total": -224.05
+    },
+    "acoustic": -341.56,
+    "lm": 10.12,
+    "total": -331.44
+  },
+  {
+    "path": "validation/validation-00000-of-00001-166.wav",
+    "ref_index": 5,
+    "hyp_index": 7,
+    "correct": "узы",
+    "wrong": "сути",
+    "clean_context": {
+      "acoustic": 58.42,
+      "lm": -1.92,
+      "total": 56.51
+    },
+    "acoustic": -212.99,
+    "lm": -1.92,
+    "total": -214.91
+  },
+  {
+    "path": "validation/validation-00000-of-00001-166.wav",
+    "ref_index": 4,
+    "hyp_index": 6,
+    "correct": "суть",
+    "wrong": "подумай",
+    "clean_context": {
+      "acoustic": 204.5,
+      "lm": 8.75,
+      "total": 213.26
+    },
+    "acoustic": -423.58,
+    "lm": 8.75,
+    "total": -414.83
+  },
+  {
+    "path": "validation/validation-00000-of-00001-166.wav",
+    "ref_index": 3,
+    "hyp_index": 5,
+    "correct": "обман",
+    "wrong": "сэра",
+    "clean_context": {
+      "acoustic": 275.0,
+      "lm": 7.92,
+      "total": 282.94
+    },
+    "acoustic": -185.96,
+    "lm": 7.93,
+    "total": -178.03
+  },
+  {
+    "path": "validation/validation-00000-of-00001-166.wav",
+    "ref_index": 2,
+    "hyp_index": 4,
+    "correct": "разврат",
+    "wrong": "которая",
+    "clean_context": {
+      "acoustic": 107.04,
+      "lm": -34.65,
+      "total": 72.4
+    },
+    "acoustic": -176.95,
+    "lm": -35.86,
+    "total": -212.81
+  },
+  {
+    "path": "validation/validation-00000-of-00001-166.wav",
+    "ref_index": 1,
+    "hyp_index": 3,
+    "correct": "кровь",
+    "wrong": "опасности",
+    "clean_context": {
+      "acoustic": 147.99,
+      "lm": 1.8,
+      "total": 149.8
+    },
+    "acoustic": -402.06,
+    "lm": 0.59,
+    "total": -401.46
+  },
+  {
+    "path": "validation/validation-00000-of-00001-166.wav",
+    "ref_index": 0,
+    "hyp_index": 2,
+    "correct": "опасность",
+    "wrong": "х",
+    "clean_context": {
+      "acoustic": 383.32,
+      "lm": 2.76,
+      "total": 386.09
+    },
+    "acoustic": -232.94,
+    "lm": -67.62,
+    "total": -300.55
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 15,
+    "hyp_index": 11,
+    "correct": "очи",
+    "wrong": "знаем",
+    "clean_context": {
+      "acoustic": 5.67,
+      "lm": -0.19,
+      "total": 5.47
+    },
+    "acoustic": -242.17,
+    "lm": -0.19,
+    "total": -242.36
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 14,
+    "hyp_index": 10,
+    "correct": "наши",
+    "wrong": "стране",
+    "clean_context": {
+      "acoustic": 18.04,
+      "lm": 6.11,
+      "total": 24.15
+    },
+    "acoustic": -193.65,
+    "lm": -24.84,
+    "total": -218.49
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 9,
+    "hyp_index": 8,
+    "correct": "отдохнуть",
+    "wrong": "вдохнуть",
+    "clean_context": {
+      "acoustic": 72.04,
+      "lm": 3.14,
+      "total": 75.19
+    },
+    "acoustic": -12.29,
+    "lm": 3.14,
+    "total": -9.15
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 8,
+    "hyp_index": 7,
+    "correct": "минуты",
+    "wrong": "на",
+    "clean_context": {
+      "acoustic": 284.71,
+      "lm": -52.98,
+      "total": 231.73
+    },
+    "acoustic": -263.11,
+    "lm": -102.11,
+    "total": -365.21
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 7,
+    "hyp_index": 6,
+    "correct": "мог",
+    "wrong": "нему",
+    "clean_context": {
+      "acoustic": 128.91,
+      "lm": 41.42,
+      "total": 170.33
+    },
+    "acoustic": -188.01,
+    "lm": -119.31,
+    "total": -307.32
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "не",
+    "wrong": "к",
+    "clean_context": {
+      "acoustic": 92.78,
+      "lm": 78.27,
+      "total": 171.06
+    },
+    "acoustic": -133.25,
+    "lm": -67.34,
+    "total": -200.59
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "ночи",
+    "wrong": "него",
+    "clean_context": {
+      "acoustic": 184.75,
+      "lm": 128.94,
+      "total": 313.69
+    },
+    "acoustic": -219.16,
+    "lm": -32.52,
+    "total": -251.69
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "и",
+    "wrong": "после",
+    "clean_context": {
+      "acoustic": 66.52,
+      "lm": 110.01,
+      "total": 176.53
+    },
+    "acoustic": -375.28,
+    "lm": -18.96,
+    "total": -394.25
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "дни",
+    "wrong": "проводили",
+    "clean_context": {
+      "acoustic": 122.81,
+      "lm": 77.06,
+      "total": 199.87
+    },
+    "acoustic": -443.32,
+    "lm": 7.22,
+    "total": -436.1
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "я",
+    "wrong": "так",
+    "clean_context": {
+      "acoustic": 71.86,
+      "lm": 23.49,
+      "total": 95.35
+    },
+    "acoustic": -140.98,
+    "lm": 19.8,
+    "total": -121.18
+  },
+  {
+    "path": "validation/validation-00000-of-00001-203.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "проводил",
+    "wrong": "жуть",
+    "clean_context": {
+      "acoustic": 216.86,
+      "lm": 9.75,
+      "total": 226.61
+    },
+    "acoustic": -274.28,
+    "lm": 6.06,
+    "total": -268.22
+  },
+  {
+    "path": "validation/validation-00000-of-00001-243.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "белье",
+    "wrong": "перья",
+    "clean_context": {
+      "acoustic": 0.54,
+      "lm": -1.83,
+      "total": -1.28
+    },
+    "acoustic": 0.54,
+    "lm": -1.82,
+    "total": -1.29
+  },
+  {
+    "path": "validation/validation-00000-of-00001-243.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "через",
+    "wrong": "вытереть",
+    "clean_context": {
+      "acoustic": 40.03,
+      "lm": 22.78,
+      "total": 62.82
+    },
+    "acoustic": -183.28,
+    "lm": 22.79,
+    "total": -160.49
+  },
+  {
+    "path": "validation/validation-00000-of-00001-243.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "баба",
+    "wrong": "слаба",
+    "clean_context": {
+      "acoustic": 100.23,
+      "lm": 6.85,
+      "total": 107.09
+    },
+    "acoustic": -82.49,
+    "lm": 6.85,
+    "total": -75.63
+  },
+  {
+    "path": "validation/validation-00000-of-00001-264.wav",
+    "ref_index": 10,
+    "hyp_index": 9,
+    "correct": "стола",
+    "wrong": "застала",
+    "clean_context": {
+      "acoustic": 33.83,
+      "lm": 48.87,
+      "total": 82.69
+    },
+    "acoustic": -89.22,
+    "lm": 1.21,
+    "total": -88.01
+  },
+  {
+    "path": "validation/validation-00000-of-00001-264.wav",
+    "ref_index": 9,
+    "hyp_index": 8,
+    "correct": "изо",
+    "wrong": "и",
+    "clean_context": {
+      "acoustic": 89.23,
+      "lm": 76.91,
+      "total": 166.12
+    },
+    "acoustic": -33.82,
+    "lm": -49.1,
+    "total": -82.93
+  },
+  {
+    "path": "validation/validation-00000-of-00001-264.wav",
+    "ref_index": 8,
+    "hyp_index": 7,
+    "correct": "так",
+    "wrong": "этапов",
+    "clean_context": {
+      "acoustic": 16.64,
+      "lm": 47.93,
+      "total": 64.56
+    },
+    "acoustic": -84.26,
+    "lm": -35.16,
+    "total": -119.43
+  },
+  {
+    "path": "validation/validation-00000-of-00001-264.wav",
+    "ref_index": 7,
+    "hyp_index": 6,
+    "correct": "и",
+    "wrong": "вслед",
+    "clean_context": {
+      "acoustic": 124.92,
+      "lm": 74.94,
+      "total": 199.85
+    },
+    "acoustic": -145.35,
+    "lm": -22.71,
+    "total": -168.06
+  },
+  {
+    "path": "validation/validation-00000-of-00001-264.wav",
+    "ref_index": 4,
+    "hyp_index": 4,
+    "correct": "кушать",
+    "wrong": "и",
+    "clean_context": {
+      "acoustic": 430.49,
+      "lm": -17.52,
+      "total": 412.96
+    },
+    "acoustic": -86.89,
+    "lm": -97.77,
+    "total": -184.66
+  },
+  {
+    "path": "validation/validation-00000-of-00001-264.wav",
+    "ref_index": 3,
+    "hyp_index": 3,
+    "correct": "ж",
+    "wrong": "лошадь",
+    "clean_context": {
+      "acoustic": 58.21,
+      "lm": 5.12,
+      "total": 63.32
+    },
+    "acoustic": -320.02,
+    "lm": -13.53,
+    "total": -333.55
+  },
+  {
+    "path": "validation/validation-00000-of-00001-264.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "извольте",
+    "wrong": "уж",
+    "clean_context": {
+      "acoustic": 246.35,
+      "lm": -9.26,
+      "total": 237.08
+    },
+    "acoustic": -236.4,
+    "lm": -9.26,
+    "total": -245.66
+  },
+  {
+    "path": "validation/validation-00000-of-00001-264.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "граф",
+    "wrong": "низость",
+    "clean_context": {
+      "acoustic": 261.88,
+      "lm": 13.1,
+      "total": 274.97
+    },
+    "acoustic": -211.37,
+    "lm": -29.94,
+    "total": -241.3
+  },
+  {
+    "path": "validation/validation-00000-of-00001-264.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "да",
+    "wrong": "какая",
+    "clean_context": {
+      "acoustic": 96.99,
+      "lm": 18.36,
+      "total": 115.33
+    },
+    "acoustic": -145.06,
+    "lm": -24.68,
+    "total": -169.74
+  },
+  {
+    "path": "validation/validation-00000-of-00001-268.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "двор",
+    "wrong": "набор",
+    "clean_context": {
+      "acoustic": -9.22,
+      "lm": 53.74,
+      "total": 44.51
+    },
+    "acoustic": -135.18,
+    "lm": 4.61,
+    "total": -130.56
+  },
+  {
+    "path": "validation/validation-00000-of-00001-268.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "полночь",
+    "wrong": "полуночи",
+    "clean_context": {
+      "acoustic": -19.03,
+      "lm": 27.23,
+      "total": 8.2
+    },
+    "acoustic": -19.03,
+    "lm": 27.22,
+    "total": 8.19
+  },
+  {
+    "path": "validation/validation-00000-of-00001-268.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "глядишь",
+    "wrong": "придешь",
+    "clean_context": {
+      "acoustic": -21.48,
+      "lm": -4.07,
+      "total": -25.55
+    },
+    "acoustic": -21.48,
+    "lm": -4.07,
+    "total": -25.55
+  },
+  {
+    "path": "validation/validation-00000-of-00001-301.wav",
+    "ref_index": 7,
+    "hyp_index": 4,
+    "correct": "вот",
+    "wrong": "этого",
+    "clean_context": {
+      "acoustic": 99.96,
+      "lm": 61.29,
+      "total": 161.25
+    },
+    "acoustic": -69.69,
+    "lm": -89.13,
+    "total": -158.81
+  },
+  {
+    "path": "validation/validation-00000-of-00001-301.wav",
+    "ref_index": 6,
+    "hyp_index": 3,
+    "correct": "но",
+    "wrong": "зная",
+    "clean_context": {
+      "acoustic": 93.1,
+      "lm": 133.36,
+      "total": 226.46
+    },
+    "acoustic": -143.26,
+    "lm": -97.19,
+    "total": -240.45
+  },
+  {
+    "path": "validation/validation-00000-of-00001-301.wav",
+    "ref_index": 3,
+    "hyp_index": 1,
+    "correct": "думает",
+    "wrong": "дома",
+    "clean_context": {
+      "acoustic": -1.72,
+      "lm": 78.21,
+      "total": 76.5
+    },
+    "acoustic": -1.72,
+    "lm": -84.88,
+    "total": -86.59
+  },
+  {
+    "path": "validation/validation-00000-of-00001-301.wav",
+    "ref_index": 2,
+    "hyp_index": 0,
+    "correct": "он",
+    "wrong": "этого",
+    "clean_context": {
+      "acoustic": 130.45,
+      "lm": 158.42,
+      "total": 288.87
+    },
+    "acoustic": -130.49,
+    "lm": -3.31,
+    "total": -133.8
+  },
+  {
+    "path": "validation/validation-00000-of-00001-367.wav",
+    "ref_index": 9,
+    "hyp_index": 10,
+    "correct": "решит",
+    "wrong": "река",
+    "clean_context": {
+      "acoustic": 52.68,
+      "lm": 91.82,
+      "total": 144.5
+    },
+    "acoustic": -76.11,
+    "lm": -2.61,
+    "total": -78.71
+  },
+  {
+    "path": "validation/validation-00000-of-00001-367.wav",
+    "ref_index": 8,
+    "hyp_index": 9,
+    "correct": "она",
+    "wrong": "рис",
+    "clean_context": {
+      "acoustic": 184.64,
+      "lm": 80.18,
+      "total": 264.83
+    },
+    "acoustic": -171.46,
+    "lm": -84.21,
+    "total": -255.67
+  },
+  {
+    "path": "validation/validation-00000-of-00001-382.wav",
+    "ref_index": 8,
+    "hyp_index": 6,
+    "correct": "огни",
+    "wrong": "использовании",
+    "clean_context": {
+      "acoustic": 239.73,
+      "lm": 1.76,
+      "total": 241.49
+    },
+    "acoustic": -233.64,
+    "lm": 1.77,
+    "total": -231.88
+  },
+  {
+    "path": "validation/validation-00000-of-00001-382.wav",
+    "ref_index": 7,
+    "hyp_index": 5,
+    "correct": "сквозь",
+    "wrong": "ряда",
+    "clean_context": {
+      "acoustic": 299.64,
+      "lm": 2.75,
+      "total": 302.39
+    },
+    "acoustic": -345.24,
+    "lm": 2.75,
+    "total": -342.5
+  },
+  {
+    "path": "validation/validation-00000-of-00001-382.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "победы",
+    "wrong": "победа",
+    "clean_context": {
+      "acoustic": -17.59,
+      "lm": 1.57,
+      "total": -16.02
+    },
+    "acoustic": -17.59,
+    "lm": 1.57,
+    "total": -16.03
+  },
+  {
+    "path": "validation/validation-00000-of-00001-382.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "полям",
+    "wrong": "пополам",
+    "clean_context": {
+      "acoustic": 104.13,
+      "lm": 7.55,
+      "total": 111.68
+    },
+    "acoustic": -71.56,
+    "lm": -7.71,
+    "total": -79.29
+  },
+  {
+    "path": "validation/validation-00000-of-00001-419.wav",
+    "ref_index": 14,
+    "hyp_index": 12,
+    "correct": "верной",
+    "wrong": "пьяный",
+    "clean_context": {
+      "acoustic": -27.33,
+      "lm": -0.2,
+      "total": -27.53
+    },
+    "acoustic": -27.12,
+    "lm": -0.2,
+    "total": -27.32
+  },
+  {
+    "path": "validation/validation-00000-of-00001-419.wav",
+    "ref_index": 13,
+    "hyp_index": 11,
+    "correct": "душою",
+    "wrong": "душам",
+    "clean_context": {
+      "acoustic": -25.02,
+      "lm": 6.07,
+      "total": -18.96
+    },
+    "acoustic": -24.81,
+    "lm": 6.07,
+    "total": -18.74
+  },
+  {
+    "path": "validation/validation-00000-of-00001-419.wav",
+    "ref_index": 11,
+    "hyp_index": 9,
+    "correct": "царю",
+    "wrong": "сорок",
+    "clean_context": {
+      "acoustic": 41.2,
+      "lm": -61.51,
+      "total": -20.31
+    },
+    "acoustic": 41.2,
+    "lm": -61.51,
+    "total": -20.31
+  },
+  {
+    "path": "validation/validation-00000-of-00001-419.wav",
+    "ref_index": 8,
+    "hyp_index": 6,
+    "correct": "гетман",
+    "wrong": "гетмана",
+    "clean_context": {
+      "acoustic": -1.81,
+      "lm": 0.92,
+      "total": -0.89
+    },
+    "acoustic": -1.81,
+    "lm": 0.92,
+    "total": -0.89
+  },
+  {
+    "path": "validation/validation-00000-of-00001-419.wav",
+    "ref_index": 7,
+    "hyp_index": 5,
+    "correct": "бедный",
+    "wrong": "подъеме",
+    "clean_context": {
+      "acoustic": 56.77,
+      "lm": 10.28,
+      "total": 67.06
+    },
+    "acoustic": -332.49,
+    "lm": 5.84,
+    "total": -326.64
+  },
+  {
+    "path": "validation/validation-00000-of-00001-419.wav",
+    "ref_index": 6,
+    "hyp_index": 4,
+    "correct": "он",
+    "wrong": "цветка",
+    "clean_context": {
+      "acoustic": 293.52,
+      "lm": 42.55,
+      "total": 336.07
+    },
+    "acoustic": -278.48,
+    "lm": 1.45,
+    "total": -277.03
+  },
+  {
+    "path": "validation/validation-00000-of-00001-419.wav",
+    "ref_index": 5,
+    "hyp_index": 3,
+    "correct": "свет",
+    "wrong": "виде",
+    "clean_context": {
+      "acoustic": 168.76,
+      "lm": 68.73,
+      "total": 237.49
+    },
+    "acoustic": -112.01,
+    "lm": -51.95,
+    "total": -163.97
+  },
+  {
+    "path": "validation/validation-00000-of-00001-419.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "бог",
+    "wrong": "набок",
+    "clean_context": {
+      "acoustic": 59.53,
+      "lm": -16.82,
+      "total": 42.71
+    },
+    "acoustic": -418.48,
+    "lm": -16.82,
+    "total": -435.3
+  },
+  {
+    "path": "validation/validation-00000-of-00001-419.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "знает",
+    "wrong": "из",
+    "clean_context": {
+      "acoustic": 431.73,
+      "lm": 10.36,
+      "total": 442.09
+    },
+    "acoustic": -129.98,
+    "lm": -17.57,
+    "total": -147.54
+  },
+  {
+    "path": "validation/validation-00000-of-00001-442.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "старца",
+    "wrong": "постараться",
+    "clean_context": {
+      "acoustic": 99.88,
+      "lm": 2.59,
+      "total": 102.48
+    },
+    "acoustic": -114.23,
+    "lm": 2.59,
+    "total": -111.63
+  },
+  {
+    "path": "validation/validation-00000-of-00001-442.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "на",
+    "wrong": "медные",
+    "clean_context": {
+      "acoustic": 286.63,
+      "lm": 30.77,
+      "total": 317.41
+    },
+    "acoustic": -242.22,
+    "lm": 35.9,
+    "total": -206.31
+  },
+  {
+    "path": "validation/validation-00000-of-00001-442.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "глядит",
+    "wrong": "ася",
+    "clean_context": {
+      "acoustic": 199.89,
+      "lm": -4.05,
+      "total": 195.85
+    },
+    "acoustic": -370.61,
+    "lm": 1.08,
+    "total": -369.52
+  },
+  {
+    "path": "validation/validation-00000-of-00001-442.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "мария",
+    "wrong": "марию",
+    "clean_context": {
+      "acoustic": -26.88,
+      "lm": 7.82,
+      "total": -19.06
+    },
+    "acoustic": -26.88,
+    "lm": 7.82,
+    "total": -19.05
+  },
+  {
+    "path": "validation/validation-00000-of-00001-443.wav",
+    "ref_index": 7,
+    "hyp_index": 6,
+    "correct": "твердит",
+    "wrong": "подтвердит",
+    "clean_context": {
+      "acoustic": 21.19,
+      "lm": -0.6,
+      "total": 20.6
+    },
+    "acoustic": -36.38,
+    "lm": -0.6,
+    "total": -36.98
+  },
+  {
+    "path": "validation/validation-00000-of-00001-443.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "ему",
+    "wrong": "самолюбие",
+    "clean_context": {
+      "acoustic": 292.49,
+      "lm": 27.82,
+      "total": 320.32
+    },
+    "acoustic": -558.54,
+    "lm": 35.42,
+    "total": -523.12
+  },
+  {
+    "path": "validation/validation-00000-of-00001-443.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "любви",
+    "wrong": "колени",
+    "clean_context": {
+      "acoustic": 197.99,
+      "lm": 0.34,
+      "total": 198.33
+    },
+    "acoustic": -384.37,
+    "lm": 2.19,
+    "total": -382.18
+  },
+  {
+    "path": "validation/validation-00000-of-00001-443.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "слова",
+    "wrong": "всего",
+    "clean_context": {
+      "acoustic": 93.18,
+      "lm": -6.26,
+      "total": 86.92
+    },
+    "acoustic": -191.27,
+    "lm": -12.22,
+    "total": -203.49
+  },
+  {
+    "path": "validation/validation-00000-of-00001-443.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "колени",
+    "wrong": "не",
+    "clean_context": {
+      "acoustic": 387.57,
+      "lm": 44.35,
+      "total": 431.93
+    },
+    "acoustic": -129.7,
+    "lm": -81.76,
+    "total": -211.46
+  },
+  {
+    "path": "validation/validation-00000-of-00001-443.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "его",
+    "wrong": "а",
+    "clean_context": {
+      "acoustic": 215.16,
+      "lm": 5.44,
+      "total": 220.6
+    },
+    "acoustic": -103.64,
+    "lm": -64.92,
+    "total": -168.56
+  },
+  {
+    "path": "validation/validation-00000-of-00001-466.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "оба",
+    "wrong": "попа",
+    "clean_context": {
+      "acoustic": -49.77,
+      "lm": 5.99,
+      "total": -43.78
+    },
+    "acoustic": -46.62,
+    "lm": -20.4,
+    "total": -67.02
+  },
+  {
+    "path": "validation/validation-00000-of-00001-466.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "мною",
+    "wrong": "на",
+    "clean_context": {
+      "acoustic": -44.65,
+      "lm": 0.82,
+      "total": -43.83
+    },
+    "acoustic": -41.5,
+    "lm": -25.57,
+    "total": -67.07
+  },
+  {
+    "path": "validation/validation-00000-of-00001-466.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "все",
+    "wrong": "радовался",
+    "clean_context": {
+      "acoustic": 254.59,
+      "lm": -8.2,
+      "total": 246.39
+    },
+    "acoustic": -406.7,
+    "lm": -26.04,
+    "total": -432.74
+  },
+  {
+    "path": "validation/validation-00000-of-00001-475.wav",
+    "ref_index": 18,
+    "hyp_index": 13,
+    "correct": "в",
+    "wrong": "усталые",
+    "clean_context": {
+      "acoustic": 226.78,
+      "lm": 10.56,
+      "total": 237.34
+    },
+    "acoustic": -794.01,
+    "lm": 25.34,
+    "total": -768.68
+  },
+  {
+    "path": "validation/validation-00000-of-00001-475.wav",
+    "ref_index": 12,
+    "hyp_index": 10,
+    "correct": "я",
+    "wrong": "старался",
+    "clean_context": {
+      "acoustic": 305.47,
+      "lm": -4.95,
+      "total": 300.52
+    },
+    "acoustic": -433.07,
+    "lm": -4.95,
+    "total": -438.01
+  },
+  {
+    "path": "validation/validation-00000-of-00001-475.wav",
+    "ref_index": 9,
+    "hyp_index": 8,
+    "correct": "он",
+    "wrong": "война",
+    "clean_context": {
+      "acoustic": -41.55,
+      "lm": 23.89,
+      "total": -17.65
+    },
+    "acoustic": -45.02,
+    "lm": 24.95,
+    "total": -20.07
+  },
+  {
+    "path": "validation/validation-00000-of-00001-475.wav",
+    "ref_index": 8,
+    "hyp_index": 7,
+    "correct": "напрасно",
+    "wrong": "напрасны",
+    "clean_context": {
+      "acoustic": -14.91,
+      "lm": 9.66,
+      "total": -5.25
+    },
+    "acoustic": -18.39,
+    "lm": 10.72,
+    "total": -7.67
+  },
+  {
+    "path": "validation/validation-00000-of-00001-475.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "чему",
+    "wrong": "почему",
+    "clean_context": {
+      "acoustic": 35.58,
+      "lm": 15.91,
+      "total": 51.49
+    },
+    "acoustic": -1.23,
+    "lm": -9.02,
+    "total": -10.25
+  },
+  {
+    "path": "validation/validation-00000-of-00001-492.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "уже",
+    "wrong": "отличался",
+    "clean_context": {
+      "acoustic": 184.15,
+      "lm": 32.73,
+      "total": 216.88
+    },
+    "acoustic": -504.43,
+    "lm": -14.68,
+    "total": -519.12
+  },
+  {
+    "path": "validation/validation-00000-of-00001-569.wav",
+    "ref_index": 8,
+    "hyp_index": 5,
+    "correct": "поле",
+    "wrong": "нелепое",
+    "clean_context": {
+      "acoustic": 72.16,
+      "lm": 67.75,
+      "total": 139.92
+    },
+    "acoustic": -27.27,
+    "lm": 14.38,
+    "total": -12.89
+  },
+  {
+    "path": "validation/validation-00000-of-00001-569.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "им",
+    "wrong": "толпе",
+    "clean_context": {
+      "acoustic": 19.8,
+      "lm": -19.75,
+      "total": 0.06
+    },
+    "acoustic": -227.03,
+    "lm": 1.38,
+    "total": -225.65
+  },
+  {
+    "path": "validation/validation-00000-of-00001-569.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "то",
+    "wrong": "к",
+    "clean_context": {
+      "acoustic": 51.34,
+      "lm": -19.35,
+      "total": 32.0
+    },
+    "acoustic": -39.32,
+    "lm": -4.73,
+    "total": -44.05
+  },
+  {
+    "path": "validation/validation-00000-of-00001-576.wav",
+    "ref_index": 6,
+    "hyp_index": 4,
+    "correct": "ней",
+    "wrong": "тканей",
+    "clean_context": {
+      "acoustic": 12.12,
+      "lm": 91.43,
+      "total": 103.56
+    },
+    "acoustic": -47.16,
+    "lm": -1.68,
+    "total": -48.84
+  },
+  {
+    "path": "validation/validation-00000-of-00001-576.wav",
+    "ref_index": 5,
+    "hyp_index": 3,
+    "correct": "к",
+    "wrong": "идиотом",
+    "clean_context": {
+      "acoustic": 180.07,
+      "lm": 100.7,
+      "total": 280.78
+    },
+    "acoustic": -400.24,
+    "lm": 0.61,
+    "total": -399.62
+  },
+  {
+    "path": "validation/validation-00000-of-00001-576.wav",
+    "ref_index": 4,
+    "hyp_index": 2,
+    "correct": "он",
+    "wrong": "поясом",
+    "clean_context": {
+      "acoustic": 193.16,
+      "lm": 91.47,
+      "total": 284.64
+    },
+    "acoustic": -330.65,
+    "lm": 30.83,
+    "total": -299.83
+  },
+  {
+    "path": "validation/validation-00000-of-00001-576.wav",
+    "ref_index": 3,
+    "hyp_index": 1,
+    "correct": "идет",
+    "wrong": "страха",
+    "clean_context": {
+      "acoustic": 297.1,
+      "lm": 43.96,
+      "total": 341.07
+    },
+    "acoustic": -382.67,
+    "lm": -0.52,
+    "total": -383.19
+  },
+  {
+    "path": "validation/validation-00000-of-00001-576.wav",
+    "ref_index": 2,
+    "hyp_index": 0,
+    "correct": "поражен",
+    "wrong": "невольно",
+    "clean_context": {
+      "acoustic": 252.04,
+      "lm": -9.02,
+      "total": 243.03
+    },
+    "acoustic": -199.06,
+    "lm": -9.02,
+    "total": -208.07
+  },
+  {
+    "path": "validation/validation-00000-of-00001-622.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "мириться",
+    "wrong": "имеется",
+    "clean_context": {
+      "acoustic": 19.17,
+      "lm": -13.07,
+      "total": 6.1
+    },
+    "acoustic": -9.37,
+    "lm": -37.76,
+    "total": -47.13
+  },
+  {
+    "path": "validation/validation-00000-of-00001-622.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "мной",
+    "wrong": "оно",
+    "clean_context": {
+      "acoustic": 45.67,
+      "lm": 9.46,
+      "total": 55.14
+    },
+    "acoustic": -71.22,
+    "lm": -22.59,
+    "total": -93.81
+  },
+  {
+    "path": "validation/validation-00000-of-00001-622.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "со",
+    "wrong": "позарез",
+    "clean_context": {
+      "acoustic": 203.59,
+      "lm": 31.07,
+      "total": 234.66
+    },
+    "acoustic": -261.59,
+    "lm": 23.71,
+    "total": -237.88
+  },
+  {
+    "path": "validation/validation-00000-of-00001-622.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "царю",
+    "wrong": "русского",
+    "clean_context": {
+      "acoustic": 253.51,
+      "lm": 37.11,
+      "total": 290.61
+    },
+    "acoustic": -312.05,
+    "lm": -7.16,
+    "total": -319.21
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 15,
+    "hyp_index": 10,
+    "correct": "начинает",
+    "wrong": "шутя",
+    "clean_context": {
+      "acoustic": 9.77,
+      "lm": 2.65,
+      "total": 12.42
+    },
+    "acoustic": -121.34,
+    "lm": 2.66,
+    "total": -118.68
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 14,
+    "hyp_index": 9,
+    "correct": "уж",
+    "wrong": "послужить",
+    "clean_context": {
+      "acoustic": 253.56,
+      "lm": 8.6,
+      "total": 262.16
+    },
+    "acoustic": -577.52,
+    "lm": 8.61,
+    "total": -568.91
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 13,
+    "hyp_index": 8,
+    "correct": "служить",
+    "wrong": "особые",
+    "clean_context": {
+      "acoustic": 335.13,
+      "lm": 2.73,
+      "total": 337.86
+    },
+    "acoustic": -328.76,
+    "lm": 2.74,
+    "total": -326.02
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 12,
+    "hyp_index": 7,
+    "correct": "боевое",
+    "wrong": "лояльность",
+    "clean_context": {
+      "acoustic": 188.21,
+      "lm": 5.51,
+      "total": 193.71
+    },
+    "acoustic": -294.88,
+    "lm": -22.82,
+    "total": -317.7
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 11,
+    "hyp_index": 6,
+    "correct": "счастье",
+    "wrong": "на",
+    "clean_context": {
+      "acoustic": 258.75,
+      "lm": -30.42,
+      "total": 228.34
+    },
+    "acoustic": -261.06,
+    "lm": -52.43,
+    "total": -313.49
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 10,
+    "hyp_index": 5,
+    "correct": "явно",
+    "wrong": "десятая",
+    "clean_context": {
+      "acoustic": 260.18,
+      "lm": -2.43,
+      "total": 257.75
+    },
+    "acoustic": -355.0,
+    "lm": 14.75,
+    "total": -340.25
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 9,
+    "hyp_index": 4,
+    "correct": "но",
+    "wrong": "николай",
+    "clean_context": {
+      "acoustic": 92.53,
+      "lm": 39.14,
+      "total": 131.67
+    },
+    "acoustic": -392.52,
+    "lm": 1.4,
+    "total": -391.12
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 8,
+    "hyp_index": 3,
+    "correct": "там",
+    "wrong": "где",
+    "clean_context": {
+      "acoustic": 234.41,
+      "lm": 81.09,
+      "total": 315.5
+    },
+    "acoustic": -139.23,
+    "lm": -6.82,
+    "total": -146.06
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 7,
+    "hyp_index": 2,
+    "correct": "и",
+    "wrong": "полякова",
+    "clean_context": {
+      "acoustic": 259.51,
+      "lm": 95.24,
+      "total": 354.75
+    },
+    "acoustic": -688.97,
+    "lm": 7.36,
+    "total": -681.61
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 6,
+    "hyp_index": 1,
+    "correct": "здесь",
+    "wrong": "по",
+    "clean_context": {
+      "acoustic": 244.03,
+      "lm": 35.21,
+      "total": 279.24
+    },
+    "acoustic": -185.04,
+    "lm": -10.45,
+    "total": -195.49
+  },
+  {
+    "path": "validation/validation-00000-of-00001-637.wav",
+    "ref_index": 5,
+    "hyp_index": 0,
+    "correct": "пылает",
+    "wrong": "небе",
+    "clean_context": {
+      "acoustic": 401.45,
+      "lm": -8.02,
+      "total": 393.43
+    },
+    "acoustic": -148.26,
+    "lm": -15.09,
+    "total": -163.35
+  },
+  {
+    "path": "validation/validation-00000-of-00001-726.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "горы",
+    "wrong": "загар",
+    "clean_context": {
+      "acoustic": 28.48,
+      "lm": 16.42,
+      "total": 44.89
+    },
+    "acoustic": -146.06,
+    "lm": -14.43,
+    "total": -160.49
+  },
+  {
+    "path": "validation/validation-00000-of-00001-726.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "за",
+    "wrong": "и",
+    "clean_context": {
+      "acoustic": 91.32,
+      "lm": -8.54,
+      "total": 82.77
+    },
+    "acoustic": -81.78,
+    "lm": -30.8,
+    "total": -112.58
+  },
+  {
+    "path": "validation/validation-00000-of-00001-746.wav",
+    "ref_index": 6,
+    "hyp_index": 3,
+    "correct": "иль",
+    "wrong": "или",
+    "clean_context": {
+      "acoustic": 9.17,
+      "lm": -37.02,
+      "total": -27.85
+    },
+    "acoustic": 9.17,
+    "lm": -37.02,
+    "total": -27.85
+  },
+  {
+    "path": "validation/validation-00000-of-00001-746.wav",
+    "ref_index": 4,
+    "hyp_index": 1,
+    "correct": "не",
+    "wrong": "запомни",
+    "clean_context": {
+      "acoustic": 221.0,
+      "lm": 31.33,
+      "total": 252.33
+    },
+    "acoustic": -322.07,
+    "lm": 49.95,
+    "total": -272.11
+  },
+  {
+    "path": "validation/validation-00000-of-00001-746.wav",
+    "ref_index": 3,
+    "hyp_index": 0,
+    "correct": "мой",
+    "wrong": "тишина",
+    "clean_context": {
+      "acoustic": 196.46,
+      "lm": 14.67,
+      "total": 211.13
+    },
+    "acoustic": -376.81,
+    "lm": 8.12,
+    "total": -368.69
+  },
+  {
+    "path": "validation/validation-00000-of-00001-758.wav",
+    "ref_index": 5,
+    "hyp_index": 3,
+    "correct": "он",
+    "wrong": "знаменитой",
+    "clean_context": {
+      "acoustic": 234.02,
+      "lm": 11.7,
+      "total": 245.72
+    },
+    "acoustic": -348.69,
+    "lm": -34.64,
+    "total": -383.33
+  },
+  {
+    "path": "validation/validation-00000-of-00001-758.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "он",
+    "wrong": "воспитан",
+    "clean_context": {
+      "acoustic": 189.43,
+      "lm": -20.13,
+      "total": 169.3
+    },
+    "acoustic": -385.36,
+    "lm": -23.21,
+    "total": -408.58
+  },
+  {
+    "path": "validation/validation-00000-of-00001-758.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "мыслит",
+    "wrong": "я",
+    "clean_context": {
+      "acoustic": 288.74,
+      "lm": 9.38,
+      "total": 298.12
+    },
+    "acoustic": -178.29,
+    "lm": -36.68,
+    "total": -214.97
+  },
+  {
+    "path": "validation/validation-00000-of-00001-762.wav",
+    "ref_index": 7,
+    "hyp_index": 7,
+    "correct": "домой",
+    "wrong": "дамой",
+    "clean_context": {
+      "acoustic": -15.87,
+      "lm": -7.99,
+      "total": -23.86
+    },
+    "acoustic": -15.87,
+    "lm": -7.98,
+    "total": -23.86
+  },
+  {
+    "path": "validation/validation-00000-of-00001-762.wav",
+    "ref_index": 5,
+    "hyp_index": 5,
+    "correct": "приходит",
+    "wrong": "приходят",
+    "clean_context": {
+      "acoustic": -7.19,
+      "lm": -12.41,
+      "total": -19.6
+    },
+    "acoustic": -7.19,
+    "lm": -12.41,
+    "total": -19.6
+  },
+  {
+    "path": "validation/validation-00000-of-00001-762.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "бледен",
+    "wrong": "более",
+    "clean_context": {
+      "acoustic": -38.45,
+      "lm": 60.54,
+      "total": 22.1
+    },
+    "acoustic": -38.45,
+    "lm": 60.55,
+    "total": 22.1
+  },
+  {
+    "path": "validation/validation-00000-of-00001-790.wav",
+    "ref_index": 5,
+    "hyp_index": 5,
+    "correct": "глаголы",
+    "wrong": "глагола",
+    "clean_context": {
+      "acoustic": -17.44,
+      "lm": -3.18,
+      "total": -20.62
+    },
+    "acoustic": -17.44,
+    "lm": -3.17,
+    "total": -20.62
+  },
+  {
+    "path": "validation/validation-00000-of-00001-790.wav",
+    "ref_index": 4,
+    "hyp_index": 4,
+    "correct": "брать",
+    "wrong": "драть",
+    "clean_context": {
+      "acoustic": -25.17,
+      "lm": 10.36,
+      "total": -14.81
+    },
+    "acoustic": -26.31,
+    "lm": 2.28,
+    "total": -24.04
+  },
+  {
+    "path": "validation/validation-00000-of-00001-790.wav",
+    "ref_index": 3,
+    "hyp_index": 3,
+    "correct": "буду",
+    "wrong": "свобода",
+    "clean_context": {
+      "acoustic": 28.69,
+      "lm": 15.28,
+      "total": 43.97
+    },
+    "acoustic": -204.97,
+    "lm": 7.2,
+    "total": -197.78
+  },
+  {
+    "path": "validation/validation-00000-of-00001-790.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "рифмы",
+    "wrong": "вы",
+    "clean_context": {
+      "acoustic": 142.82,
+      "lm": 4.67,
+      "total": 147.49
+    },
+    "acoustic": -109.93,
+    "lm": -39.32,
+    "total": -149.26
+  },
+  {
+    "path": "validation/validation-00000-of-00001-790.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "в",
+    "wrong": "ныне",
+    "clean_context": {
+      "acoustic": 85.63,
+      "lm": 33.25,
+      "total": 118.87
+    },
+    "acoustic": -381.97,
+    "lm": -40.11,
+    "total": -422.09
+  },
+  {
+    "path": "validation/validation-00000-of-00001-790.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "отныне",
+    "wrong": "а",
+    "clean_context": {
+      "acoustic": 307.88,
+      "lm": 4.76,
+      "total": 312.64
+    },
+    "acoustic": -173.99,
+    "lm": -24.59,
+    "total": -198.59
+  },
+  {
+    "path": "validation/validation-00000-of-00001-839.wav",
+    "ref_index": 8,
+    "hyp_index": 8,
+    "correct": "молода",
+    "wrong": "лада",
+    "clean_context": {
+      "acoustic": 33.55,
+      "lm": 0.92,
+      "total": 34.46
+    },
+    "acoustic": -46.19,
+    "lm": 0.92,
+    "total": -45.27
+  },
+  {
+    "path": "validation/validation-00000-of-00001-839.wav",
+    "ref_index": 7,
+    "hyp_index": 7,
+    "correct": "богата",
+    "wrong": "богатому",
+    "clean_context": {
+      "acoustic": 24.91,
+      "lm": 94.57,
+      "total": 119.47
+    },
+    "acoustic": -54.83,
+    "lm": 4.59,
+    "total": -50.25
+  },
+  {
+    "path": "validation/validation-00000-of-00001-839.wav",
+    "ref_index": 6,
+    "hyp_index": 6,
+    "correct": "была",
+    "wrong": "данного",
+    "clean_context": {
+      "acoustic": 4.99,
+      "lm": 82.31,
+      "total": 87.29
+    },
+    "acoustic": -229.24,
+    "lm": -13.96,
+    "total": -243.21
+  },
+  {
+    "path": "validation/validation-00000-of-00001-839.wav",
+    "ref_index": 5,
+    "hyp_index": 5,
+    "correct": "она",
+    "wrong": "в",
+    "clean_context": {
+      "acoustic": 169.65,
+      "lm": 44.31,
+      "total": 213.94
+    },
+    "acoustic": -64.59,
+    "lm": -23.03,
+    "total": -87.63
+  },
+  {
+    "path": "validation/validation-00000-of-00001-839.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "звали",
+    "wrong": "царя",
+    "clean_context": {
+      "acoustic": -10.27,
+      "lm": -12.41,
+      "total": -22.7
+    },
+    "acoustic": -10.28,
+    "lm": -12.41,
+    "total": -22.7
+  },
+  {
+    "path": "validation/validation-00000-of-00001-851.wav",
+    "ref_index": 12,
+    "hyp_index": 10,
+    "correct": "внесла",
+    "wrong": "выслали",
+    "clean_context": {
+      "acoustic": 14.54,
+      "lm": -16.68,
+      "total": -2.14
+    },
+    "acoustic": 14.53,
+    "lm": -16.67,
+    "total": -2.14
+  },
+  {
+    "path": "validation/validation-00000-of-00001-851.wav",
+    "ref_index": 8,
+    "hyp_index": 6,
+    "correct": "в",
+    "wrong": "ну",
+    "clean_context": {
+      "acoustic": 68.51,
+      "lm": 40.14,
+      "total": 108.65
+    },
+    "acoustic": -69.05,
+    "lm": 40.53,
+    "total": -28.52
+  },
+  {
+    "path": "validation/validation-00000-of-00001-851.wav",
+    "ref_index": 7,
+    "hyp_index": 5,
+    "correct": "верно",
+    "wrong": "меня",
+    "clean_context": {
+      "acoustic": 79.92,
+      "lm": -35.9,
+      "total": 44.02
+    },
+    "acoustic": -128.03,
+    "lm": -86.98,
+    "total": -215.01
+  },
+  {
+    "path": "validation/validation-00000-of-00001-851.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "графиня",
+    "wrong": "графине",
+    "clean_context": {
+      "acoustic": -26.05,
+      "lm": 8.42,
+      "total": -17.63
+    },
+    "acoustic": -26.05,
+    "lm": 8.42,
+    "total": -17.63
+  },
+  {
+    "path": "validation/validation-00000-of-00001-851.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "знать",
+    "wrong": "таскали",
+    "clean_context": {
+      "acoustic": -1.22,
+      "lm": 11.16,
+      "total": 9.94
+    },
+    "acoustic": -168.44,
+    "lm": 7.46,
+    "total": -160.98
+  },
+  {
+    "path": "validation/validation-00000-of-00001-851.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "это",
+    "wrong": "на",
+    "clean_context": {
+      "acoustic": 28.36,
+      "lm": 13.4,
+      "total": 41.76
+    },
+    "acoustic": -179.2,
+    "lm": -6.73,
+    "total": -185.93
+  },
+  {
+    "path": "validation/validation-00000-of-00001-889.wav",
+    "ref_index": 6,
+    "hyp_index": 4,
+    "correct": "страшно",
+    "wrong": "наша",
+    "clean_context": {
+      "acoustic": 69.97,
+      "lm": 5.17,
+      "total": 75.14
+    },
+    "acoustic": -28.97,
+    "lm": -4.9,
+    "total": -33.88
+  },
+  {
+    "path": "validation/validation-00000-of-00001-889.wav",
+    "ref_index": 5,
+    "hyp_index": 3,
+    "correct": "то",
+    "wrong": "статус",
+    "clean_context": {
+      "acoustic": 106.02,
+      "lm": 36.67,
+      "total": 142.69
+    },
+    "acoustic": -255.37,
+    "lm": -23.34,
+    "total": -278.71
+  },
+  {
+    "path": "validation/validation-00000-of-00001-889.wav",
+    "ref_index": 4,
+    "hyp_index": 2,
+    "correct": "что",
+    "wrong": "не",
+    "clean_context": {
+      "acoustic": 186.31,
+      "lm": -62.28,
+      "total": 124.02
+    },
+    "acoustic": -264.77,
+    "lm": -16.82,
+    "total": -281.59
+  },
+  {
+    "path": "validation/validation-00000-of-00001-889.wav",
+    "ref_index": 3,
+    "hyp_index": 1,
+    "correct": "мне",
+    "wrong": "дамой",
+    "clean_context": {
+      "acoustic": 140.05,
+      "lm": 66.23,
+      "total": 206.28
+    },
+    "acoustic": -282.49,
+    "lm": -26.33,
+    "total": -308.82
+  },
+  {
+    "path": "validation/validation-00000-of-00001-889.wav",
+    "ref_index": 2,
+    "hyp_index": 0,
+    "correct": "домой",
+    "wrong": "ясного",
+    "clean_context": {
+      "acoustic": 241.58,
+      "lm": 23.25,
+      "total": 264.83
+    },
+    "acoustic": -393.95,
+    "lm": -0.4,
+    "total": -394.36
+  },
+  {
+    "path": "validation/validation-00000-of-00001-915.wav",
+    "ref_index": 5,
+    "hyp_index": 2,
+    "correct": "смерть",
+    "wrong": "насмерть",
+    "clean_context": {
+      "acoustic": 51.24,
+      "lm": 75.6,
+      "total": 126.84
+    },
+    "acoustic": -62.52,
+    "lm": 36.81,
+    "total": -25.7
+  },
+  {
+    "path": "validation/validation-00000-of-00001-915.wav",
+    "ref_index": 4,
+    "hyp_index": 1,
+    "correct": "на",
+    "wrong": "подражая",
+    "clean_context": {
+      "acoustic": 325.92,
+      "lm": 21.46,
+      "total": 347.39
+    },
+    "acoustic": -476.65,
+    "lm": 33.0,
+    "total": -443.64
+  },
+  {
+    "path": "validation/validation-00000-of-00001-915.wav",
+    "ref_index": 3,
+    "hyp_index": 0,
+    "correct": "я",
+    "wrong": "скажешь",
+    "clean_context": {
+      "acoustic": 277.78,
+      "lm": 20.59,
+      "total": 298.38
+    },
+    "acoustic": -436.19,
+    "lm": 43.02,
+    "total": -393.15
+  },
+  {
+    "path": "validation/validation-00000-of-00001-934.wav",
+    "ref_index": 6,
+    "hyp_index": 6,
+    "correct": "вы",
+    "wrong": "во",
+    "clean_context": {
+      "acoustic": -8.78,
+      "lm": 31.45,
+      "total": 22.67
+    },
+    "acoustic": -8.78,
+    "lm": 47.31,
+    "total": 38.52
+  },
+  {
+    "path": "validation/validation-00000-of-00001-934.wav",
+    "ref_index": 5,
+    "hyp_index": 5,
+    "correct": "искусства",
+    "wrong": "искусство",
+    "clean_context": {
+      "acoustic": -26.4,
+      "lm": 3.99,
+      "total": -22.41
+    },
+    "acoustic": -26.4,
+    "lm": 19.84,
+    "total": -6.57
+  },
+  {
+    "path": "validation/validation-00000-of-00001-934.wav",
+    "ref_index": 3,
+    "hyp_index": 3,
+    "correct": "средства",
+    "wrong": "стресса",
+    "clean_context": {
+      "acoustic": -7.81,
+      "lm": 5.18,
+      "total": -2.63
+    },
+    "acoustic": -7.81,
+    "lm": 5.18,
+    "total": -2.64
+  },
+  {
+    "path": "validation/validation-00000-of-00001-934.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "слезы",
+    "wrong": "слёзы",
+    "clean_context": {
+      "acoustic": -83.83,
+      "lm": 11.33,
+      "total": -72.5
+    },
+    "acoustic": -83.83,
+    "lm": 11.33,
+    "total": -72.51
+  },
+  {
+    "path": "validation/validation-00000-of-00001-935.wav",
+    "ref_index": 9,
+    "hyp_index": 9,
+    "correct": "про",
+    "wrong": "при",
+    "clean_context": {
+      "acoustic": -29.41,
+      "lm": -7.13,
+      "total": -36.54
+    },
+    "acoustic": -29.42,
+    "lm": -7.12,
+    "total": -36.54
+  },
+  {
+    "path": "validation/validation-00000-of-00001-935.wav",
+    "ref_index": 7,
+    "hyp_index": 7,
+    "correct": "меж",
+    "wrong": "лишь",
+    "clean_context": {
+      "acoustic": 4.94,
+      "lm": -75.92,
+      "total": -70.98
+    },
+    "acoustic": 4.93,
+    "lm": -75.91,
+    "total": -70.98
+  },
+  {
+    "path": "validation/validation-00000-of-00001-935.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "холодны",
+    "wrong": "холодный",
+    "clean_context": {
+      "acoustic": -4.08,
+      "lm": -10.4,
+      "total": -14.48
+    },
+    "acoustic": -4.09,
+    "lm": -10.39,
+    "total": -14.48
+  },
+  {
+    "path": "validation/validation-00000-of-00001-935.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "вы",
+    "wrong": "по",
+    "clean_context": {
+      "acoustic": -16.9,
+      "lm": -15.78,
+      "total": -32.68
+    },
+    "acoustic": -16.91,
+    "lm": -15.78,
+    "total": -32.68
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 12,
+    "hyp_index": 15,
+    "correct": "нет",
+    "wrong": "станет",
+    "clean_context": {
+      "acoustic": 16.75,
+      "lm": 29.74,
+      "total": 46.48
+    },
+    "acoustic": -29.42,
+    "lm": -11.0,
+    "total": -40.43
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 11,
+    "hyp_index": 14,
+    "correct": "нет",
+    "wrong": "мне",
+    "clean_context": {
+      "acoustic": 35.64,
+      "lm": -20.66,
+      "total": 14.98
+    },
+    "acoustic": -10.53,
+    "lm": -61.39,
+    "total": -71.93
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 9,
+    "hyp_index": 12,
+    "correct": "завтра",
+    "wrong": "второй",
+    "clean_context": {
+      "acoustic": 234.96,
+      "lm": -17.71,
+      "total": 217.25
+    },
+    "acoustic": -25.6,
+    "lm": -14.46,
+    "total": -40.07
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 8,
+    "hyp_index": 11,
+    "correct": "как",
+    "wrong": "кавказа",
+    "clean_context": {
+      "acoustic": 45.15,
+      "lm": 66.88,
+      "total": 112.03
+    },
+    "acoustic": -215.4,
+    "lm": -19.89,
+    "total": -235.31
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 7,
+    "hyp_index": 10,
+    "correct": "умрет",
+    "wrong": "в",
+    "clean_context": {
+      "acoustic": 255.29,
+      "lm": 116.76,
+      "total": 372.05
+    },
+    "acoustic": -154.43,
+    "lm": -46.24,
+    "total": -200.68
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 6,
+    "hyp_index": 9,
+    "correct": "он",
+    "wrong": "проводят",
+    "clean_context": {
+      "acoustic": 26.61,
+      "lm": 87.57,
+      "total": 114.18
+    },
+    "acoustic": -383.11,
+    "lm": -40.97,
+    "total": -424.09
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 5,
+    "hyp_index": 8,
+    "correct": "завтра",
+    "wrong": "страх",
+    "clean_context": {
+      "acoustic": 242.69,
+      "lm": 19.48,
+      "total": 262.17
+    },
+    "acoustic": -64.5,
+    "lm": -72.07,
+    "total": -136.58
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 4,
+    "hyp_index": 7,
+    "correct": "и",
+    "wrong": "за",
+    "clean_context": {
+      "acoustic": 89.81,
+      "lm": 25.21,
+      "total": 115.02
+    },
+    "acoustic": -236.3,
+    "lm": -57.39,
+    "total": -293.7
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 3,
+    "hyp_index": 6,
+    "correct": "брата",
+    "wrong": "не",
+    "clean_context": {
+      "acoustic": 412.04,
+      "lm": 38.04,
+      "total": 450.08
+    },
+    "acoustic": -138.23,
+    "lm": -147.47,
+    "total": -285.71
+  },
+  {
+    "path": "validation/validation-00000-of-00001-942.wav",
+    "ref_index": 0,
+    "hyp_index": 1,
+    "correct": "спасти",
+    "wrong": "гости",
+    "clean_context": {
+      "acoustic": 46.71,
+      "lm": -20.34,
+      "total": 26.37
+    },
+    "acoustic": -25.05,
+    "lm": -51.34,
+    "total": -76.4
+  },
+  {
+    "path": "validation/validation-00000-of-00001-943.wav",
+    "ref_index": 7,
+    "hyp_index": 5,
+    "correct": "можно",
+    "wrong": "масла",
+    "clean_context": {
+      "acoustic": -27.5,
+      "lm": 29.32,
+      "total": 1.82
+    },
+    "acoustic": -27.5,
+    "lm": 9.81,
+    "total": -17.69
+  },
+  {
+    "path": "validation/validation-00000-of-00001-943.wav",
+    "ref_index": 6,
+    "hyp_index": 4,
+    "correct": "не",
+    "wrong": "вони",
+    "clean_context": {
+      "acoustic": 65.91,
+      "lm": 17.99,
+      "total": 83.9
+    },
+    "acoustic": -212.46,
+    "lm": 42.59,
+    "total": -169.87
+  },
+  {
+    "path": "validation/validation-00000-of-00001-943.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "еще",
+    "wrong": "вещах",
+    "clean_context": {
+      "acoustic": -22.41,
+      "lm": 67.81,
+      "total": 45.4
+    },
+    "acoustic": -16.26,
+    "lm": -56.68,
+    "total": -72.94
+  },
+  {
+    "path": "validation/validation-00000-of-00001-943.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "готов",
+    "wrong": "некоторых",
+    "clean_context": {
+      "acoustic": 82.41,
+      "lm": 78.59,
+      "total": 161.0
+    },
+    "acoustic": -84.34,
+    "lm": -99.05,
+    "total": -183.39
+  },
+  {
+    "path": "validation/validation-00000-of-00001-943.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "не",
+    "wrong": "о",
+    "clean_context": {
+      "acoustic": 98.81,
+      "lm": 95.26,
+      "total": 194.07
+    },
+    "acoustic": -121.35,
+    "lm": -36.92,
+    "total": -158.27
+  },
+  {
+    "path": "validation/validation-00000-of-00001-962.wav",
+    "ref_index": 5,
+    "hyp_index": 3,
+    "correct": "волей",
+    "wrong": "уволить",
+    "clean_context": {
+      "acoustic": -10.43,
+      "lm": -0.19,
+      "total": -10.62
+    },
+    "acoustic": -56.47,
+    "lm": -0.19,
+    "total": -56.66
+  },
+  {
+    "path": "validation/validation-00000-of-00001-962.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "небу",
+    "wrong": "ближнего",
+    "clean_context": {
+      "acoustic": 91.82,
+      "lm": 0.69,
+      "total": 92.52
+    },
+    "acoustic": -82.02,
+    "lm": 0.69,
+    "total": -81.33
+  },
+  {
+    "path": "validation/validation-00000-of-00001-969.wav",
+    "ref_index": 5,
+    "hyp_index": 5,
+    "correct": "простить",
+    "wrong": "растить",
+    "clean_context": {
+      "acoustic": -0.97,
+      "lm": -0.69,
+      "total": -1.66
+    },
+    "acoustic": -0.98,
+    "lm": -0.69,
+    "total": -1.67
+  },
+  {
+    "path": "validation/validation-00000-of-00001-969.wav",
+    "ref_index": 3,
+    "hyp_index": 3,
+    "correct": "нельзя",
+    "wrong": "неся",
+    "clean_context": {
+      "acoustic": -17.45,
+      "lm": 9.92,
+      "total": -7.53
+    },
+    "acoustic": -17.45,
+    "lm": 9.92,
+    "total": -7.54
+  },
+  {
+    "path": "validation/validation-00000-of-00001-969.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "простить",
+    "wrong": "из",
+    "clean_context": {
+      "acoustic": 139.64,
+      "lm": -32.88,
+      "total": 106.76
+    },
+    "acoustic": -155.67,
+    "lm": -35.06,
+    "total": -190.73
+  },
+  {
+    "path": "validation/validation-00000-of-00001-969.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "же",
+    "wrong": "запрос",
+    "clean_context": {
+      "acoustic": 121.71,
+      "lm": 20.15,
+      "total": 141.85
+    },
+    "acoustic": -173.6,
+    "lm": 17.97,
+    "total": -155.63
+  },
+  {
+    "path": "validation/validation-00000-of-00001-973.wav",
+    "ref_index": 4,
+    "hyp_index": 2,
+    "correct": "плотью",
+    "wrong": "оплате",
+    "clean_context": {
+      "acoustic": -6.03,
+      "lm": 1.37,
+      "total": -4.65
+    },
+    "acoustic": -65.78,
+    "lm": 1.37,
+    "total": -64.4
+  },
+  {
+    "path": "validation/validation-00000-of-00001-973.wav",
+    "ref_index": 3,
+    "hyp_index": 1,
+    "correct": "я",
+    "wrong": "душой",
+    "clean_context": {
+      "acoustic": 137.82,
+      "lm": 23.55,
+      "total": 161.37
+    },
+    "acoustic": -358.01,
+    "lm": 23.55,
+    "total": -334.45
+  },
+  {
+    "path": "validation/validation-00000-of-00001-973.wav",
+    "ref_index": 2,
+    "hyp_index": 0,
+    "correct": "душою",
+    "wrong": "карету",
+    "clean_context": {
+      "acoustic": 274.48,
+      "lm": 0.25,
+      "total": 274.73
+    },
+    "acoustic": -305.97,
+    "lm": 0.25,
+    "total": -305.72
+  },
+  {
+    "path": "validation/validation-00000-of-00001-975.wav",
+    "ref_index": 12,
+    "hyp_index": 10,
+    "correct": "ль",
+    "wrong": "серной",
+    "clean_context": {
+      "acoustic": 79.97,
+      "lm": 13.93,
+      "total": 93.9
+    },
+    "acoustic": -269.71,
+    "lm": 29.52,
+    "total": -240.2
+  },
+  {
+    "path": "validation/validation-00000-of-00001-975.wav",
+    "ref_index": 11,
+    "hyp_index": 9,
+    "correct": "милосердие",
+    "wrong": "время",
+    "clean_context": {
+      "acoustic": 251.0,
+      "lm": -68.69,
+      "total": 182.31
+    },
+    "acoustic": -226.76,
+    "lm": -15.78,
+    "total": -242.55
+  },
+  {
+    "path": "validation/validation-00000-of-00001-975.wav",
+    "ref_index": 8,
+    "hyp_index": 7,
+    "correct": "спасти",
+    "wrong": "соседи",
+    "clean_context": {
+      "acoustic": 1.1,
+      "lm": 9.26,
+      "total": 10.35
+    },
+    "acoustic": 1.1,
+    "lm": -70.31,
+    "total": -69.22
+  },
+  {
+    "path": "validation/validation-00000-of-00001-975.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "казнь",
+    "wrong": "и",
+    "clean_context": {
+      "acoustic": 133.51,
+      "lm": 77.22,
+      "total": 210.73
+    },
+    "acoustic": -84.89,
+    "lm": -54.28,
+    "total": -139.18
+  },
+  {
+    "path": "validation/validation-00000-of-00001-975.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "на",
+    "wrong": "казни",
+    "clean_context": {
+      "acoustic": 104.22,
+      "lm": 38.29,
+      "total": 142.51
+    },
+    "acoustic": -110.56,
+    "lm": -21.79,
+    "total": -132.35
+  },
+  {
+    "path": "validation/validation-00000-of-00001-975.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "осужден",
+    "wrong": "создана",
+    "clean_context": {
+      "acoustic": 57.03,
+      "lm": 1.22,
+      "total": 58.25
+    },
+    "acoustic": -43.04,
+    "lm": -6.93,
+    "total": -49.98
+  },
+  {
+    "path": "validation/validation-00000-of-00001-975.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "брат",
+    "wrong": "брата",
+    "clean_context": {
+      "acoustic": -20.43,
+      "lm": -2.09,
+      "total": -22.53
+    },
+    "acoustic": -20.43,
+    "lm": -12.67,
+    "total": -33.11
+  },
+  {
+    "path": "validation/validation-00000-of-00001-975.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "том",
+    "wrong": "то",
+    "clean_context": {
+      "acoustic": 18.86,
+      "lm": 55.63,
+      "total": 74.49
+    },
+    "acoustic": 18.86,
+    "lm": -24.63,
+    "total": -5.79
+  },
+  {
+    "path": "validation/validation-00000-of-00001-975.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "в",
+    "wrong": "идеалов",
+    "clean_context": {
+      "acoustic": 273.09,
+      "lm": 66.39,
+      "total": 339.48
+    },
+    "acoustic": -308.05,
+    "lm": -12.13,
+    "total": -320.2
+  },
+  {
+    "path": "validation/validation-00000-of-00001-981.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "точно",
+    "wrong": "покраснев",
+    "clean_context": {
+      "acoustic": 54.16,
+      "lm": 21.27,
+      "total": 75.43
+    },
+    "acoustic": -174.38,
+    "lm": 23.39,
+    "total": -150.99
+  },
+  {
+    "path": "validation/validation-00000-of-00001-981.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "ему",
+    "wrong": "мы",
+    "clean_context": {
+      "acoustic": 41.78,
+      "lm": 2.62,
+      "total": 44.39
+    },
+    "acoustic": -62.37,
+    "lm": 1.75,
+    "total": -60.62
+  },
+  {
+    "path": "validation/validation-00000-of-00001-981.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "изрек",
+    "wrong": "строки",
+    "clean_context": {
+      "acoustic": -45.74,
+      "lm": -22.68,
+      "total": -68.43
+    },
+    "acoustic": -149.89,
+    "lm": -23.55,
+    "total": -173.44
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1001.wav",
+    "ref_index": 4,
+    "hyp_index": 2,
+    "correct": "стремлению",
+    "wrong": "стремления",
+    "clean_context": {
+      "acoustic": -18.63,
+      "lm": -7.99,
+      "total": -26.62
+    },
+    "acoustic": -18.63,
+    "lm": -7.99,
+    "total": -26.62
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1001.wav",
+    "ref_index": 3,
+    "hyp_index": 1,
+    "correct": "дал",
+    "wrong": "самолета",
+    "clean_context": {
+      "acoustic": 103.02,
+      "lm": 26.38,
+      "total": 129.4
+    },
+    "acoustic": -388.85,
+    "lm": 3.88,
+    "total": -384.97
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1033.wav",
+    "ref_index": 11,
+    "hyp_index": 8,
+    "correct": "меньший",
+    "wrong": "местный",
+    "clean_context": {
+      "acoustic": 8.9,
+      "lm": -11.94,
+      "total": -3.04
+    },
+    "acoustic": 8.89,
+    "lm": -11.94,
+    "total": -3.04
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1033.wav",
+    "ref_index": 7,
+    "hyp_index": 4,
+    "correct": "семи",
+    "wrong": "семье",
+    "clean_context": {
+      "acoustic": -4.78,
+      "lm": 5.07,
+      "total": 0.29
+    },
+    "acoustic": -4.78,
+    "lm": -3.63,
+    "total": -8.41
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1033.wav",
+    "ref_index": 6,
+    "hyp_index": 3,
+    "correct": "из",
+    "wrong": "перейти",
+    "clean_context": {
+      "acoustic": -34.93,
+      "lm": 39.92,
+      "total": 4.99
+    },
+    "acoustic": -123.42,
+    "lm": 31.21,
+    "total": -92.19
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1033.wav",
+    "ref_index": 2,
+    "hyp_index": 0,
+    "correct": "этом",
+    "wrong": "переводом",
+    "clean_context": {
+      "acoustic": 33.21,
+      "lm": 74.63,
+      "total": 107.85
+    },
+    "acoustic": -177.03,
+    "lm": 6.57,
+    "total": -170.44
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1043.wav",
+    "ref_index": 11,
+    "hyp_index": 10,
+    "correct": "одной",
+    "wrong": "головы",
+    "clean_context": {
+      "acoustic": 23.46,
+      "lm": 34.87,
+      "total": 58.32
+    },
+    "acoustic": -22.98,
+    "lm": -17.1,
+    "total": -40.08
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1043.wav",
+    "ref_index": 10,
+    "hyp_index": 9,
+    "correct": "ни",
+    "wrong": "уровня",
+    "clean_context": {
+      "acoustic": 30.01,
+      "lm": 10.84,
+      "total": 40.84
+    },
+    "acoustic": -131.91,
+    "lm": -34.48,
+    "total": -166.4
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1043.wav",
+    "ref_index": 9,
+    "hyp_index": 8,
+    "correct": "уж",
+    "wrong": "сажен",
+    "clean_context": {
+      "acoustic": 122.78,
+      "lm": 32.51,
+      "total": 155.28
+    },
+    "acoustic": -292.75,
+    "lm": 12.51,
+    "total": -280.25
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1043.wav",
+    "ref_index": 8,
+    "hyp_index": 7,
+    "correct": "жизнь",
+    "wrong": "г",
+    "clean_context": {
+      "acoustic": 176.15,
+      "lm": -12.28,
+      "total": 163.86
+    },
+    "acoustic": -184.6,
+    "lm": -15.55,
+    "total": -200.16
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1043.wav",
+    "ref_index": 7,
+    "hyp_index": 6,
+    "correct": "за",
+    "wrong": "мне",
+    "clean_context": {
+      "acoustic": 111.62,
+      "lm": 7.89,
+      "total": 119.5
+    },
+    "acoustic": -173.78,
+    "lm": -3.05,
+    "total": -176.84
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1043.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "имею",
+    "wrong": "твоей",
+    "clean_context": {
+      "acoustic": 106.94,
+      "lm": 3.88,
+      "total": 110.81
+    },
+    "acoustic": -227.84,
+    "lm": -3.78,
+    "total": -231.63
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1043.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "молитв",
+    "wrong": "манит",
+    "clean_context": {
+      "acoustic": -7.84,
+      "lm": 3.81,
+      "total": -4.04
+    },
+    "acoustic": -7.84,
+    "lm": 3.81,
+    "total": -4.04
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1043.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "тысячу",
+    "wrong": "пресечь",
+    "clean_context": {
+      "acoustic": -21.2,
+      "lm": -16.4,
+      "total": -37.6
+    },
+    "acoustic": -21.2,
+    "lm": -16.39,
+    "total": -37.6
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1050.wav",
+    "ref_index": 11,
+    "hyp_index": 9,
+    "correct": "свято",
+    "wrong": "святая",
+    "clean_context": {
+      "acoustic": -10.02,
+      "lm": 1.74,
+      "total": -8.28
+    },
+    "acoustic": -10.02,
+    "lm": -0.19,
+    "total": -10.21
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1050.wav",
+    "ref_index": 10,
+    "hyp_index": 8,
+    "correct": "ты",
+    "wrong": "это",
+    "clean_context": {
+      "acoustic": 25.35,
+      "lm": -41.01,
+      "total": -15.66
+    },
+    "acoustic": -40.0,
+    "lm": -18.72,
+    "total": -58.71
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1050.wav",
+    "ref_index": 9,
+    "hyp_index": 7,
+    "correct": "исполнила",
+    "wrong": "спорил",
+    "clean_context": {
+      "acoustic": -2.21,
+      "lm": -2.04,
+      "total": -4.25
+    },
+    "acoustic": -67.56,
+    "lm": 22.18,
+    "total": -45.37
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1050.wav",
+    "ref_index": 8,
+    "hyp_index": 6,
+    "correct": "долг",
+    "wrong": "сладок",
+    "clean_context": {
+      "acoustic": 139.12,
+      "lm": 30.13,
+      "total": 169.25
+    },
+    "acoustic": -206.07,
+    "lm": 13.24,
+    "total": -192.82
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1050.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "ты",
+    "wrong": "две",
+    "clean_context": {
+      "acoustic": -27.87,
+      "lm": -11.23,
+      "total": -39.1
+    },
+    "acoustic": -27.88,
+    "lm": -11.23,
+    "total": -39.1
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1050.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "все",
+    "wrong": "сошелся",
+    "clean_context": {
+      "acoustic": 100.23,
+      "lm": 54.32,
+      "total": 154.55
+    },
+    "acoustic": -375.92,
+    "lm": 38.96,
+    "total": -336.97
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1118.wav",
+    "ref_index": 6,
+    "hyp_index": 6,
+    "correct": "вздыхал",
+    "wrong": "дышал",
+    "clean_context": {
+      "acoustic": -19.77,
+      "lm": -15.32,
+      "total": -35.09
+    },
+    "acoustic": -19.78,
+    "lm": -15.32,
+    "total": -35.09
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1118.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "святой",
+    "wrong": "цвета",
+    "clean_context": {
+      "acoustic": -84.9,
+      "lm": 4.91,
+      "total": -79.99
+    },
+    "acoustic": -84.91,
+    "lm": 4.91,
+    "total": -79.99
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1120.wav",
+    "ref_index": 7,
+    "hyp_index": 5,
+    "correct": "ворчит",
+    "wrong": "достиг",
+    "clean_context": {
+      "acoustic": -128.76,
+      "lm": -10.67,
+      "total": -139.42
+    },
+    "acoustic": -128.76,
+    "lm": -10.67,
+    "total": -139.42
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1120.wav",
+    "ref_index": 5,
+    "hyp_index": 3,
+    "correct": "с",
+    "wrong": "показан",
+    "clean_context": {
+      "acoustic": 124.75,
+      "lm": 119.39,
+      "total": 244.14
+    },
+    "acoustic": -254.54,
+    "lm": 18.42,
+    "total": -236.12
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1120.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "уж",
+    "wrong": "уже",
+    "clean_context": {
+      "acoustic": -5.76,
+      "lm": -2.82,
+      "total": -8.58
+    },
+    "acoustic": -5.76,
+    "lm": -2.82,
+    "total": -8.58
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1123.wav",
+    "ref_index": 3,
+    "hyp_index": 3,
+    "correct": "тому",
+    "wrong": "дома",
+    "clean_context": {
+      "acoustic": -14.0,
+      "lm": -4.99,
+      "total": -18.98
+    },
+    "acoustic": -13.99,
+    "lm": -4.99,
+    "total": -18.99
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1123.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "скучал",
+    "wrong": "стучал",
+    "clean_context": {
+      "acoustic": -3.25,
+      "lm": 1.07,
+      "total": -2.17
+    },
+    "acoustic": -3.24,
+    "lm": 1.07,
+    "total": -2.18
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1136.wav",
+    "ref_index": 5,
+    "hyp_index": 5,
+    "correct": "милее",
+    "wrong": "мире",
+    "clean_context": {
+      "acoustic": 10.62,
+      "lm": -15.54,
+      "total": -4.92
+    },
+    "acoustic": 10.62,
+    "lm": -15.54,
+    "total": -4.92
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1149.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "знал",
+    "wrong": "узнал",
+    "clean_context": {
+      "acoustic": 4.18,
+      "lm": -3.43,
+      "total": 0.75
+    },
+    "acoustic": -8.43,
+    "lm": -3.72,
+    "total": -12.15
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1149.wav",
+    "ref_index": 3,
+    "hyp_index": 3,
+    "correct": "делать",
+    "wrong": "делай",
+    "clean_context": {
+      "acoustic": -6.65,
+      "lm": 26.87,
+      "total": 20.22
+    },
+    "acoustic": -6.65,
+    "lm": -3.16,
+    "total": -9.81
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1189.wav",
+    "ref_index": 4,
+    "hyp_index": 4,
+    "correct": "очень",
+    "wrong": "пошли",
+    "clean_context": {
+      "acoustic": -41.45,
+      "lm": 51.41,
+      "total": 9.96
+    },
+    "acoustic": -40.92,
+    "lm": -5.92,
+    "total": -46.84
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1189.wav",
+    "ref_index": 3,
+    "hyp_index": 3,
+    "correct": "и",
+    "wrong": "не",
+    "clean_context": {
+      "acoustic": 8.84,
+      "lm": -2.87,
+      "total": 5.97
+    },
+    "acoustic": 9.37,
+    "lm": -108.88,
+    "total": -99.51
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1189.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "он",
+    "wrong": "и",
+    "clean_context": {
+      "acoustic": 153.16,
+      "lm": 77.6,
+      "total": 230.76
+    },
+    "acoustic": -39.69,
+    "lm": -102.4,
+    "total": -142.09
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1189.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "мыслил",
+    "wrong": "слепой",
+    "clean_context": {
+      "acoustic": 151.99,
+      "lm": 13.7,
+      "total": 165.7
+    },
+    "acoustic": -267.71,
+    "lm": -33.67,
+    "total": -301.38
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1189.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "так",
+    "wrong": "токмо",
+    "clean_context": {
+      "acoustic": 70.61,
+      "lm": 6.0,
+      "total": 76.61
+    },
+    "acoustic": -156.23,
+    "lm": 6.0,
+    "total": -150.23
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1228.wav",
+    "ref_index": 1,
+    "hyp_index": 1,
+    "correct": "постой",
+    "wrong": "поставок",
+    "clean_context": {
+      "acoustic": -12.25,
+      "lm": 38.64,
+      "total": 26.39
+    },
+    "acoustic": -12.25,
+    "lm": -7.89,
+    "total": -20.15
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1228.wav",
+    "ref_index": 0,
+    "hyp_index": 0,
+    "correct": "постой",
+    "wrong": "остов",
+    "clean_context": {
+      "acoustic": -11.58,
+      "lm": 43.28,
+      "total": 31.7
+    },
+    "acoustic": -11.58,
+    "lm": -3.25,
+    "total": -14.84
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1236.wav",
+    "ref_index": 7,
+    "hyp_index": 6,
+    "correct": "его",
+    "wrong": "оспаривать",
+    "clean_context": {
+      "acoustic": 130.16,
+      "lm": 20.31,
+      "total": 150.47
+    },
+    "acoustic": -283.79,
+    "lm": 38.8,
+    "total": -245.0
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1236.wav",
+    "ref_index": 4,
+    "hyp_index": 4,
+    "correct": "ты",
+    "wrong": "да",
+    "clean_context": {
+      "acoustic": 13.03,
+      "lm": 17.96,
+      "total": 30.98
+    },
+    "acoustic": 12.58,
+    "lm": -55.28,
+    "total": -42.72
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1236.wav",
+    "ref_index": 3,
+    "hyp_index": 3,
+    "correct": "слушай",
+    "wrong": "слушал",
+    "clean_context": {
+      "acoustic": 37.37,
+      "lm": -6.48,
+      "total": 30.89
+    },
+    "acoustic": 36.92,
+    "lm": -79.72,
+    "total": -42.82
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1241.wav",
+    "ref_index": 10,
+    "hyp_index": 9,
+    "correct": "широка",
+    "wrong": "сорока",
+    "clean_context": {
+      "acoustic": -36.5,
+      "lm": -7.28,
+      "total": -43.78
+    },
+    "acoustic": -36.5,
+    "lm": -7.28,
+    "total": -43.78
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1241.wav",
+    "ref_index": 8,
+    "hyp_index": 7,
+    "correct": "ад",
+    "wrong": "а",
+    "clean_context": {
+      "acoustic": -1.39,
+      "lm": -33.01,
+      "total": -34.4
+    },
+    "acoustic": -1.4,
+    "lm": -33.01,
+    "total": -34.4
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1241.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "в",
+    "wrong": "из",
+    "clean_context": {
+      "acoustic": 40.95,
+      "lm": -16.03,
+      "total": 24.93
+    },
+    "acoustic": -36.97,
+    "lm": 20.02,
+    "total": -16.95
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1241.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "ведь",
+    "wrong": "драки",
+    "clean_context": {
+      "acoustic": 161.57,
+      "lm": -34.55,
+      "total": 127.02
+    },
+    "acoustic": -382.31,
+    "lm": 1.5,
+    "total": -380.81
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1241.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "дороги",
+    "wrong": "прямо",
+    "clean_context": {
+      "acoustic": 251.57,
+      "lm": 21.52,
+      "total": 273.09
+    },
+    "acoustic": -332.35,
+    "lm": 1.12,
+    "total": -331.23
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1241.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "прямой",
+    "wrong": "секта",
+    "clean_context": {
+      "acoustic": 244.25,
+      "lm": 32.92,
+      "total": 277.17
+    },
+    "acoustic": -277.46,
+    "lm": 12.52,
+    "total": -264.94
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1241.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "всегда",
+    "wrong": "деться",
+    "clean_context": {
+      "acoustic": 65.02,
+      "lm": 13.97,
+      "total": 78.99
+    },
+    "acoustic": -245.65,
+    "lm": 13.98,
+    "total": -231.67
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1298.wav",
+    "ref_index": 3,
+    "hyp_index": 3,
+    "correct": "девица",
+    "wrong": "одеться",
+    "clean_context": {
+      "acoustic": 14.25,
+      "lm": 8.36,
+      "total": 22.62
+    },
+    "acoustic": -108.53,
+    "lm": 8.37,
+    "total": -100.16
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1298.wav",
+    "ref_index": 2,
+    "hyp_index": 2,
+    "correct": "сказала",
+    "wrong": "сказал",
+    "clean_context": {
+      "acoustic": 108.69,
+      "lm": -27.77,
+      "total": 80.93
+    },
+    "acoustic": -14.09,
+    "lm": -27.76,
+    "total": -41.85
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 29,
+    "hyp_index": 24,
+    "correct": "вид",
+    "wrong": "элита",
+    "clean_context": {
+      "acoustic": -58.74,
+      "lm": 31.21,
+      "total": -27.53
+    },
+    "acoustic": -121.49,
+    "lm": 8.8,
+    "total": -112.69
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 28,
+    "hyp_index": 23,
+    "correct": "страшный",
+    "wrong": "этаж",
+    "clean_context": {
+      "acoustic": 77.59,
+      "lm": 28.95,
+      "total": 106.55
+    },
+    "acoustic": 14.84,
+    "lm": -106.25,
+    "total": -91.41
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 27,
+    "hyp_index": 22,
+    "correct": "же",
+    "wrong": "в",
+    "clean_context": {
+      "acoustic": 110.25,
+      "lm": 38.6,
+      "total": 148.87
+    },
+    "acoustic": -61.85,
+    "lm": -100.84,
+    "total": -162.69
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 26,
+    "hyp_index": 21,
+    "correct": "что",
+    "wrong": "этажа",
+    "clean_context": {
+      "acoustic": -28.47,
+      "lm": 11.89,
+      "total": -16.57
+    },
+    "acoustic": -201.23,
+    "lm": -108.15,
+    "total": -309.38
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 25,
+    "hyp_index": 20,
+    "correct": "входит",
+    "wrong": "одетый",
+    "clean_context": {
+      "acoustic": 49.07,
+      "lm": -8.31,
+      "total": 40.78
+    },
+    "acoustic": -87.29,
+    "lm": -0.24,
+    "total": -87.54
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 24,
+    "hyp_index": 19,
+    "correct": "он",
+    "wrong": "полках",
+    "clean_context": {
+      "acoustic": 16.95,
+      "lm": 58.2,
+      "total": 75.16
+    },
+    "acoustic": -119.42,
+    "lm": -13.03,
+    "total": -132.45
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 23,
+    "hyp_index": 18,
+    "correct": "словом",
+    "wrong": "в",
+    "clean_context": {
+      "acoustic": 218.57,
+      "lm": 86.83,
+      "total": 305.42
+    },
+    "acoustic": -169.17,
+    "lm": -10.49,
+    "total": -179.66
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 22,
+    "hyp_index": 17,
+    "correct": "этим",
+    "wrong": "словом",
+    "clean_context": {
+      "acoustic": 75.59,
+      "lm": 183.76,
+      "total": 259.36
+    },
+    "acoustic": -290.27,
+    "lm": 4.13,
+    "total": -286.14
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 21,
+    "hyp_index": 16,
+    "correct": "с",
+    "wrong": "писатель",
+    "clean_context": {
+      "acoustic": 72.83,
+      "lm": 145.37,
+      "total": 218.21
+    },
+    "acoustic": -222.98,
+    "lm": 22.1,
+    "total": -200.88
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 20,
+    "hyp_index": 15,
+    "correct": "и",
+    "wrong": "киева",
+    "clean_context": {
+      "acoustic": -14.9,
+      "lm": 57.71,
+      "total": 42.81
+    },
+    "acoustic": -262.6,
+    "lm": 53.97,
+    "total": -208.63
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 19,
+    "hyp_index": 14,
+    "correct": "ее",
+    "wrong": "модулей",
+    "clean_context": {
+      "acoustic": 175.0,
+      "lm": 35.99,
+      "total": 211.0
+    },
+    "acoustic": -240.3,
+    "lm": 40.76,
+    "total": -199.54
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 18,
+    "hyp_index": 13,
+    "correct": "ль",
+    "wrong": "свет",
+    "clean_context": {
+      "acoustic": 36.97,
+      "lm": -2.57,
+      "total": 34.41
+    },
+    "acoustic": -191.45,
+    "lm": -5.4,
+    "total": -196.85
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 17,
+    "hyp_index": 12,
+    "correct": "найду",
+    "wrong": "маминой",
+    "clean_context": {
+      "acoustic": 169.95,
+      "lm": 4.35,
+      "total": 174.31
+    },
+    "acoustic": -239.92,
+    "lm": 4.35,
+    "total": -235.57
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 12,
+    "hyp_index": 10,
+    "correct": "ли",
+    "wrong": "свидетель",
+    "clean_context": {
+      "acoustic": 117.46,
+      "lm": 12.43,
+      "total": 129.9
+    },
+    "acoustic": -306.05,
+    "lm": 12.43,
+    "total": -293.62
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 8,
+    "hyp_index": 7,
+    "correct": "очей",
+    "wrong": "кате",
+    "clean_context": {
+      "acoustic": -72.45,
+      "lm": -1.9,
+      "total": -74.35
+    },
+    "acoustic": -72.45,
+    "lm": -1.9,
+    "total": -74.35
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 6,
+    "hyp_index": 5,
+    "correct": "нет",
+    "wrong": "по",
+    "clean_context": {
+      "acoustic": 187.91,
+      "lm": 24.73,
+      "total": 212.65
+    },
+    "acoustic": -48.56,
+    "lm": -8.24,
+    "total": -56.81
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "иль",
+    "wrong": "имени",
+    "clean_context": {
+      "acoustic": 30.4,
+      "lm": 15.66,
+      "total": 46.07
+    },
+    "acoustic": -206.07,
+    "lm": -17.31,
+    "total": -223.38
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "бьется",
+    "wrong": "в",
+    "clean_context": {
+      "acoustic": 288.56,
+      "lm": 8.4,
+      "total": 296.97
+    },
+    "acoustic": -155.32,
+    "lm": 10.84,
+    "total": -144.48
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "сердце",
+    "wrong": "бьется",
+    "clean_context": {
+      "acoustic": 84.42,
+      "lm": -7.79,
+      "total": 76.64
+    },
+    "acoustic": -166.89,
+    "lm": -3.79,
+    "total": -170.68
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1342.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "нем",
+    "wrong": "навсегда",
+    "clean_context": {
+      "acoustic": 93.83,
+      "lm": 60.22,
+      "total": 154.06
+    },
+    "acoustic": -318.12,
+    "lm": -8.74,
+    "total": -326.86
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1346.wav",
+    "ref_index": 9,
+    "hyp_index": 9,
+    "correct": "она",
+    "wrong": "анна",
+    "clean_context": {
+      "acoustic": -2.56,
+      "lm": 14.49,
+      "total": 11.92
+    },
+    "acoustic": -2.56,
+    "lm": -16.69,
+    "total": -19.25
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1346.wav",
+    "ref_index": 8,
+    "hyp_index": 8,
+    "correct": "она",
+    "wrong": "комнату",
+    "clean_context": {
+      "acoustic": 2.09,
+      "lm": 9.89,
+      "total": 11.98
+    },
+    "acoustic": 2.09,
+    "lm": -62.81,
+    "total": -60.72
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1346.wav",
+    "ref_index": 5,
+    "hyp_index": 4,
+    "correct": "сон",
+    "wrong": "зону",
+    "clean_context": {
+      "acoustic": -49.06,
+      "lm": 37.7,
+      "total": -11.36
+    },
+    "acoustic": -49.06,
+    "lm": -42.79,
+    "total": -91.84
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1346.wav",
+    "ref_index": 4,
+    "hyp_index": 3,
+    "correct": "тяжкий",
+    "wrong": "в",
+    "clean_context": {
+      "acoustic": 293.84,
+      "lm": 13.01,
+      "total": 306.85
+    },
+    "acoustic": -203.68,
+    "lm": -79.01,
+    "total": -282.69
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1346.wav",
+    "ref_index": 3,
+    "hyp_index": 2,
+    "correct": "сквозь",
+    "wrong": "стишки",
+    "clean_context": {
+      "acoustic": 211.15,
+      "lm": 14.11,
+      "total": 225.26
+    },
+    "acoustic": -275.1,
+    "lm": 2.57,
+    "total": -272.53
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1346.wav",
+    "ref_index": 2,
+    "hyp_index": 1,
+    "correct": "стон",
+    "wrong": "достоинство",
+    "clean_context": {
+      "acoustic": 243.31,
+      "lm": -2.44,
+      "total": 240.87
+    },
+    "acoustic": -153.75,
+    "lm": -2.44,
+    "total": -156.19
+  },
+  {
+    "path": "validation/validation-00000-of-00001-1346.wav",
+    "ref_index": 1,
+    "hyp_index": 0,
+    "correct": "слабый",
+    "wrong": "миша",
+    "clean_context": {
+      "acoustic": 145.1,
+      "lm": 6.35,
+      "total": 151.45
+    },
+    "acoustic": -159.29,
+    "lm": 7.54,
+    "total": -151.75
+  }
+]
