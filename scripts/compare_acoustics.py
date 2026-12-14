@@ -13,7 +13,7 @@ from asr.model import ASRModel
 from scripts.generalization import LM, MODEL, ROOT
 
 
-def cv_model():
+def cv_model(*, allow_missing=False):
     root = ROOT.parent/"local-audit"
     manifest = json.loads((root/"cv21/train-72000.json").read_text(encoding="utf8"))
     expected = {r["sha256"] for r in manifest}
@@ -22,8 +22,11 @@ def cv_model():
         path = checkpoint.parent
         rows = json.loads((path/"train.json").read_text(encoding="utf8"))
         if len(rows) == len(expected) and {r["sha256"] for r in rows} == expected:
-            if (path/"acoustic.npz").read_bytes() == checkpoint.read_bytes():
+            exported = path/"acoustic.npz"
+            if exported.is_file() and exported.read_bytes() == checkpoint.read_bytes():
                 matches.append(path)
+    if not matches and allow_missing:
+        return None
     if len(matches) != 1:
         raise ValueError(f"Expected one completed CV21 model, found {len(matches)}")
     return matches[0]
