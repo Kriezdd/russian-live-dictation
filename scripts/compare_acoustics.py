@@ -43,6 +43,19 @@ def validate(tag, samples):
         raise ValueError("Duplicate audio")
 
 
+def check_train_overlap(samples, training):
+    """Reject transcript or PCM matches before decoding held-out audio."""
+    from asr.g2p import normalize_text
+    texts = {tuple(normalize_text(row["text"])) for row in training}
+    hashes = {row["sha256"] for row in training}
+    for _, ref, signal in samples:
+        if tuple(normalize_text(ref)) in texts:
+            raise ValueError("Reference transcript in CV21 training set")
+        pcm = np.clip(np.rint(signal*32768), -32768, 32767).astype("<i2")
+        if hashlib.sha256(pcm.tobytes()).hexdigest() in hashes:
+            raise ValueError("Audio in CV21 training set")
+
+
 def by_reader(rows):
     # Resample whole readers, keeping the paired systems and word counts together.
     totals = {}
@@ -60,7 +73,7 @@ def by_reader(rows):
                 delta_ci=np.percentile(boot, [2.5, 97.5]).round(2).tolist())
 
 
-def evaluate(candidate, tags):
+def evaluate(candidate, tags, training=None):
     from scripts.order_mix import inputs
     from scripts.order_report import metrics
 
@@ -87,6 +100,8 @@ def evaluate(candidate, tags):
         else:
             samples = list(inputs(tag))
         validate(tag, samples)
+        if training is not None:
+            check_train_overlap(samples, training)
         rows = []
         for i, (reader, ref, signal) in enumerate(samples):
             row = dict(reader=reader, ref=ref, seconds=len(signal)/16000)
@@ -110,4 +125,11 @@ if __name__ == "__main__":
     parser.add_argument("candidate", type=Path)
     parser.add_argument("tags", nargs="+", choices=["C", "E", "CV", "D"])
     args = parser.parse_args()
-    evaluate(cv_model() if args.candidate == Path("cv21") else args.candidate, args.tags)
+    if args.candidate == Path("cv21"):
+        from scripts.cv21 import DATA
+        from scripts.run_cv21 import check_manifest
+        manifest = DATA/"train-72000.json"
+        check_manifest(manifest)
+        evaluate(cv_model(), args.tags, json.loads(manifest.read_text(encoding="utf8")))
+    else:
+        evaluate(args.candidate, args.tags)

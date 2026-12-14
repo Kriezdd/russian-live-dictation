@@ -41,3 +41,14 @@ class AcousticComparisonTests(unittest.TestCase):
             (model/"train.json").write_text("[]")
             with self.assertRaises(ValueError):
                 comparison.cv_model()
+
+    def test_cv21_overlap(self):
+        import hashlib
+        pcm = np.array([-32768, -1, 0, 32767], dtype="<i2")
+        train = [dict(text="первый день", sha256=hashlib.sha256(pcm.tobytes()).hexdigest())]
+        x = pcm.astype("f") / 32768
+        comparison.check_train_overlap([("one", "другой день", -x)], train)
+        with self.assertRaisesRegex(ValueError, "transcript"):
+            comparison.check_train_overlap([("one", "Первый — день!", -x)], train)
+        with self.assertRaisesRegex(ValueError, "Audio"):
+            comparison.check_train_overlap([("one", "другой день", x)], train)
