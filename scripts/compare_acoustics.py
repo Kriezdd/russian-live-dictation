@@ -1,0 +1,110 @@
+"""Decode both acoustic models on identical development audio with fixed VoxForge."""
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+
+import numpy as np
+
+from asr.engines import recognize_with_engine
+from asr.metrics import edit_ops
+from asr.model import ASRModel
+from scripts.generalization import LM, MODEL, ROOT
+
+
+def cv_model():
+    root = ROOT.parent/"local-audit"
+    manifest = json.loads((root/"cv21/train-72000.json").read_text(encoding="utf8"))
+    expected = {r["sha256"] for r in manifest}
+    matches = []
+    for checkpoint in root.glob("balanced-*/stage-64-5.npz"):
+        path = checkpoint.parent
+        rows = json.loads((path/"train.json").read_text(encoding="utf8"))
+        if len(rows) == len(expected) and {r["sha256"] for r in rows} == expected:
+            if (path/"acoustic.npz").read_bytes() == checkpoint.read_bytes():
+                matches.append(path)
+    if len(matches) != 1:
+        raise ValueError(f"Expected one completed CV21 model, found {len(matches)}")
+    return matches[0]
+
+
+def validate(tag, samples):
+    counts = Counter(reader for reader, _, _ in samples)
+    expected = {"C": (54, 486), "E": (14, 140), "CV": (48, 470), "D": (16, 44)}
+    if (len(samples), sum(len(ref.split()) for _, ref, _ in samples)) != expected[tag]:
+        raise ValueError(f"Unexpected sample or word count for {tag}")
+    if tag == "CV" and sorted(counts.values()) != [4]*12:
+        raise ValueError("Expected four recordings per CV dev reader")
+    if len({hashlib.sha256(x.tobytes()).digest() for _, _, x in samples}) != len(samples):
+        raise ValueError("Duplicate audio")
+
+
+def by_reader(rows):
+    # Resample whole readers, keeping the paired systems and word counts together.
+    totals = {}
+    for row in rows:
+        ref = row["ref"].split()
+        base, candidate = (sum(edit_ops(ref, row[k].split())) for k in ("base", "candidate"))
+        pair = totals.setdefault(row["reader"], [0, 0])
+        pair[0] += candidate - base
+        pair[1] += len(ref)
+    delta, words = np.array(list(totals.values())).T
+    index = np.random.default_rng(20261214).integers(len(words), size=(10000, len(words)))
+    boot = 100 * delta[index].sum(1) / words[index].sum(1)
+    return dict(better=int((delta < 0).sum()), worse=int((delta > 0).sum()),
+                tied=int((delta == 0).sum()),
+                delta_ci=np.percentile(boot, [2.5, 97.5]).round(2).tolist())
+
+
+def evaluate(candidate, tags):
+    from scripts.order_mix import inputs
+    from scripts.order_report import metrics
+
+    for name in ("config.json", "lexicon.txt"):
+        if (MODEL/name).read_bytes() != (candidate/name).read_bytes():
+            raise ValueError(f"Mismatch in {name}")
+    paths = {"base": MODEL, "candidate": candidate}
+    hashes = {k: hashlib.sha256((p/"acoustic.npz").read_bytes()).hexdigest()
+              for k, p in paths.items()}
+    if hashes["base"] == hashes["candidate"]:
+        raise ValueError("Identical acoustic models")
+    systems = {k: ASRModel.load(p, LM) for k, p in paths.items()}
+    engines = {k: m.recognizer() for k, m in systems.items()}
+    folder = ROOT.parent/"local-audit"/"paired-acoustics"/hashes["candidate"]
+    folder.mkdir(parents=True, exist_ok=True)
+    for tag in tags:
+        if tag == "CV":
+            from scripts.cv_dev import DATA, inputs as cv_inputs
+            samples = list(cv_inputs())
+            baseline = json.loads((DATA/(MODEL.name+"-results.json")).read_text(encoding="utf8"))
+            prior = [(r["reader"], r["ref"], r["digest"]) for r in baseline["rows"]]
+            if prior != [(s, ref, hashlib.sha256(x.tobytes()).hexdigest()) for s, ref, x in samples]:
+                raise ValueError("CV dev differs from the recorded control")
+        else:
+            samples = list(inputs(tag))
+        validate(tag, samples)
+        rows = []
+        for i, (reader, ref, signal) in enumerate(samples):
+            row = dict(reader=reader, ref=ref, seconds=len(signal)/16000)
+            for key in (reversed(engines) if i % 2 else engines):
+                result = recognize_with_engine(engines[key], signal)
+                row[key] = result.text
+                row[key+"_sec"] = result.proc_sec
+            rows.append(row)
+        report = metrics(rows, systems["base"].lexicon, tuple(engines))
+        report["acoustic_sha256"] = hashes
+        report["lm_sha256"] = hashlib.sha256(Path(LM).read_bytes()).hexdigest()
+        if tag == "CV":
+            report["readers"] = by_reader(rows)
+        payload = json.dumps(report, indent=2)
+        (folder/f"{tag}.json").write_text(payload, encoding="utf8")
+        print(tag, payload, flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("candidate", type=Path)
+    parser.add_argument("tags", nargs="+", choices=["C", "E", "CV", "D"])
+    args = parser.parse_args()
+    evaluate(cv_model() if args.candidate == Path("cv21") else args.candidate, args.tags)
